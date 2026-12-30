@@ -7,6 +7,7 @@ export enum RoutePath {
     LOGIN = 'login',
     NEW = 'new',
     EDIT = 'edit',
+    COPY = 'copy',
     ID_PARAM = ':id'
 }
 
@@ -17,6 +18,8 @@ export const APP_ROUTES = {
     BUILDER: `/${RoutePath.BUILDER}`,
     TRAININGS: `/${RoutePath.TRAININGS}`,
     TRAINING_DETAIL: (id: string) => `/${RoutePath.TRAININGS}/${id}`,
+    TRAINING_EDIT: (id: string) => `/${RoutePath.TRAININGS}/${id}/${RoutePath.EDIT}`,
+    TRAINING_COPY: (id: string) => `/${RoutePath.TRAININGS}/${id}/${RoutePath.COPY}`,
     PLAYS: `/${RoutePath.PLAYS}`,
     PLAY_DETAIL: (id: string) => `/${RoutePath.PLAYS}/${id}`,
 
@@ -40,6 +43,8 @@ export const ROUTE_PATTERNS = {
     BUILDER: RoutePath.BUILDER,
     TRAININGS: RoutePath.TRAININGS,
     TRAINING_DETAIL: `${RoutePath.TRAININGS}/${RoutePath.ID_PARAM}`,
+    TRAINING_EDIT: `${RoutePath.TRAININGS}/${RoutePath.ID_PARAM}/${RoutePath.EDIT}`,
+    TRAINING_COPY: `${RoutePath.TRAININGS}/${RoutePath.ID_PARAM}/${RoutePath.COPY}`,
     PLAYS: RoutePath.PLAYS,
     PLAY_DETAIL: `${RoutePath.PLAYS}/${RoutePath.ID_PARAM}`,
 

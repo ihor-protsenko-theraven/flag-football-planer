@@ -5,14 +5,16 @@ import {
   doc,
   DocumentData,
   Firestore,
+  getDoc,
   onSnapshot,
   orderBy,
   query,
   QuerySnapshot,
-  setDoc
+  setDoc,
+  updateDoc
 } from '@angular/fire/firestore';
 import {Observable} from 'rxjs';
-import {TrainingPlan} from '../../models/training-plan.interface';
+import {TrainingPlan, TrainingPlanContent} from '../../models/training-plan.interface';
 
 @Injectable({
   providedIn: 'root'
@@ -40,16 +42,28 @@ export class TrainingDbService {
     });
   }
 
-  saveNewPlan(plan: Omit<TrainingPlan, 'id'>): Promise<void> {
-    const plansCollection = collection(this.firestore, this.collectionName);
-    const newDocRef = doc(plansCollection);
-    const planWithId = {...plan, id: newDocRef.id};
+  async getPlan(planId: string): Promise<TrainingPlan | undefined> {
+    const snapshot = await getDoc(this.planRef(planId));
+    return snapshot.exists() ? {...snapshot.data(), id: snapshot.id} as TrainingPlan : undefined;
+  }
 
-    return setDoc(newDocRef, planWithId);
+  createPlanId(): string {
+    return doc(collection(this.firestore, this.collectionName)).id;
+  }
+
+  saveNewPlan(plan: Omit<TrainingPlan, 'id'>, planId: string): Promise<void> {
+    return setDoc(this.planRef(planId), {...plan, id: planId});
+  }
+
+  updatePlan(planId: string, changes: TrainingPlanContent & { updatedAt: string }): Promise<void> {
+    return updateDoc(this.planRef(planId), {...changes});
   }
 
   deletePlan(planId: string): Promise<void> {
-    const planDocRef = doc(this.firestore, `${this.collectionName}/${planId}`);
-    return deleteDoc(planDocRef);
+    return deleteDoc(this.planRef(planId));
+  }
+
+  private planRef(planId: string) {
+    return doc(this.firestore, this.collectionName, planId);
   }
 }

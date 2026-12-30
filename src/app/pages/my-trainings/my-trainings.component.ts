@@ -100,7 +100,7 @@ export class MyTrainingsComponent implements OnInit {
         this.loadTrainings();
         this.toastService.success(this.translate.instant('EDITOR.COMMON.MESSAGES.DELETE_SUCCESS'));
       } else {
-        this.toastService.success(this.translate.instant('EDITOR.COMMON.MESSAGES.DELETE_ERROR'));
+        this.toastService.error(this.translate.instant('EDITOR.COMMON.MESSAGES.DELETE_ERROR'));
       }
     });
   }

@@ -1,11 +1,59 @@
-import { computed, Injectable, signal } from '@angular/core';
-import { Drill } from '../../models/drill.model';
-import { BuilderDrill } from '../../models/training.model';
+import { computed, effect, Injectable, signal } from '@angular/core';
+import { Drill, DrillLevel } from '../../models/drill.model';
+import { BuilderDrill, Training, TrainingDrill } from '../../models/training.model';
+
+/** `new` is the draft of the builder page; every edited or copied training has a draft of its own. */
+export type DraftSlot = 'new' | `edit:${string}` | `copy:${string}`;
+
+/** `restored`: unsaved work came back. `stale`: it did, but the saved training has changed since. */
+export type DraftStatus = 'clean' | 'restored' | 'stale';
+
+export interface DraftContent {
+  name: string;
+  description: string;
+  level: DrillLevel;
+  scheduledDate: string;  // yyyy-mm-dd, as used by input[type="date"]
+  scheduledTime: string;
+  drills: TrainingDrill[];
+}
+
+interface StoredDraft {
+  content: DraftContent;
+  base: string;  // Fingerprint of the content the draft was started from
+  saveId?: string;
+}
+
+const STORAGE_PREFIX = 'ffp-training-draft:';
+const LEVELS: DrillLevel[] = ['beginner', 'intermediate', 'advanced'];
+
+const EMPTY_DRAFT: DraftContent = {
+  name: '', description: '', level: 'beginner', scheduledDate: '', scheduledTime: '', drills: []
+};
+
+/** Converts a saved training to what the builder form edits. */
+export function toDraftContent(training: Training): DraftContent {
+  const date = training.scheduledDate ? new Date(training.scheduledDate) : null;
+  return {
+    name: training.name,
+    description: training.description ?? '',
+    level: training.level ?? 'beginner',
+    // The form date is saved as UTC midnight, so it has to be read back in UTC
+    scheduledDate: date && !isNaN(date.getTime()) ? date.toISOString().slice(0, 10) : '',
+    scheduledTime: training.scheduledTime ?? '',
+    drills: [...training.drills].sort((a, b) => a.order - b.order)
+  };
+}
 
 @Injectable({
   providedIn: 'root'
 })
 export class TrainingBuilderService {
+  readonly name = signal('');
+  readonly description = signal('');
+  readonly level = signal<DrillLevel>('beginner');
+  readonly scheduledDate = signal('');
+  readonly scheduledTime = signal('');
+
   private _trainingDrills = signal<BuilderDrill[]>([]);
   public trainingDrills = computed(() => this._trainingDrills());
 
@@ -13,6 +61,88 @@ export class TrainingBuilderService {
   public totalDuration = computed(() =>
     this._trainingDrills().reduce((sum, drill) => sum + drill.duration, 0)
   );
+
+  private readonly _slot = signal<DraftSlot>('new');
+  private readonly _status = signal<DraftStatus>('clean');
+  private readonly pristine = signal(EMPTY_DRAFT);
+  private readonly saveId = signal<string | undefined>(undefined);
+  private base = this.fingerprint(EMPTY_DRAFT);
+
+  readonly slot = this._slot.asReadonly();
+  readonly draftStatus = this._status.asReadonly();
+
+  private readonly content = computed<DraftContent>(() => ({
+    name: this.name(),
+    description: this.description(),
+    level: this.level(),
+    scheduledDate: this.scheduledDate(),
+    scheduledTime: this.scheduledTime(),
+    drills: this._trainingDrills()
+  }));
+
+  /** Identifies the current content, so that a save can tell whether it was edited meanwhile. */
+  readonly snapshot = computed(() => this.fingerprint(this.content()));
+  readonly isDirty = computed(() => this.snapshot() !== this.fingerprint(this.pristine()));
+
+  constructor() {
+    this.load('new', EMPTY_DRAFT);
+    effect(() => this.persist());
+  }
+
+  /**
+   * Makes a draft the current one. Unsaved work kept for it wins over `initial`.
+   */
+  open(slot: DraftSlot, initial: DraftContent = EMPTY_DRAFT): void {
+    if (slot === 'new' && this._slot() === 'new') return;
+    this.persist();
+    this.load(slot, initial);
+  }
+
+  /** Returns to the draft of the builder page, which is also where the catalog adds drills. */
+  close(slot: DraftSlot): void {
+    if (this._slot() === slot) this.open('new');
+  }
+
+  /** Drops the unsaved changes of the current draft. */
+  discard(): void {
+    this.setContent(this.pristine());
+    this.saveId.set(undefined);
+    this.base = this.fingerprint(this.pristine());
+    this._status.set('clean');
+    this.persist();
+  }
+
+  /**
+   * Drops a draft that has been saved, unless it was edited after `snapshot` was taken.
+   * Returns whether it was dropped.
+   */
+  markSaved(slot: DraftSlot, snapshot: string): boolean {
+    if (this._slot() === slot) {
+      if (this.snapshot() !== snapshot) {
+        this.base = snapshot;
+        this._status.set('clean');
+        this.persist();
+        return false;
+      }
+      this.discard();
+      return true;
+    }
+    const stored = this.read(slot);
+    if (stored && this.fingerprint(stored.content) !== snapshot) return false;
+    this.remove(slot);
+    return true;
+  }
+
+  /**
+   * The document id a new training is saved under. It stays the same for the whole draft, so
+   * repeating a save whose outcome is unknown overwrites the document and never duplicates it.
+   */
+  ensureSaveId(createId: () => string): string {
+    const id = this.saveId() ?? createId();
+    this.saveId.set(id);
+    this.persist();
+    return id;
+  }
 
   /**
    * Adds a drill to the training as a new instance.
@@ -39,13 +169,12 @@ export class TrainingBuilderService {
    * This triggers automatic recalculation of totalDuration via computed signal.
    */
   updateDrillDuration(index: number, newDuration: number): void {
-    this._trainingDrills.update(drills => {
-      const updated = [...drills];
-      if (updated[index]) {
-        updated[index] = { ...updated[index], duration: newDuration };
-      }
-      return updated;
-    });
+    if (!Number.isFinite(newDuration) || newDuration <= 0) return;
+    this.updateDrill(index, { duration: newDuration });
+  }
+
+  updateDrillNotes(index: number, notes: string): void {
+    this.updateDrill(index, { notes });
   }
 
   removeDrill(index: number): void {
@@ -60,6 +189,9 @@ export class TrainingBuilderService {
   }
 
   reorderDrills(previousIndex: number, currentIndex: number): void {
+    const length = this._trainingDrills().length;
+    if (!Number.isInteger(previousIndex) || !Number.isInteger(currentIndex) ||
+      previousIndex < 0 || currentIndex < 0 || previousIndex >= length || currentIndex >= length) return;
     this._trainingDrills.update(drills => {
       const newDrills = [...drills];
       const [movedDrill] = newDrills.splice(previousIndex, 1);
@@ -81,11 +213,104 @@ export class TrainingBuilderService {
     this._trainingDrills.set(drills);
   }
 
+  private updateDrill(index: number, changes: Partial<BuilderDrill>): void {
+    this._trainingDrills.update(drills =>
+      drills.map((drill, i) => i === index ? { ...drill, ...changes } : drill)
+    );
+  }
+
+  private load(slot: DraftSlot, initial: DraftContent): void {
+    const source = this.fingerprint(initial);
+    const stored = this.read(slot);
+    const hasChanges = !!stored && this.fingerprint(stored.content) !== source;
+
+    this._slot.set(slot);
+    this.pristine.set(initial);
+    this.setContent(hasChanges ? stored.content : initial);
+    this.saveId.set(hasChanges ? stored.saveId : undefined);
+    this.base = hasChanges ? stored.base : source;
+    if (!hasChanges) {
+      this._status.set('clean');
+    } else {
+      this._status.set(slot.startsWith('edit:') && stored.base !== source ? 'stale' : 'restored');
+    }
+  }
+
+  private setContent(content: DraftContent): void {
+    this.name.set(content.name);
+    this.description.set(content.description);
+    this.level.set(content.level);
+    this.scheduledDate.set(content.scheduledDate);
+    this.scheduledTime.set(content.scheduledTime);
+    this._trainingDrills.set(content.drills.map((drill, order) => ({
+      ...drill, order, instanceId: this.generateInstanceId()
+    })));
+  }
+
+  /** Covers only what is saved, so instance ids and catalog data do not count as changes. */
+  private fingerprint(content: DraftContent): string {
+    return JSON.stringify([
+      content.name, content.description, content.level, content.scheduledDate, content.scheduledTime,
+      content.drills.map(drill => [drill.drillId, drill.duration, drill.notes ?? ''])
+    ]);
+  }
+
+  private persist(): void {
+    const slot = this._slot();
+    const content = this.content();
+    const saveId = this.saveId();
+    if (!this.isDirty()) {
+      this.remove(slot);
+      return;
+    }
+    const draft: StoredDraft = {
+      content: {
+        ...content,
+        drills: content.drills.map(({ drillId, duration, notes, order }) => ({ drillId, duration, notes, order }))
+      },
+      base: this.base,
+      saveId
+    };
+    try {
+      localStorage.setItem(STORAGE_PREFIX + slot, JSON.stringify(draft));
+    } catch {
+      // Storage is full or blocked: the draft then lives only until the page is refreshed
+    }
+  }
+
+  private read(slot: DraftSlot): StoredDraft | null {
+    try {
+      const draft = JSON.parse(localStorage.getItem(STORAGE_PREFIX + slot) ?? 'null');
+      return this.isStoredDraft(draft) ? draft : null;
+    } catch {
+      return null;
+    }
+  }
+
+  private remove(slot: DraftSlot): void {
+    try {
+      localStorage.removeItem(STORAGE_PREFIX + slot);
+    } catch {
+      // Storage is blocked, so there is nothing to remove
+    }
+  }
+
+  private isStoredDraft(value: any): value is StoredDraft {
+    const content = value?.content;
+    return typeof value?.base === 'string' && !!content &&
+      [content.name, content.description, content.scheduledDate, content.scheduledTime]
+        .every(field => typeof field === 'string') &&
+      LEVELS.includes(content.level) &&
+      Array.isArray(content.drills) &&
+      content.drills.every((drill: any) =>
+        typeof drill?.drillId === 'string' && Number.isFinite(drill.duration) && drill.duration > 0);
+  }
+
   /**
    * Generates a unique instance ID for drill instances.
    * Format: timestamp + random string
    */
   private generateInstanceId(): string {
-    return `${Date.now()}-${Math.random().toString(36).substr(2, 9)}`;
+    return `${Date.now()}-${Math.random().toString(36).slice(2, 11)}`;
   }
 }

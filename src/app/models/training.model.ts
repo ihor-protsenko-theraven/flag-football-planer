@@ -13,6 +13,8 @@ export interface Training {
   totalDuration: number;  // Calculated from Training Builder (sum of drill durations)
 }
 
+export type TrainingInput = Omit<Training, 'id' | 'createdAt'>;
+
 export interface TrainingDrill {
   instanceId?: string;  // Unique ID for this drill instance (UI only, not saved to DB)
   drillId: string;  // Reference to the catalog drill
