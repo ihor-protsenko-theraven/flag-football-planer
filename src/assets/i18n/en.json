@@ -42,7 +42,9 @@
     "TRAINING_BUILDER": "Training Builder",
     "MY_TRAININGS": "My Trainings",
     "PLAYS": "Plays Catalog",
-    "THEME": "Theme Display"
+    "THEME": "Theme Display",
+    "SIGN_IN": "Sign in",
+    "SIGN_OUT": "Sign out"
   },
   "CATALOG": {
     "TITLE": "Drill Catalog",
@@ -250,6 +252,13 @@
       }
     }
   },
+  "LOGIN": {
+    "TITLE": "Sign in",
+    "SUBTITLE": "Sign in to build trainings and see your saved plans",
+    "GOOGLE": "Sign in with Google",
+    "ERROR": "Could not sign in. Please try again",
+    "POPUP_BLOCKED": "Your browser blocked the sign-in window. Allow pop-ups for this site"
+  },
   "ADMIN_LOGIN": {
     "TITLE": "Admin Portal",
     "SUBTITLE": "Secure access to Editor",
@@ -277,7 +286,7 @@
       "TOTAL_DRILLS": "Total Drills",
       "TOTAL_PLAYS": "Total Plays",
       "TEAM_MEMBERS": "Team Members",
-      "TRAININGS": "Workshops Created"
+      "TRAININGS": "My Trainings"
     }
   },
   "PDF": {

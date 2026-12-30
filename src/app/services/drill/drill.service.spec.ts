@@ -1,6 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { provideTranslateService } from '@ngx-translate/core';
-import { FIRESTORE } from '../../core/config/firebase.config';
+import { FIRESTORE } from '../../core/config/firestore.config';
 import { DrillService } from './drill.service';
 
 const sdk = vi.hoisted(() => ({

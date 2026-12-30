@@ -20,6 +20,8 @@ export const APP_ROUTES = {
     PLAYS: `/${RoutePath.PLAYS}`,
     PLAY_DETAIL: (id: string) => `/${RoutePath.PLAYS}/${id}`,
 
+    LOGIN: `/${RoutePath.LOGIN}`,
+
     ADMIN: {
         ROOT: `/${RoutePath.ADMIN}`,
         LOGIN: `/${RoutePath.ADMIN}/${RoutePath.LOGIN}`,
@@ -42,6 +44,8 @@ export const ROUTE_PATTERNS = {
     TRAINING_DETAIL: `${RoutePath.TRAININGS}/${RoutePath.ID_PARAM}`,
     PLAYS: RoutePath.PLAYS,
     PLAY_DETAIL: `${RoutePath.PLAYS}/${RoutePath.ID_PARAM}`,
+
+    LOGIN: RoutePath.LOGIN,
 
     ADMIN: {
         ROOT: RoutePath.ADMIN,

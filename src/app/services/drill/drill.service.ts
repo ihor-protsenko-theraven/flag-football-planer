@@ -1,4 +1,4 @@
-import { FIRESTORE } from '../../core/config/firebase.config';
+import { FIRESTORE } from '../../core/config/firestore.config';
 import { computed, inject, Injectable } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { BehaviorSubject, catchError, combineLatest, map, Observable, of, shareReplay, startWith, switchMap } from 'rxjs';

@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { ROUTE_PATTERNS } from './core/constants/routes';
+import { authGuard } from './core/guards/auth.guard';
 
 export const routes: Routes = [
   { path: '', redirectTo: `/${ROUTE_PATTERNS.CATALOG}`, pathMatch: 'full' },
@@ -13,14 +14,17 @@ export const routes: Routes = [
   },
   {
     path: ROUTE_PATTERNS.BUILDER,
+    canActivate: [authGuard],
     loadComponent: () => import('./pages/training-builder/training-builder.component').then(m => m.TrainingBuilderComponent)
   },
   {
     path: ROUTE_PATTERNS.TRAININGS,
+    canActivate: [authGuard],
     loadComponent: () => import('./pages/my-trainings/my-trainings.component').then(m => m.MyTrainingsComponent)
   },
   {
     path: ROUTE_PATTERNS.TRAINING_DETAIL,
+    canActivate: [authGuard],
     loadComponent: () => import('./pages/training-view/training-view.component').then(m => m.TrainingViewComponent)
   },
   {
@@ -30,6 +34,11 @@ export const routes: Routes = [
   {
     path: ROUTE_PATTERNS.PLAY_DETAIL,
     loadComponent: () => import('./pages/play-detail/play-detail.component').then(m => m.PlayDetailComponent)
+  },
+
+  {
+    path: ROUTE_PATTERNS.LOGIN,
+    loadComponent: () => import('./pages/login/login.component').then(m => m.LoginComponent)
   },
 
   // Admin Routes

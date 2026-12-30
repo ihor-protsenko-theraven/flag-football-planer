@@ -1,7 +1,7 @@
 import { computed, inject, Injectable } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { BehaviorSubject, catchError, combineLatest, map, Observable, of, shareReplay, startWith, switchMap } from 'rxjs';
-import { FIRESTORE } from '../../core/config/firebase.config';
+import { FIRESTORE } from '../../core/config/firestore.config';
 import { LoadState } from '../../core/models/load-state';
 import { TranslateService } from '@ngx-translate/core';
 import {

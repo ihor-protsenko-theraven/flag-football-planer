@@ -4,6 +4,8 @@ import { provideRouter } from '@angular/router';
 import { provideTranslateService } from '@ngx-translate/core';
 import { ThemeService } from './services/theme.service';
 import { signal } from '@angular/core';
+import { of } from 'rxjs';
+import { AuthService } from './core/auth/auth.service';
 
 describe('App', () => {
   beforeEach(async () => {
@@ -12,6 +14,7 @@ describe('App', () => {
       providers: [
         provideRouter([]),
         provideTranslateService(),
+        { provide: AuthService, useValue: { user$: of(null) } },
         { provide: ThemeService, useValue: { theme: signal('light'), setTheme: vi.fn() } }
       ],
     }).compileComponents();

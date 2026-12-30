@@ -1,11 +1,14 @@
 import { TestBed } from '@angular/core/testing';
-import { firstValueFrom, of } from 'rxjs';
+import { BehaviorSubject, firstValueFrom, of } from 'rxjs';
+import { AuthService } from '../../core/auth/auth.service';
 import { TrainingDbService } from './training-db.service';
 import { TrainingService } from './training.service';
 import { Training } from '../../models/training.model';
 
 describe('TrainingService', () => {
   const save = vi.fn().mockResolvedValue(undefined);
+  const plansByAuthor = vi.fn((uid: string) => of([{ id: `plan-of-${uid}`, createdAt: '2026-12-01T09:00:00.000Z' }]));
+  let user$: BehaviorSubject<{ uid: string } | null>;
   const input: Omit<Training, 'id' | 'createdAt'> = {
     name: '  Practice  ', level: 'beginner', totalDuration: 10,
     scheduledDate: undefined, scheduledTime: undefined,
@@ -13,8 +16,11 @@ describe('TrainingService', () => {
   };
   beforeEach(() => {
     save.mockClear();
+    plansByAuthor.mockClear();
+    user$ = new BehaviorSubject<{ uid: string } | null>({ uid: 'alice' });
     TestBed.configureTestingModule({ providers: [
-      { provide: TrainingDbService, useValue: { getAllPlans: () => of([]), saveNewPlan: save } }
+      { provide: TrainingDbService, useValue: { getPlansByAuthor: plansByAuthor, saveNewPlan: save } },
+      { provide: AuthService, useValue: { user$ } }
     ] });
   });
   it('omits absent fields, including optional drill notes, from a Firestore write', async () => {
@@ -25,6 +31,27 @@ describe('TrainingService', () => {
     expect(payload).not.toHaveProperty('scheduledTime');
     expect(payload.drills[0]).not.toHaveProperty('notes');
   });
+  it('signs the training with the current user and ignores a passed author', async () => {
+    await firstValueFrom(TestBed.inject(TrainingService).createTraining({ ...input, createdBy: 'bob' } as typeof input));
+    expect(save.mock.calls[0][0].createdBy).toBe('alice');
+  });
+
+  it('refuses to save for a guest', async () => {
+    user$.next(null);
+    await expect(firstValueFrom(TestBed.inject(TrainingService).createTraining(input))).rejects.toThrow('Not signed in');
+    expect(save).not.toHaveBeenCalled();
+  });
+
+  it('loads only the current user\'s trainings and switches with the account', () => {
+    const seen: string[][] = [];
+    TestBed.inject(TrainingService).getTrainings().subscribe(list => seen.push(list.map(t => t.id)));
+    user$.next({ uid: 'alice' });  // token refresh, not a new account
+    user$.next(null);
+    user$.next({ uid: 'bob' });
+    expect(seen).toEqual([['plan-of-alice'], [], ['plan-of-bob']]);
+    expect(plansByAuthor.mock.calls.map(([uid]) => uid)).toEqual(['alice', 'bob']);
+  });
+
   it('does not write until subscribed', () => {
     TestBed.inject(TrainingService).createTraining(input);
     expect(save).not.toHaveBeenCalled();
