@@ -1,7 +1,9 @@
+import { FIRESTORE } from '../../core/config/firebase.config';
 import { computed, inject, Injectable } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { combineLatest, Observable } from 'rxjs';
-import { map, startWith } from 'rxjs/operators';
+import { BehaviorSubject, catchError, combineLatest, map, Observable, of, shareReplay, startWith, switchMap } from 'rxjs';
+import { LoadState } from '../../core/models/load-state';
+
 import { TranslateService } from '@ngx-translate/core';
 import {
   collection,
@@ -13,14 +15,14 @@ import {
   orderBy,
   query,
   QuerySnapshot
-} from '@angular/fire/firestore';
+} from 'firebase/firestore';
 import { Drill, DrillCategory, DrillLevel, FirestoreDrill } from '../../models/drill.model';
 
 @Injectable({
   providedIn: 'root'
 })
 export class DrillService {
-  private firestore = inject(Firestore);
+  private firestore = inject(FIRESTORE);
   private translate = inject(TranslateService);
 
   private rawDrills$ = new Observable<FirestoreDrill[]>(subscriber => {
@@ -40,7 +42,19 @@ export class DrillService {
     return () => unsubscribe();
   });
 
-  private rawDrills = toSignal(this.rawDrills$, { initialValue: [] });
+  private readonly reload$ = new BehaviorSubject<void>(undefined);
+  private readonly state$ = this.reload$.pipe(
+    switchMap(() => this.rawDrills$.pipe(
+      map(data => ({ status: 'ready', data }) as LoadState<FirestoreDrill[]>),
+      startWith({ status: 'loading', data: [] } as LoadState<FirestoreDrill[]>),
+      catchError(() => of<LoadState<FirestoreDrill[]>>({ status: 'error', data: [] }))
+    )),
+    shareReplay({ bufferSize: 1, refCount: true })
+  );
+  readonly state = toSignal(this.state$, { initialValue: { status: 'loading', data: [] } as LoadState<FirestoreDrill[]> });
+  private readonly rawDrills = computed(() => this.state().data);
+
+  retry(): void { this.reload$.next(); }
 
   private currentLang = toSignal(
     this.translate.onLangChange.pipe(
@@ -81,7 +95,7 @@ export class DrillService {
 
   getDrills(): Observable<Drill[]> {
     return combineLatest([
-      this.rawDrills$,
+      this.state$.pipe(map(state => state.data)),
       this.translate.onLangChange.pipe(startWith({ lang: this.translate.currentLang || 'en' }))
     ]).pipe(
       map(([drills, langEvent]) => {
@@ -98,7 +112,7 @@ export class DrillService {
 
       const unsubscribe = onSnapshot(drillRef, (docSnap: DocumentSnapshot<DocumentData>) => {
         if (docSnap.exists()) {
-          const data = { id: docSnap.id, ...docSnap.data() } as FirestoreDrill;
+          const data = { ...docSnap.data(), id: docSnap.id } as FirestoreDrill;
           subscriber.next(data); // Return raw FirestoreDrill, not flattened
         } else {
           subscriber.next(undefined); // Document not found

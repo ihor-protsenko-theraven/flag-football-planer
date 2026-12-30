@@ -1,3 +1,4 @@
+import { FIRESTORE } from '../../core/config/firebase.config';
 import {inject, Injectable} from '@angular/core';
 import {
   collection,
@@ -10,7 +11,7 @@ import {
   query,
   QuerySnapshot,
   setDoc
-} from '@angular/fire/firestore';
+} from 'firebase/firestore';
 import {Observable} from 'rxjs';
 import {TrainingPlan} from '../../models/training-plan.interface';
 
@@ -18,7 +19,7 @@ import {TrainingPlan} from '../../models/training-plan.interface';
   providedIn: 'root'
 })
 export class TrainingDbService {
-  private firestore: Firestore = inject(Firestore);
+  private firestore: Firestore = inject(FIRESTORE);
   private collectionName = 'training-plans';
 
   getAllPlans(): Observable<TrainingPlan[]> {

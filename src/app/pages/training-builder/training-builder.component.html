@@ -1,3 +1,6 @@
+@if (catalogState().status === 'error') {
+  <app-load-error (retry)="retryCatalog()" />
+}
 <div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-6 md:py-10 pb-32 md:pb-40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
@@ -421,7 +424,7 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                             d="M8 7H5a2 2 0 00-2 2v9a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-3m-1 4l-3 3m0 0l-3-3m3 3V4" />
                     </svg>
-                    {{ 'COMMON.SAVE' | translate }}
+                    {{ (isSaving() ? 'TRAINING_BUILDER.SAVING' : 'COMMON.SAVE') | translate }}
                 </button>
             </div>
         </div>
