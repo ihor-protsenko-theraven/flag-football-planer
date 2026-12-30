@@ -13,6 +13,15 @@ export interface Training {
   totalDuration: number;  // Calculated from Training Builder (sum of drill durations)
 }
 
+/**
+ * Built-in authors of the starter set that every visitor sees and only admins change.
+ * Keep in sync with isBaseAuthor in firestore.rules.
+ */
+export const BASE_AUTHORS: readonly string[] = ['coach_default', 'coach_mid', 'coach_pro'];
+
+export const isBaseTraining = (training: Pick<Training, 'createdBy'>): boolean =>
+  BASE_AUTHORS.includes(training.createdBy ?? '');
+
 export type TrainingInput = Omit<Training, 'id' | 'createdAt'>;
 
 /**

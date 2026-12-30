@@ -42,7 +42,7 @@
     "PRO_EDITION": "Pro Edition",
     "DRILL_CATALOG": "Drill Catalog",
     "TRAINING_BUILDER": "Training Builder",
-    "MY_TRAININGS": "My Trainings",
+    "MY_TRAININGS": "Trainings",
     "PLAYS": "Plays Catalog",
     "THEME": "Theme Display",
     "SIGN_IN": "Sign in",
@@ -109,6 +109,13 @@
     "DRILL_ALREADY_EXISTS": "Drill is already in training"
   },
   "MY_TRAININGS": {
+    "BASE_TITLE": "Starter Trainings",
+    "BASE_SUBTITLE": "Ready-made plans for every coach. Use any of them as a base and adapt it to your team",
+    "USE_AS_BASE": "Use as a base",
+    "NO_BASE_TITLE": "No starter trainings yet",
+    "NO_BASE_DESC": "They will appear here once an administrator adds them",
+    "OPEN_BASE": "Browse starter trainings",
+    "CONFIRM_DELETE_BASE": "Delete \"{{name}}\" from the starter set? It will disappear for every coach. This action cannot be undone.",
     "TITLE": "My Trainings",
     "SUBTITLE": "Manage your saved training sessions",
     "SEARCH_PLACEHOLDER": "Search by training name...",

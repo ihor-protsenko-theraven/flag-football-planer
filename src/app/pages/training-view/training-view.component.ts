@@ -12,7 +12,7 @@ import { TrainingService } from '../../services/training/training.service';
 import { DrillService } from '../../services/drill/drill.service';
 import { PdfExportService } from '../../services/pdf-export.service';
 import { DrillUiService } from '../../services/drill/drill-ui.service';
-import { Training } from '../../models/training.model';
+import { isBaseTraining, Training } from '../../models/training.model';
 import { Drill, DrillCategory, DrillLevel } from '../../models/drill.model';
 import { APP_ROUTES } from '../../core/constants/routes';
 
@@ -100,12 +100,21 @@ export class TrainingViewComponent implements OnInit {
       takeUntilDestroyed(this.destroyRef)
     ).subscribe(training => {
       if (training) this.training.set(training);
-      else if (!this.hasError()) this.router.navigate([APP_ROUTES.TRAININGS]);
+      else if (this.hasError()) return;
+      // A guest may have followed a link to their own training
+      else if (!this.trainingService.viewer()?.uid) {
+        this.router.navigate([APP_ROUTES.LOGIN], { queryParams: { returnUrl: this.router.url } });
+      }
+      else this.router.navigate([APP_ROUTES.TRAININGS]);
     });
     this.drillService.getDrills().pipe(takeUntilDestroyed(this.destroyRef)).subscribe(drills => {
       this.drillsMap.set(new Map(drills.map(drill => [drill.id, drill])));
     });
   }
+
+  isBase(training: Training): boolean { return isBaseTraining(training); }
+
+  canManage(training: Training): boolean { return this.trainingService.canManage(training); }
 
   retry(): void { this.reload$.next(); this.drillService.retry(); }
 

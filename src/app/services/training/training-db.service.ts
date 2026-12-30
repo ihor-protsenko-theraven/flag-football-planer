@@ -24,10 +24,10 @@ export class TrainingDbService {
   private firestore: Firestore = inject(FIRESTORE);
   private collectionName = 'training-plans';
 
-  /** Plans of one author, newest first. The security rules reject any wider query. */
-  getPlansByAuthor(uid: string): Observable<TrainingPlan[]> {
+  /** Plans of the given authors, newest first. The security rules reject any wider query. */
+  getPlansByAuthors(authors: readonly string[]): Observable<TrainingPlan[]> {
     const plansCollection = collection(this.firestore, this.collectionName);
-    const plansQuery = query(plansCollection, where('createdBy', '==', uid));
+    const plansQuery = query(plansCollection, where('createdBy', 'in', authors));
 
     return new Observable<TrainingPlan[]>(subscriber => {
       const unsubscribe = onSnapshot(plansQuery, (snapshot: QuerySnapshot<DocumentData>) => {

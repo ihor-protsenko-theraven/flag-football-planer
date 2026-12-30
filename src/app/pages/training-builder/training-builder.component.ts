@@ -297,7 +297,10 @@ export class TrainingBuilderComponent implements OnInit {
     this.loadState.set('loading');
     this.trainingService.loadTraining(this.sourceId).pipe(
       switchMap(training => {
-        if (!training || this.mode === 'edit') return of(training);
+        if (!training) return of(undefined);
+        if (this.mode === 'edit') {
+          return this.trainingService.checkCanManage(training).pipe(map(allowed => allowed ? training : undefined));
+        }
         // get() waits for the translation file, which may still be loading after a refresh
         return this.translate.get('TRAINING_BUILDER.COPY_NAME', { name: training.name }).pipe(
           take(1),

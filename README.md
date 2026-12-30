@@ -20,11 +20,11 @@ The frontend uses Cloud Firestore collections `drills`, `plays` and `training-pl
 - Configure your development Firebase web app in `src/environments/environment.development.ts`; production uses `environment.ts`. Angular's development configuration replaces the environment file.
 - Localhost still connects to the configured remote Firebase project. No emulator or offline database is implicitly enabled.
 - A `Missing or insufficient permissions` error means the configured project's Firestore rules reject the request. The application now shows an error with a retry button instead of an indefinite skeleton.
-- Catalogues are public. The builder and "My trainings" need a Google sign-in; each coach sees only their own plans (`createdBy` is the Firebase user id).
+- Catalogues are public. Starter trainings are public too: anyone can view them, a signed-in coach can copy one, and only admins edit or delete them. The builder and "My trainings" need a Google sign-in; each coach sees only their own plans (`createdBy` is the Firebase user id).
 - Enable **Google** under Authentication → Sign-in method, and add every host that serves the app under Authentication → Settings → Authorized domains.
 - The admin editor requires a signed-in user with the **boolean custom claim `admin: true`**. Merely signing in is insufficient. Grant it with `node scripts/set-admin.js <email>` (`--remove` to revoke); this needs `serviceAccountKey.json` in the repository root. Sign in again after a claim change.
 - The browser guard is only navigation control. The deployed Firestore rules must independently enforce read/write permissions and validate documents.
-- Security rules live in `firestore.rules`: `training-plans` are private to their author, `drills` and `plays` are readable by everyone and writable by admins, everything else is denied. `npm run deploy` publishes hosting only.
+- Security rules live in `firestore.rules`: `training-plans` are private to their author except the public starter set (see `isBaseAuthor`, mirrored by `BASE_AUTHORS` in the app), `drills` and `plays` are readable by everyone and writable by admins, everything else is denied. `npm run deploy` publishes hosting only.
 - A new `training-plans` field must also be added to `isValidPlan` in the rules, otherwise saves are rejected.
 - Do not open all Firestore writes to fix local access. Change `firestore.rules` and run `npm run test:rules`.
 
@@ -34,7 +34,7 @@ Save a copy of the rules currently in the Firebase console first, then:
 
 1. Enable Google sign-in and sign in once with your own account.
 2. `node scripts/set-admin.js <email>` for every administrator.
-3. Old plans were all saved as `coach_default` and are hidden by the new rules. `node scripts/assign-legacy-trainings.js <email>` lists them; add `--apply` to give them to that account. A JSON backup is written first.
+3. Trainings by the built-in authors `coach_default`, `coach_mid` and `coach_pro` become the public starter set. Older app versions saved every visitor's plan as `coach_default`, so look through the set and delete test entries (as an admin, in the app).
 4. Deploy the app and the rules together: `npm run deploy` and `firebase deploy --only firestore:rules`. An older app version cannot load or save trainings under these rules.
 
 Firebase web configuration is public client configuration, not an authorization mechanism. Keep Admin SDK credentials out of the repository; `serviceAccountKey.json` is ignored. The existing `public/*-uploader.script..js` files write remote data and are not part of the startup workflow.

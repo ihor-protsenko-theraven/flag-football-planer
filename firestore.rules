@@ -44,18 +44,30 @@ service cloud.firestore {
       allow write: if isAdmin();
     }
 
-    // Private to the coach who created them. Admins get no access to other
-    // coaches' plans. Queries must filter by createdBy == uid.
+    // A coach's plans are private: admins get no access to them either.
+    // Plans of the built-in authors are the shared starter set: anyone reads
+    // them, only admins change them. Queries must filter by createdBy.
     match /training-plans/{planId} {
       function isOwner() {
         return isSignedIn() && resource.data.createdBy == request.auth.uid;
       }
 
-      allow read, delete: if isOwner();
+      // Keep in sync with BASE_AUTHORS in src/app/models/training.model.ts.
+      function isBaseAuthor(author) {
+        return author in ['coach_default', 'coach_mid', 'coach_pro'];
+      }
+
+      function canManage() {
+        return isOwner() || (isAdmin() && isBaseAuthor(resource.data.createdBy));
+      }
+
+      allow read: if isBaseAuthor(resource.data.createdBy) || isOwner();
+      allow delete: if canManage();
       allow create: if isSignedIn()
-        && request.resource.data.createdBy == request.auth.uid
+        && (request.resource.data.createdBy == request.auth.uid
+          || (isAdmin() && isBaseAuthor(request.resource.data.createdBy)))
         && isValidPlan(request.resource.data, planId);
-      allow update: if isOwner()
+      allow update: if canManage()
         && request.resource.data.createdBy == resource.data.createdBy
         && request.resource.data.createdAt == resource.data.createdAt
         && isValidPlan(request.resource.data, planId);

@@ -1,9 +1,9 @@
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { takeUntilDestroyed, toObservable, toSignal } from '@angular/core/rxjs-interop';
 import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import {ChangeDetectionStrategy, Component, computed, DestroyRef, inject, OnInit, signal} from '@angular/core';
 import {FormsModule} from '@angular/forms';
-import {RouterModule} from '@angular/router';
-import {BehaviorSubject, catchError, filter, of, switchMap} from 'rxjs';
+import {ActivatedRoute, RouterModule} from '@angular/router';
+import {BehaviorSubject, catchError, combineLatest, filter, map, of, switchMap} from 'rxjs';
 import {TranslateModule, TranslateService} from '@ngx-translate/core';
 import {SafeHtml} from '@angular/platform-browser';
 
@@ -11,7 +11,7 @@ import {TrainingService} from '../../services/training/training.service';
 import {ConfirmationService} from '../../services/confirmation.service';
 import {DrillUiService} from '../../services/drill/drill-ui.service';
 import {SkeletonCardComponent} from '../../components/skeleton-card/skeleton-card.component';
-import {Training} from '../../models/training.model';
+import {isBaseTraining, Training} from '../../models/training.model';
 import {DRILL_LEVELS, DrillLevel} from '../../models/drill.model';
 import {ToastService} from '../../services/toast.service';
 import {APP_ROUTES} from '../../core/constants/routes';
@@ -41,6 +41,19 @@ export class MyTrainingsComponent implements OnInit {
   private readonly confirmationService = inject(ConfirmationService);
   private readonly drillUi = inject(DrillUiService);
   private readonly toastService = inject(ToastService);
+
+  private readonly requestedTab = toSignal(
+    inject(ActivatedRoute).queryParamMap.pipe(map(params => params.get('tab')))
+  );
+  readonly isGuest = computed(() => !this.trainingService.viewer()?.uid);
+  /** Undefined until the session is known. Guests have only the starter set. */
+  readonly tab = computed<'mine' | 'base' | undefined>(() => {
+    if (!this.trainingService.viewer()) return undefined;
+    return this.isGuest() || this.requestedTab() === 'base' ? 'base' : 'mine';
+  });
+  private readonly tab$ = toObservable(this.tab).pipe(filter(tab => tab !== undefined));
+
+  readonly copyKey = computed(() => this.tab() === 'base' ? 'MY_TRAININGS.USE_AS_BASE' : 'COMMON.COPY');
 
   trainings = signal<Training[]>([]);
   isLoading = signal(true);
@@ -76,11 +89,11 @@ export class MyTrainingsComponent implements OnInit {
   }
 
   ngOnInit(): void {
-    this.reload$.pipe(
-      switchMap(() => {
+    combineLatest([this.tab$, this.reload$]).pipe(
+      switchMap(([tab]) => {
         this.isLoading.set(true);
         this.hasError.set(false);
-        return this.trainingService.getTrainings().pipe(catchError(() => {
+        return (tab === 'base' ? this.trainingService.baseTrainings$ : this.trainingService.getTrainings()).pipe(catchError(() => {
           this.hasError.set(true);
           return of([] as Training[]);
         }));
@@ -92,11 +105,14 @@ export class MyTrainingsComponent implements OnInit {
     });
   }
 
+  canManage(training: Training): boolean { return this.trainingService.canManage(training); }
+
   loadTrainings(): void { this.reload$.next(); }
 
   deleteTraining(event: Event, training: Training): void {
     event.stopPropagation();
-    const message = this.translate.instant('MY_TRAININGS.CONFIRM_DELETE', {name: training.name});
+    const message = this.translate.instant(
+      isBaseTraining(training) ? 'MY_TRAININGS.CONFIRM_DELETE_BASE' : 'MY_TRAININGS.CONFIRM_DELETE', {name: training.name});
     this.confirmationService.confirm({
       title: this.translate.instant('CONFIRMATION.TITLE'),
       message: message,
