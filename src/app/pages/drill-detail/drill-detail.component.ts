@@ -12,6 +12,7 @@ import { Drill, FirestoreDrill } from '../../models/drill.model';
 import { DrillCardComponent } from '../../components/drill-card/drill-card.component';
 import { DrillDetailSkeletonComponent } from '../../components/drill-detail-skeleton/drill-detail-skeleton.component';
 import { LocalizedDrillPipe } from '../../core/pipes/localized-drill.pipe';
+import { resolveImageUrl } from '../../core/utils/image-url';
 import { VideoPlayerModalComponent } from '../../components/video-player-modal/video-player-modal.component';
 import { APP_ROUTES } from '../../core/constants/routes';
 
@@ -58,7 +59,7 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
   private readonly PLACEHOLDER_IMAGE = 'assets/images/logo.png';
 
   get getImageUrl(): string {
-    return this.drill()?.imageUrl || this.PLACEHOLDER_IMAGE;
+    return resolveImageUrl(this.drill()?.imageUrl, this.PLACEHOLDER_IMAGE);
   }
 
   ngOnInit(): void {
