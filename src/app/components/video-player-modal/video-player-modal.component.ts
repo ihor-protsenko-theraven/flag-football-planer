@@ -68,7 +68,7 @@ export class VideoPlayerModalComponent {
       return `https://www.youtube.com/embed/${ytMatch[2]}?autoplay=1&rel=0`;
     }
 
-    const igRegExp = /instagram\.com\/(?:p|reel)\/([a-zA-Z0-9_-]+)/;
+    const igRegExp = /instagram\.com\/(?:[\w.]+\/)?(?:p|reels?)\/([a-zA-Z0-9_-]+)/;
     const igMatch = url.match(igRegExp);
     if (igMatch && igMatch[1]) {
       return `https://www.instagram.com/p/${igMatch[1]}/embed`;
