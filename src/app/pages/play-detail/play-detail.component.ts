@@ -10,6 +10,7 @@ import { VideoPlayerModalComponent } from '../../components/video-player-modal/v
 import { PlaysService } from '../../services/plays/plays.service';
 import { PlaysUiService } from '../../services/plays/plays-ui.service';
 import { LocalizedPlayPipe } from '../../core/pipes/localized-play.pipe';
+import { resolveImageUrl } from '../../core/utils/image-url';
 import { APP_ROUTES } from '../../core/constants/routes';
 
 @Component({
@@ -34,7 +35,7 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
   private readonly PLACEHOLDER_IMAGE = 'assets/images/logo.png';
 
   get getImageUrl(): string {
-    return this.play()?.imageUrl || this.PLACEHOLDER_IMAGE;
+    return resolveImageUrl(this.play()?.imageUrl, this.PLACEHOLDER_IMAGE);
   }
 
   @ViewChild(VideoPlayerModalComponent) videoPlayer!: VideoPlayerModalComponent;
