@@ -1,4 +1,7 @@
-import { computed, effect, Injectable, signal } from '@angular/core';
+import { computed, effect, inject, Injectable, signal } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { catchError, of } from 'rxjs';
+import { AuthService } from '../../core/auth/auth.service';
 import { Drill, DrillLevel } from '../../models/drill.model';
 import { BuilderDrill, Training, TrainingDrill, TrainingIdentity } from '../../models/training.model';
 
@@ -23,7 +26,10 @@ interface StoredDraft {
   identity?: TrainingIdentity;
 }
 
-const STORAGE_PREFIX = 'ffp-training-draft:';
+const STORAGE_PREFIX = 'ffp-draft:';
+/** Drafts under this prefix were shared by everyone who used the browser. */
+const UNOWNED_PREFIX = 'ffp-training-draft:';
+const GUEST = 'guest';
 const LEVELS: DrillLevel[] = ['beginner', 'intermediate', 'advanced'];
 
 const EMPTY_DRAFT: DraftContent = {
@@ -62,6 +68,8 @@ export class TrainingBuilderService {
     this._trainingDrills().reduce((sum, drill) => sum + drill.duration, 0)
   );
 
+  /** Whose drafts are in use: a user id or GUEST. Undefined until Firebase restores the session. */
+  private readonly owner = signal<string | undefined>(undefined);
   private readonly _slot = signal<DraftSlot>('new');
   private readonly _status = signal<DraftStatus>('clean');
   private readonly pristine = signal(EMPTY_DRAFT);
@@ -85,7 +93,11 @@ export class TrainingBuilderService {
   readonly isDirty = computed(() => this.snapshot() !== this.fingerprint(this.pristine()));
 
   constructor() {
-    this.load('new', EMPTY_DRAFT);
+    this.removeUnownedDrafts();
+    inject(AuthService).user$.pipe(
+      catchError(() => of(null)),
+      takeUntilDestroyed()
+    ).subscribe(user => this.switchOwner(user?.uid ?? GUEST));
     effect(() => this.persist());
   }
 
@@ -216,6 +228,31 @@ export class TrainingBuilderService {
     );
   }
 
+  /**
+   * Shows the drafts of another account. Guests can only pick drills in the catalog, so what they
+   * have picked joins the draft of the account they sign in to.
+   */
+  private switchOwner(owner: string): void {
+    const previous = this.owner();
+    if (owner === previous) return;
+    this.persist();
+
+    const wasGuest = previous === undefined || previous === GUEST;
+    const picked = wasGuest && this._slot() === 'new' ? this._trainingDrills() : [];
+    if (previous === GUEST) this.remove('new');
+
+    this.owner.set(owner);
+    if (previous === undefined) {
+      this.load(this._slot(), this.pristine());
+    } else {
+      this.load('new', EMPTY_DRAFT);
+    }
+    if (picked.length) {
+      this._trainingDrills.update(drills => [...drills, ...picked].map((drill, order) => ({ ...drill, order })));
+    }
+    this.persist();
+  }
+
   private load(slot: DraftSlot, initial: DraftContent): void {
     const source = this.fingerprint(initial);
     const stored = this.read(slot);
@@ -252,10 +289,17 @@ export class TrainingBuilderService {
     ]);
   }
 
+  private storageKey(slot: DraftSlot): string | null {
+    const owner = this.owner();
+    return owner === undefined ? null : `${STORAGE_PREFIX}${owner}:${slot}`;
+  }
+
   private persist(): void {
     const slot = this._slot();
+    const key = this.storageKey(slot);
     const content = this.content();
     const identity = this.identity();
+    if (!key) return;
     if (!this.isDirty()) {
       this.remove(slot);
       return;
@@ -269,15 +313,17 @@ export class TrainingBuilderService {
       identity
     };
     try {
-      localStorage.setItem(STORAGE_PREFIX + slot, JSON.stringify(draft));
+      localStorage.setItem(key, JSON.stringify(draft));
     } catch {
       // Storage is full or blocked: the draft then lives only until the page is refreshed
     }
   }
 
   private read(slot: DraftSlot): StoredDraft | null {
+    const key = this.storageKey(slot);
+    if (!key) return null;
     try {
-      const draft = JSON.parse(localStorage.getItem(STORAGE_PREFIX + slot) ?? 'null');
+      const draft = JSON.parse(localStorage.getItem(key) ?? 'null');
       return this.isStoredDraft(draft) ? draft : null;
     } catch {
       return null;
@@ -285,8 +331,20 @@ export class TrainingBuilderService {
   }
 
   private remove(slot: DraftSlot): void {
+    const key = this.storageKey(slot);
+    if (!key) return;
     try {
-      localStorage.removeItem(STORAGE_PREFIX + slot);
+      localStorage.removeItem(key);
+    } catch {
+      // Storage is blocked, so there is nothing to remove
+    }
+  }
+
+  private removeUnownedDrafts(): void {
+    try {
+      Object.keys(localStorage)
+        .filter(key => key.startsWith(UNOWNED_PREFIX))
+        .forEach(key => localStorage.removeItem(key));
     } catch {
       // Storage is blocked, so there is nothing to remove
     }

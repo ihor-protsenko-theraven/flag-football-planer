@@ -9,6 +9,7 @@ import { TrainingService } from '../../services/training/training.service';
 import { DrillService } from '../../services/drill/drill.service';
 import { DrillUiService } from '../../services/drill/drill-ui.service';
 import { ConfirmationService } from '../../services/confirmation.service';
+import { AuthService } from '../../core/auth/auth.service';
 import { ToastService } from '../../services/toast.service';
 import { Drill } from '../../models/drill.model';
 import { Training } from '../../models/training.model';
@@ -62,6 +63,7 @@ describe('TrainingBuilderComponent', () => {
           getCategoryStyle: () => '', getLevelStyle: () => '', getCategoryIcon: () => '', getLevelIcon: () => ''
         } },
         { provide: ConfirmationService, useValue: { confirm } },
+        { provide: AuthService, useValue: { user$: of({ uid: 'ann' }) } },
         { provide: ToastService, useValue: { success, error } }
       ]
     });
