@@ -1,9 +1,13 @@
-// Adds the plays from scripts/data/instagram-plays.json to Firestore.
-// Plays that already exist are skipped, so edits made in the admin panel are kept.
+// Adds the plays and drills taken from Instagram to Firestore.
+// Documents that already exist are skipped, so edits made in the admin panel are kept.
 //   node scripts/import-instagram-plays.js          (dry run, changes nothing)
 //   node scripts/import-instagram-plays.js --write
 const admin = require('./admin-app');
-const plays = require('./data/instagram-plays.json');
+
+const collections = {
+  plays: require('./data/instagram-plays.json'),
+  drills: require('./data/instagram-drills.json'),
+};
 
 async function main() {
   const [flag] = process.argv.slice(2);
@@ -12,23 +16,31 @@ async function main() {
   }
 
   const db = admin.firestore();
-  const refs = plays.map((play) => db.collection('plays').doc(play.id));
-  const snapshots = await db.getAll(...refs);
-  const missing = plays.filter((_, index) => !snapshots[index].exists);
+  const batch = db.batch();
+  let count = 0;
 
-  console.log(`${plays.length - missing.length} already in Firestore, ${missing.length} to add.`);
-  missing.forEach((play) => console.log(`  ${play.id}: ${play.translations.en.name}`));
-  if (!missing.length) return;
+  for (const [name, items] of Object.entries(collections)) {
+    const refs = items.map((item) => db.collection(name).doc(item.id));
+    const snapshots = await db.getAll(...refs);
+    const missing = items.filter((_, index) => !snapshots[index].exists);
+    count += missing.length;
+
+    console.log(`${name}: ${items.length - missing.length} already in Firestore, ${missing.length} to add.`);
+    for (const item of missing) {
+      console.log(`  ${item.id}: ${item.translations.en.name}`);
+      // create() fails instead of overwriting if the document appeared in the meantime.
+      batch.create(db.collection(name).doc(item.id), item);
+    }
+  }
+
+  if (!count) return;
   if (!flag) {
     console.log('Dry run. Repeat with --write to add them.');
     return;
   }
 
-  const batch = db.batch();
-  // create() fails instead of overwriting if a play appeared in the meantime.
-  missing.forEach((play) => batch.create(db.collection('plays').doc(play.id), play));
   await batch.commit();
-  console.log(`Added ${missing.length} plays.`);
+  console.log(`Added ${count} documents.`);
 }
 
 main().catch((error) => {

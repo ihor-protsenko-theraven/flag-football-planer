@@ -1,0 +1,573 @@
+[
+  {
+    "id": "ig-Dgz4aiDozQL",
+    "duration": 10,
+    "category": "offense",
+    "level": "beginner",
+    "imageUrl": "assets/images/drills/instagram/Dgz4aiDozQL.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dgz4aiDozQL/",
+    "createdAt": "2026-12-30T10:59:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Route Tree 1-9",
+        "description": "Receivers learn the nine basic routes by number. Odd numbers break to the sideline, even numbers break to the middle. Video and idea: @flagiq.lab.",
+        "instructions": [
+          "Line up receivers on the line with the sideline on one side.",
+          "Walk through routes 1-9 one by one: 1 flat, 2 slant, 3 comeback, 4 curl, 5 out, 6 dig, 7 corner, 8 post, 9 go.",
+          "Repeat at half speed: the coach calls a number, the receiver runs the route.",
+          "Finish at full speed with a pass from the QB."
+        ],
+        "coachingTips": [
+          "Ask before the snap: odd or even, sideline or middle?",
+          "The first steps must look the same on every route.",
+          "If the rush is fast, choose short routes 1 and 2.",
+          "Numbering can differ between playbooks."
+        ],
+        "equipment": [
+          "Footballs",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Дерево маршрутів 1–9",
+        "description": "Ресивери вивчають дев’ять базових маршрутів за номерами. Непарні номери повертають до бокової, парні в центр. Відео та ідея: @flagiq.lab.",
+        "instructions": [
+          "Поставте ресиверів на лінію так, щоб з одного боку була бокова.",
+          "Пройдіть пішки маршрути 1–9: 1 флет, 2 слент, 3 камбек, 4 керл, 5 аут, 6 діг, 7 корнер, 8 пост, 9 гоу.",
+          "Повторіть на пів швидкості: тренер називає номер, ресивер біжить маршрут.",
+          "Завершіть на повній швидкості з пасом від квотербека."
+        ],
+        "coachingTips": [
+          "Питайте перед стартом: парний чи непарний, до бокової чи в центр?",
+          "Перші кроки мають бути однаковими в усіх маршрутах.",
+          "Якщо раш швидкий, обирайте короткі маршрути 1 і 2.",
+          "В інших плейбуках номери можуть відрізнятися."
+        ],
+        "equipment": [
+          "М’ячі",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-Dg-Q3bOoMRx",
+    "duration": 12,
+    "category": "offense",
+    "level": "intermediate",
+    "imageUrl": "assets/images/drills/instagram/Dg-Q3bOoMRx.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dg-Q3bOoMRx/",
+    "createdAt": "2026-12-30T10:58:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Double Moves",
+        "description": "The receiver sells one route and then runs another. Three moves: stop-and-go, slant-and-go, post-corner. Video and idea: @flagiq.lab.",
+        "instructions": [
+          "Put a receiver against a corner.",
+          "Stop-and-go (1): run a hitch, stop, show the hands, then go deep.",
+          "Slant-and-go (2): fake the slant, then burst up the field.",
+          "Post-corner (3): break to the post, then snap back to the corner.",
+          "Do 2-3 reps of each move, then switch roles. Add the QB for the last reps."
+        ],
+        "coachingTips": [
+          "The first route must look real: eyes, shoulders and hands.",
+          "The QB waits until the defender bites, fakes a throw and only then throws.",
+          "Start at half speed."
+        ],
+        "equipment": [
+          "Footballs",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Подвійні рухи",
+        "description": "Ресивер показує один маршрут, а біжить інший. Три рухи: стоп-енд-гоу, слент-енд-гоу, пост-корнер. Відео та ідея: @flagiq.lab.",
+        "instructions": [
+          "Поставте ресивера проти корнера.",
+          "Стоп-енд-гоу (1): хітч, зупинка, показати руки, потім углиб.",
+          "Слент-енд-гоу (2): показати слент, потім ривок угору.",
+          "Пост-корнер (3): поворот на пост, потім різко в кут.",
+          "По 2–3 повтори кожного руху, потім зміна ролей. В останніх повторах додайте квотербека."
+        ],
+        "coachingTips": [
+          "Перший маршрут має виглядати справжнім: очі, плечі, руки.",
+          "Квотербек чекає, доки захисник купиться, показує кидок і лише тоді кидає.",
+          "Починайте на пів швидкості."
+        ],
+        "equipment": [
+          "М’ячі",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DhA3dO8hWqu",
+    "duration": 10,
+    "category": "passing",
+    "level": "intermediate",
+    "imageUrl": "assets/images/drills/instagram/DhA3dO8hWqu.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhA3dO8hWqu/",
+    "createdAt": "2026-12-30T10:57:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Count the Deep Defenders",
+        "description": "The QB learns to name the coverage right after the snap by counting how many defenders stay deep. Video and idea: @flagiq.lab.",
+        "instructions": [
+          "Set up five defenders: one of them is the rusher, 7 yards away.",
+          "The coach quietly shows the defense a number: 0 (man), 1, 2 or 3 deep defenders.",
+          "On the snap the defense moves into that coverage.",
+          "The QB drops back and calls out the number within two seconds.",
+          "Add receivers and a throw to the open zone."
+        ],
+        "coachingTips": [
+          "Look at the middle of the field first: is there one safety, or two at the sides?",
+          "Cover 2 leaves the middle open, Cover 1 the deep sidelines, Cover 3 the flats.",
+          "Start by walking, then add speed."
+        ],
+        "equipment": [
+          "Football",
+          "Cones",
+          "Flags"
+        ]
+      },
+      "uk": {
+        "name": "Порахуй глибоких",
+        "description": "Квотербек учиться називати покриття одразу після снепу: рахує, скільки захисників лишилося на глибині. Відео та ідея: @flagiq.lab.",
+        "instructions": [
+          "Поставте п’ятьох захисників: один із них рашер на 7 ярдах.",
+          "Тренер непомітно показує захисту число: 0 (персональний), 1, 2 або 3 глибокі захисники.",
+          "На снеп захист розходиться в це покриття.",
+          "Квотербек відходить назад і за дві секунди називає число вголос.",
+          "Додайте ресиверів і пас у вільну зону."
+        ],
+        "coachingTips": [
+          "Спочатку дивіться в центр поля: там один сейфті чи двоє по боках?",
+          "Cover 2 відкриває центр, Cover 1 глибокі бокові, Cover 3 флети.",
+          "Почніть пішки, потім додайте швидкість."
+        ],
+        "equipment": [
+          "М’яч",
+          "Конуси",
+          "Прапорці"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DhfrscVhs1T",
+    "duration": 8,
+    "category": "passing",
+    "level": "intermediate",
+    "imageUrl": "assets/images/drills/instagram/DhfrscVhs1T.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhfrscVhs1T/",
+    "createdAt": "2026-12-30T10:56:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Late Step vs the Blitzer",
+        "description": "The QB does not run from the blitzer. He lets him come and leaves the spot with one late step. Video and idea: @flagiq.lab.",
+        "instructions": [
+          "Put a blitzer more than 7 yards from the line with a raised hand, over the throwing shoulder of the QB.",
+          "Mark the spot where the QB catches the snap.",
+          "On the snap the blitzer runs straight at that spot.",
+          "The QB waits, shows left (1), then takes one hard step right (2) and throws.",
+          "Do 5-6 reps, then change roles. Mirror it for a left-handed QB."
+        ],
+        "coachingTips": [
+          "Find the raised hand before the snap.",
+          "A step that is too early lets the blitzer change direction.",
+          "No time? Throw into the space the blitzer has just left.",
+          "Start at half speed and without contact."
+        ],
+        "equipment": [
+          "Football",
+          "Cones",
+          "Flags"
+        ]
+      },
+      "uk": {
+        "name": "Пізній крок проти бліцера",
+        "description": "Квотербек не тікає від бліцера, а підпускає його і в останню мить звільняє місце одним кроком. Відео та ідея: @flagiq.lab.",
+        "instructions": [
+          "Поставте бліцера далі ніж за 7 ярдів від лінії з піднятою рукою, навпроти кидкового плеча квотербека.",
+          "Позначте місце, де квотербек ловить снеп.",
+          "На снеп бліцер біжить прямо в цю точку.",
+          "Квотербек чекає, показує ліворуч (1), потім робить різкий крок праворуч (2) і кидає.",
+          "5–6 повторів, потім зміна ролей. Для шульги все дзеркально."
+        ],
+        "coachingTips": [
+          "До снепу знайдіть підняту руку.",
+          "Зарано зроблений крок дає бліцеру змінити напрямок.",
+          "Немає часу? Кидайте туди, звідки бліцер щойно пішов.",
+          "Починайте на пів швидкості й без контакту."
+        ],
+        "equipment": [
+          "М’яч",
+          "Конуси",
+          "Прапорці"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DhF6_EQtLbX",
+    "duration": 8,
+    "category": "defense",
+    "level": "intermediate",
+    "imageUrl": "assets/images/drills/instagram/DhF6_EQtLbX.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhF6_EQtLbX/",
+    "createdAt": "2026-12-30T10:55:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Rush Angle",
+        "description": "The rusher picks the angle before the snap and takes away the strong side of the QB. Video and idea: @flagiq.lab.",
+        "instructions": [
+          "Mark the rush point with a cone more than 7 yards from the line, over the throwing shoulder of the QB.",
+          "The rusher stands behind the cone and raises one hand before the snap.",
+          "On the snap he runs in one straight line to the spot where the QB caught the ball.",
+          "The QB has to leave to his weak side and throw across the body.",
+          "Do 4-5 reps, then change roles."
+        ],
+        "coachingTips": [
+          "Right of way works only on a straight line, so do not bend the run.",
+          "Choose the angle when you line up, not on the move.",
+          "Corners: watch how much less field you have to cover."
+        ],
+        "equipment": [
+          "Football",
+          "Cones",
+          "Flags"
+        ]
+      },
+      "uk": {
+        "name": "Кут рашу",
+        "description": "Рашер обирає кут ще до снепу і забирає у квотербека сильний бік. Відео та ідея: @flagiq.lab.",
+        "instructions": [
+          "Поставте конус далі ніж за 7 ярдів від лінії, навпроти кидкового плеча квотербека.",
+          "Рашер стає за конусом і піднімає руку до снепу.",
+          "На снеп біжить однією прямою в точку, де квотербек зловив м’яч.",
+          "Квотербек змушений іти у слабкий бік і кидати через корпус.",
+          "4–5 повторів, потім зміна ролей."
+        ],
+        "coachingTips": [
+          "Право дороги діє лише на прямій, тож не біжіть дугою.",
+          "Обирайте кут, коли стаєте на позицію, а не на ходу.",
+          "Корнери: зверніть увагу, наскільки менше поля лишається закривати."
+        ],
+        "equipment": [
+          "М’яч",
+          "Конуси",
+          "Прапорці"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DhNpbEHpcEB",
+    "duration": 10,
+    "category": "defense",
+    "level": "intermediate",
+    "imageUrl": "assets/images/drills/instagram/DhNpbEHpcEB.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhNpbEHpcEB/",
+    "createdAt": "2026-12-30T10:54:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Corner: Inside Leverage",
+        "description": "The corner takes away the middle first and lets the sideline help him. Video and idea: @flagiq.lab.",
+        "instructions": [
+          "The corner stands about 5 yards off, one step inside the shoulder of the receiver.",
+          "The receiver runs a slant, drag or dig: the corner stays between him and the middle.",
+          "The receiver breaks outside: the corner lets him go, then drives on the ball and pulls the flag.",
+          "Alternate inside and outside routes, 6 reps, then change roles."
+        ],
+        "coachingTips": [
+          "Eyes on the hips of the receiver.",
+          "No contact at the line: position and distance are your tools.",
+          "A throw to the sideline takes longer, so there is time to close."
+        ],
+        "equipment": [
+          "Football",
+          "Cones",
+          "Flags"
+        ]
+      },
+      "uk": {
+        "name": "Корнер: закрий центр",
+        "description": "Корнер спочатку забирає центр, а бокова лінія йому допомагає. Відео та ідея: @flagiq.lab.",
+        "instructions": [
+          "Корнер стоїть приблизно за 5 ярдів, на крок усередину від плеча ресивера.",
+          "Ресивер біжить слент, драг або діг: корнер лишається між ним і центром.",
+          "Ресивер іде назовні: корнер відпускає, потім вибігає на м’яч і знімає прапорець.",
+          "Чергуйте маршрути всередину й назовні, 6 повторів, потім зміна ролей."
+        ],
+        "coachingTips": [
+          "Очі на стегнах ресивера.",
+          "Без контакту на лінії: працюють позиція і дистанція.",
+          "Пас до бокової летить довше, тож є час закрити."
+        ],
+        "equipment": [
+          "М’яч",
+          "Конуси",
+          "Прапорці"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DhahZDFM-bz",
+    "duration": 8,
+    "category": "flag_pulling",
+    "level": "beginner",
+    "imageUrl": "assets/images/drills/instagram/DhahZDFM-bz.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhahZDFM-bz/",
+    "createdAt": "2026-12-30T10:53:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Hips, Feet, Grab",
+        "description": "Three habits that fix missed flags: watch the hips, slow the feet, grab the flag high. Video and idea: @flagiq.lab.",
+        "instructions": [
+          "One runner with a ball, one defender, a lane 5 yards wide.",
+          "Hips (1): the runner fakes with ball and shoulders, the defender only follows the hips.",
+          "Feet (2): two yards out the defender slows down, takes short steps and gets low.",
+          "Grab (3): takes the flag right at the belt and pulls down.",
+          "Do each step separately, then all together, 5 reps each."
+        ],
+        "coachingTips": [
+          "Say it out loud: hips, feet, grab.",
+          "Fakes move the ball and the head, the hips go where the runner goes.",
+          "A flag grabbed by the tip slips out of the hand."
+        ],
+        "equipment": [
+          "Flags",
+          "Football",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Стегна, ноги, хват",
+        "description": "Три звички, які виправляють промахи: дивись на стегна, сповільни ноги, бери прапорець високо. Відео та ідея: @flagiq.lab.",
+        "instructions": [
+          "Один бігун із м’ячем, один захисник, коридор 5 ярдів завширшки.",
+          "Стегна (1): бігун фінтує м’ячем і плечима, захисник стежить лише за стегнами.",
+          "Ноги (2): за два ярди захисник сповільнюється, дрібно ступає й сідає нижче.",
+          "Хват (3): бере прапорець біля самого пояса й тягне вниз.",
+          "Спершу кожен крок окремо, потім разом, по 5 повторів."
+        ],
+        "coachingTips": [
+          "Промовляйте вголос: стегна, ноги, хват.",
+          "Фінти рухають м’яч і голову, а стегна йдуть туди, куди біжить гравець.",
+          "Прапорець, узятий за кінчик, вислизає з руки."
+        ],
+        "equipment": [
+          "Прапорці",
+          "М’яч",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DhEk_FgkSV9",
+    "duration": 6,
+    "category": "flag_pulling",
+    "level": "beginner",
+    "imageUrl": "assets/images/drills/instagram/DhEk_FgkSV9.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhEk_FgkSV9/",
+    "createdAt": "2026-12-30T10:52:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Breakdown and Pull",
+        "description": "For kids who run at full speed past the runner: brake, get low, then pull. Video and idea: @sixplaycoach.",
+        "instructions": [
+          "The defender starts at a cone 8 yards from the runner (1).",
+          "He sprints in and at 3 yards chops the feet, gets low and opens the arms (2).",
+          "The runner makes one move to a side (3).",
+          "The defender mirrors that move, pulls the flag and holds it up high.",
+          "Change roles after every rep."
+        ],
+        "coachingTips": [
+          "Say it out loud: chop, sink, pull.",
+          "Six minutes at every practice are enough.",
+          "First reps at half speed."
+        ],
+        "equipment": [
+          "Flags",
+          "Cones",
+          "Football"
+        ]
+      },
+      "uk": {
+        "name": "Загальмуй і зніми",
+        "description": "Для дітей, які на повній швидкості пролітають повз бігуна: загальмуй, сядь нижче, зніми прапорець. Відео та ідея: @sixplaycoach.",
+        "instructions": [
+          "Захисник стартує від конуса за 8 ярдів від бігуна (1).",
+          "Біжить і за 3 ярди дрібно ступає, сідає нижче й розводить руки (2).",
+          "Бігун робить один рух убік (3).",
+          "Захисник повторює рух, знімає прапорець і піднімає його вгору.",
+          "Після кожного повтору зміна ролей."
+        ],
+        "coachingTips": [
+          "Промовляйте вголос: дрібно, нижче, знімай.",
+          "Шести хвилин на кожному тренуванні досить.",
+          "Перші повтори на пів швидкості."
+        ],
+        "equipment": [
+          "Прапорці",
+          "Конуси",
+          "М’яч"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DhZLSiFm7Ud",
+    "duration": 6,
+    "category": "passing",
+    "level": "beginner",
+    "imageUrl": "assets/images/drills/instagram/DhZLSiFm7Ud.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhZLSiFm7Ud/",
+    "createdAt": "2026-12-30T10:51:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Diamond Hands",
+        "description": "Two hand shapes for kids who drop easy passes, trained in a triangle of three. Video and idea: @sixplaycoach.",
+        "instructions": [
+          "Three players stand in a triangle, about 5 yards apart.",
+          "Ball above the chest: thumbs together, hands make a diamond.",
+          "Ball below the chest: little fingers together, hands make a bowl.",
+          "Catch, say \"tuck\", hide the ball at the side, then throw to the next player.",
+          "Ten catches, then change direction."
+        ],
+        "coachingTips": [
+          "Hands catch the ball, not the chest.",
+          "Eyes follow the ball into the hands.",
+          "Move closer if there are many drops."
+        ],
+        "equipment": [
+          "Football"
+        ]
+      },
+      "uk": {
+        "name": "Руки ромбом",
+        "description": "Два положення рук для дітей, які гублять легкі паси. Працюємо втрьох у трикутнику. Відео та ідея: @sixplaycoach.",
+        "instructions": [
+          "Троє гравців стають трикутником, приблизно за 5 ярдів один від одного.",
+          "М’яч вище грудей: великі пальці разом, руки ромбом.",
+          "М’яч нижче грудей: мізинці разом, руки чашею.",
+          "Зловити, сказати «сховав», притиснути м’яч до боку й кинути наступному.",
+          "Десять прийомів, потім зміна напрямку."
+        ],
+        "coachingTips": [
+          "М’яч ловлять руки, а не груди.",
+          "Очі ведуть м’яч до самих рук.",
+          "Якщо багато втрат, станьте ближче."
+        ],
+        "equipment": [
+          "М’яч"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-Dhjeh4JDWZ3",
+    "duration": 5,
+    "category": "warmup",
+    "level": "beginner",
+    "imageUrl": "assets/images/drills/instagram/Dhjeh4JDWZ3.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dhjeh4JDWZ3/",
+    "createdAt": "2026-12-30T10:50:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Find Your Cone",
+        "description": "Kids learn where to stand: one colored cone for every position in the formation. Video and idea: @sixplaycoach.",
+        "instructions": [
+          "Put one colored cone on each of the five spots of the formation.",
+          "Give every player a color.",
+          "Call the formation: everybody sprints to their cone and freezes.",
+          "Go back and repeat with another formation.",
+          "After about two weeks take the cones away."
+        ],
+        "coachingTips": [
+          "Freeze means nobody moves until the coach checks.",
+          "Keep the colors the same for each position.",
+          "Make it a race between two teams."
+        ],
+        "equipment": [
+          "Cones in five colors"
+        ]
+      },
+      "uk": {
+        "name": "Знайди свій конус",
+        "description": "Діти запам’ятовують, де стояти: на кожну позицію свій кольоровий конус. Відео та ідея: @sixplaycoach.",
+        "instructions": [
+          "Поставте по одному кольоровому конусу на п’ять місць формування.",
+          "Дайте кожному гравцеві колір.",
+          "Назвіть формування: усі біжать до своїх конусів і завмирають.",
+          "Поверніться і повторіть з іншим формуванням.",
+          "Приблизно за два тижні приберіть конуси."
+        ],
+        "coachingTips": [
+          "«Завмерли» означає, що ніхто не рухається, доки тренер не перевірить.",
+          "Тримайте для позиції той самий колір.",
+          "Зробіть змагання між двома командами."
+        ],
+        "equipment": [
+          "Конуси п’яти кольорів"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DhRc7DYErG8",
+    "duration": 8,
+    "category": "offense",
+    "level": "beginner",
+    "imageUrl": "assets/images/drills/instagram/DhRc7DYErG8.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhRc7DYErG8/",
+    "createdAt": "2026-12-30T10:49:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Freeze: No Screening",
+        "description": "Running next to the ball carrier is a penalty. The drill teaches teammates to stop in time. Video and idea: @sixplaycoach.",
+        "instructions": [
+          "Walk through any run play at half speed.",
+          "When the runner crosses the line of scrimmage, the coach shouts \"Freeze!\".",
+          "Everybody except the runner stops where they are.",
+          "Check: is anyone standing in the way of a defender next to the runner?",
+          "Repeat 5-6 times, then without the command."
+        ],
+        "coachingTips": [
+          "Praise the players who stopped on their own.",
+          "After a hand-off teammates run away from the ball, not along with it.",
+          "Check the penalty distance in the rules of your league."
+        ],
+        "equipment": [
+          "Football",
+          "Cones",
+          "Flags"
+        ]
+      },
+      "uk": {
+        "name": "Завмри: без блоків",
+        "description": "Бігти поруч із гравцем, який несе м’яч, це штраф. Вправа вчить партнерів вчасно зупинятися. Відео та ідея: @sixplaycoach.",
+        "instructions": [
+          "Розіграйте будь-який біговий плей на пів швидкості.",
+          "Коли бігун перетинає лінію скримеджу, тренер кричить «Завмри!».",
+          "Усі, крім бігуна, зупиняються на місці.",
+          "Перевірте: чи не стоїть хтось на шляху захисника поруч із бігуном?",
+          "5–6 повторів, потім без команди."
+        ],
+        "coachingTips": [
+          "Хваліть тих, хто зупинився сам.",
+          "Після передачі в руки партнери біжать від м’яча, а не разом із ним.",
+          "Розмір штрафу дивіться у правилах вашої ліги."
+        ],
+        "equipment": [
+          "М’яч",
+          "Конуси",
+          "Прапорці"
+        ]
+      }
+    }
+  }
+]

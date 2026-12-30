@@ -1202,5 +1202,1192 @@
       }
     },
     "createdAt": "2026-12-30T11:25:00.000Z"
+  },
+  {
+    "id": "ig-DEkoXRdtMj0",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DEkoXRdtMj0.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEkoXRdtMj0/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico: Double Motion Right",
+        "description": "Y goes in motion across the formation while Z shifts toward the QB, so the defense has to sort out both sides again.",
+        "keyPoints": [
+          "Y: motion from the left all the way to the right.",
+          "Z: shifts from behind X toward the QB.",
+          "C: straight up, then deep to the right.",
+          "X: straight up the right side."
+        ]
+      },
+      "uk": {
+        "name": "Мексика: Подвійний моушн праворуч",
+        "description": "Y рухається через усе формування, а Z зміщується до квотербека, тож захисту доводиться заново розбирати обидва боки.",
+        "keyPoints": [
+          "Y: моушн зліва через усе поле праворуч.",
+          "Z: зміщується з-за X до квотербека.",
+          "C: прямо, потім углиб праворуч.",
+          "X: прямо вгору правою стороною."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:59:00.000Z"
+  },
+  {
+    "id": "ig-DEhjtwJNTuQ",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DEhjtwJNTuQ.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEhjtwJNTuQ/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Spain: Bunch Split",
+        "description": "A tight formation on the goal line opens in four directions at once.",
+        "keyPoints": [
+          "Y: straight up, then deep to the left.",
+          "Z: straight up, then deep to the right.",
+          "X: turns inside behind Z and crosses to the middle.",
+          "C: releases to the right flat."
+        ]
+      },
+      "uk": {
+        "name": "Іспанія: Банч у різні боки",
+        "description": "Щільне формування біля залікової одразу розходиться в чотири боки.",
+        "keyPoints": [
+          "Y: прямо, потім углиб ліворуч.",
+          "Z: прямо, потім углиб праворуч.",
+          "X: повертає всередину за Z і йде в центр.",
+          "C: виходить у флет праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:58:00.000Z"
+  },
+  {
+    "id": "ig-DEdbGVLtW4y",
+    "category": "defense_scheme",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DEdbGVLtW4y.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEdbGVLtW4y/",
+    "personnel": "5v5",
+    "formation": "1 deep",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "U15: Zone 1-3",
+        "description": "One deep safety, three short zones and a blitzer.",
+        "keyPoints": [
+          "BL: rushes the QB.",
+          "Two CB: drop into the outside short zones.",
+          "LB: covers the short middle.",
+          "SS: covers the whole deep middle."
+        ]
+      },
+      "uk": {
+        "name": "U15: Зона 1-3",
+        "description": "Один глибокий сейфті, три короткі зони і бліцер.",
+        "keyPoints": [
+          "BL: рашить квотербека.",
+          "Два CB: відходять у крайні короткі зони.",
+          "LB: закриває коротку зону в центрі.",
+          "SS: закриває всю глибину по центру."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:57:00.000Z"
+  },
+  {
+    "id": "ig-DEavw7Cx7V3",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DEavw7Cx7V3.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEavw7Cx7V3/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico: Backfield Motion and Rollout",
+        "description": "X runs behind the QB to the left while the QB rolls right, and Z works back across the whole end zone.",
+        "keyPoints": [
+          "X: drops back and runs behind the QB to the left.",
+          "Q: rolls right.",
+          "Z: deep to the right, then back across the field to the left.",
+          "Y: straight up, then across to the middle.",
+          "C: diagonal to the left sideline."
+        ]
+      },
+      "uk": {
+        "name": "Мексика: Моушн за QB і ролаут",
+        "description": "X біжить за квотербеком ліворуч, квотербек зміщується праворуч, а Z повертається через усю залікову.",
+        "keyPoints": [
+          "X: відходить назад і біжить за квотербеком ліворуч.",
+          "Q: зміщується праворуч.",
+          "Z: углиб праворуч, потім назад через поле ліворуч.",
+          "Y: прямо, потім у центр.",
+          "C: діагональ до лівої бокової."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:56:00.000Z"
+  },
+  {
+    "id": "ig-DEXOc3vtrys",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DEXOc3vtrys.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEXOc3vtrys/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Canada: Deep Cross with Center Release",
+        "description": "Three routes flood the right side while the center slips out to the left behind the line.",
+        "keyPoints": [
+          "Y: up, then a long deep route to the right.",
+          "Z: up, then breaks to the right sideline.",
+          "X: turns inside and crosses to the middle.",
+          "C: drops back to the left, then turns up the field.",
+          "Q: moves to the right."
+        ]
+      },
+      "uk": {
+        "name": "Канада: Глибокий крос і вихід центру",
+        "description": "Три маршрути вантажать правий бік, а центр тихо виходить ліворуч за лінією.",
+        "keyPoints": [
+          "Y: прямо, потім довгий глибокий маршрут праворуч.",
+          "Z: прямо, потім до правої бокової.",
+          "X: повертає всередину і йде в центр.",
+          "C: відходить назад ліворуч, потім повертає вгору.",
+          "Q: зміщується праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:55:00.000Z"
+  },
+  {
+    "id": "ig-DEVxrHVtssy",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DEVxrHVtssy.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEVxrHVtssy/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Ukraine: Center Loop",
+        "description": "The center circles around Y and comes back into the middle, where Z arrives from the other side.",
+        "keyPoints": [
+          "C: goes left, circles around Y and comes back to the middle.",
+          "Z: straight up, then deep to the middle.",
+          "Y and X: straight up the field."
+        ]
+      },
+      "uk": {
+        "name": "Україна: Центр в обхід",
+        "description": "Центр обходить Y по дузі й повертається в центр, куди з іншого боку приходить Z.",
+        "keyPoints": [
+          "C: іде ліворуч, обходить Y і повертається в центр.",
+          "Z: прямо, потім углиб у центр.",
+          "Y і X: прямо вгору полем."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:54:00.000Z"
+  },
+  {
+    "id": "ig-DEUdvb1NDRb",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DEUdvb1NDRb.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEUdvb1NDRb/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Canada: Deep Crosser from Twins",
+        "description": "Z crosses the whole field deep behind the short routes.",
+        "keyPoints": [
+          "Z: up, then a deep crossing route to the right.",
+          "Y: turns inside and crosses at 5 yards.",
+          "X: short fake inside, then back to the sideline.",
+          "C: releases to the left."
+        ]
+      },
+      "uk": {
+        "name": "Канада: Глибокий крос із твінсів",
+        "description": "Z перетинає все поле на глибині за короткими маршрутами.",
+        "keyPoints": [
+          "Z: прямо, потім глибокий крос праворуч.",
+          "Y: повертає всередину й іде кросом на 5 ярдах.",
+          "X: короткий фейк усередину, потім до бокової.",
+          "C: виходить ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:53:00.000Z"
+  },
+  {
+    "id": "ig-DES_LxERGUt",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DES_LxERGUt.webp",
+    "videoUrl": "https://www.instagram.com/reel/DES_LxERGUt/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Ukraine: Bunch Wheel",
+        "description": "Y and Z cross up the middle and X wheels out of the bunch to the right.",
+        "keyPoints": [
+          "X: runs behind the line to the right, then up the field.",
+          "Z: straight up, then deep to the right.",
+          "Y: straight up, then deep to the left.",
+          "C: straight up and stops at 5 yards."
+        ]
+      },
+      "uk": {
+        "name": "Україна: Віл із банчу",
+        "description": "Y та Z перехрещуються в центрі, а X виходить із банчу у «віл» праворуч.",
+        "keyPoints": [
+          "X: біжить за лінією праворуч, потім угору.",
+          "Z: прямо, потім углиб праворуч.",
+          "Y: прямо, потім углиб ліворуч.",
+          "C: прямо і зупинка на 5 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:52:00.000Z"
+  },
+  {
+    "id": "ig-DES9OS2RDBt",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DES9OS2RDBt.webp",
+    "videoUrl": "https://www.instagram.com/reel/DES9OS2RDBt/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Japan: Motion Go",
+        "description": "Z starts next to the center, goes in motion past X and runs deep up the left side.",
+        "keyPoints": [
+          "Z: motion to the left past X, then straight up.",
+          "X: steps back behind the line.",
+          "Y: straight up the field.",
+          "C: runs behind Y to the right, then turns up."
+        ]
+      },
+      "uk": {
+        "name": "Японія: Моушн і вихід углиб",
+        "description": "Z стартує біля центру, моушном проходить повз X і йде вглиб лівою стороною.",
+        "keyPoints": [
+          "Z: моушн ліворуч повз X, потім прямо вгору.",
+          "X: крок назад за лінію.",
+          "Y: прямо вгору полем.",
+          "C: біжить за Y праворуч і повертає вгору."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:51:00.000Z"
+  },
+  {
+    "id": "ig-DEH3BGHtYrK",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DEH3BGHtYrK.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEH3BGHtYrK/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Serbia: Left Side Cross",
+        "description": "X and Z cross on the left, the center goes deep over them, and Y runs alone on the right.",
+        "keyPoints": [
+          "X: up, then across to the middle, and stops.",
+          "Z: up, then breaks to the left sideline.",
+          "C: straight up, then deep to the left.",
+          "Y: fakes inside, then back to the right sideline."
+        ]
+      },
+      "uk": {
+        "name": "Сербія: Схрещення ліворуч",
+        "description": "X та Z перехрещуються ліворуч, центр іде над ними вглиб, а Y працює сам праворуч.",
+        "keyPoints": [
+          "X: прямо, потім у центр і зупинка.",
+          "Z: прямо, потім до лівої бокової.",
+          "C: прямо, потім углиб ліворуч.",
+          "Y: фейк усередину, потім до правої бокової."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:50:00.000Z"
+  },
+  {
+    "id": "ig-DD9HCmrNO8k",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DD9HCmrNO8k.webp",
+    "videoUrl": "https://www.instagram.com/reel/DD9HCmrNO8k/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Ukraine: Double Cross with Corners",
+        "description": "X and Y cross underneath at different depths while C and Z clear out both deep corners.",
+        "keyPoints": [
+          "X: shallow crossing route to the right.",
+          "Y: deeper crossing route to the left.",
+          "C: straight up, then deep to the left corner.",
+          "Z: straight up, then deep to the right corner."
+        ]
+      },
+      "uk": {
+        "name": "Україна: Подвійний крос і корнери",
+        "description": "X та Y перетинаються на різній глибині, а C і Z забирають захист у глибокі кути.",
+        "keyPoints": [
+          "X: короткий крос праворуч.",
+          "Y: глибший крос ліворуч.",
+          "C: прямо, потім углиб у лівий кут.",
+          "Z: прямо, потім углиб у правий кут."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:49:00.000Z"
+  },
+  {
+    "id": "ig-Dg0diP0Ic4q",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/Dg0diP0Ic4q.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dg0diP0Ic4q/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Levels vs Cover 2",
+        "description": "Two corner routes pull the safeties deep and to the outside, and two routes at different depths attack the open middle. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Read: the two safeties. If both follow the corners, throw the dig to H (1).",
+          "H: up 10 yards, then to the right through the middle.",
+          "X: shallow route at 5 yards under H (2).",
+          "C and Z: corners, deep to the sidelines."
+        ]
+      },
+      "uk": {
+        "name": "Рівні проти Cover 2",
+        "description": "Два корнери тягнуть сейфті вглиб і назовні, а два маршрути на різній глибині атакують вільний центр. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Читання: двоє сейфті. Якщо обидва йдуть за корнерами, пас на діг H (1).",
+          "H: 10 ярдів прямо, потім праворуч через центр.",
+          "X: короткий маршрут на 5 ярдах під H (2).",
+          "C і Z: корнери, углиб до бокових."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:48:00.000Z"
+  },
+  {
+    "id": "ig-DhiyDDAhBfC",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DhiyDDAhBfC.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhiyDDAhBfC/",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Post or Hitch",
+        "description": "A one-side read: two short hitches on the right decide whether the ball goes deep to the post. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Before the snap H shifts from left to right.",
+          "Both defenders stay on the hitches: throw the post to X (1).",
+          "One of them drops deep: throw the hitch he left (2).",
+          "X: post, breaks at 10 yards.",
+          "Z and H: hitches at 5 yards, with space between them.",
+          "C: bends to the left."
+        ]
+      },
+      "uk": {
+        "name": "Пост або хітч",
+        "description": "Читаємо лише один бік: два короткі хітчі праворуч вирішують, чи летить м’яч углиб на пост. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "До снепу H переходить зліва направо.",
+          "Обидва захисники лишаються на хітчах: пас на пост X (1).",
+          "Один відходить углиб: пас на хітч, який він лишив (2).",
+          "X: пост, поворот на 10 ярдах.",
+          "Z і H: хітчі на 5 ярдах, тримають відстань між собою.",
+          "C: по дузі ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:47:00.000Z"
+  },
+  {
+    "id": "ig-DhgNO2TJWJ8",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhgNO2TJWJ8.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhgNO2TJWJ8/",
+    "personnel": "5v5",
+    "formation": "Tight Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Red Zone: Four Ways to Score",
+        "description": "Everything starts from one defender, the left corner, and every answer of his leaves somebody open. The team shifts into this tight look before the snap. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Corner stays with C: throw to H at the front pylon (1).",
+          "Corner jumps H: throw to C in the middle (2).",
+          "Left safety comes down on C: throw to X at the back pylon (3).",
+          "Right safety comes down on C: Z is one on one (4).",
+          "X runs first and must pull the safety deep."
+        ]
+      },
+      "uk": {
+        "name": "Червона зона: чотири варіанти",
+        "description": "Усе починається з одного захисника, лівого корнера: будь-яка його відповідь когось відкриває. У це щільне формування команда переходить до снепу. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Корнер лишається з C: пас на H біля переднього пілона (1).",
+          "Корнер іде на H: пас на C у центрі (2).",
+          "Лівий сейфті спускається на C: пас на X біля заднього пілона (3).",
+          "Правий сейфті спускається на C: Z один на один (4).",
+          "X стартує першим і має забрати сейфті вглиб."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:46:00.000Z"
+  },
+  {
+    "id": "ig-DhTVSnluKdP",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhTVSnluKdP.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhTVSnluKdP/",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Scissors vs Cover 2",
+        "description": "H and Z cross on the right and put one safety in a bind: he cannot cover both of them. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Read: the right safety.",
+          "He takes Z: throw the wheel to H (1).",
+          "He runs with H: throw to Z in the middle (2).",
+          "Z: goes first, inside, then breaks in at 10-12 yards.",
+          "C: wheel to the left. X: waits one beat, then a comeback at 12."
+        ]
+      },
+      "uk": {
+        "name": "Ножиці проти Cover 2",
+        "description": "H та Z перехрещуються праворуч і ставлять сейфті перед вибором: двох одразу він не закриє. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Читання: правий сейфті.",
+          "Він бере Z: пас на віл H (1).",
+          "Він біжить з H: пас на Z у центрі (2).",
+          "Z: стартує першим, усередину, поворот у центр на 10–12 ярдах.",
+          "C: віл ліворуч. X: пауза, потім камбек на 12 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:45:00.000Z"
+  },
+  {
+    "id": "ig-DhYfJLYhUah",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhYfJLYhUah.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhYfJLYhUah/",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Scissors vs Cover 3",
+        "description": "The same play against three deep defenders: the read moves to the left corner and H stops instead of running deep. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Corner runs with C: throw the comeback to X (1).",
+          "Corner stays on X: look right. The flat defender sits on Z, throw to H (2).",
+          "The flat defender jumps H: throw to Z (3).",
+          "H: when his corner drops deep, turns the wheel into a comeback at 12."
+        ]
+      },
+      "uk": {
+        "name": "Ножиці проти Cover 3",
+        "description": "Той самий плей проти трьох глибоких захисників: читаємо лівого корнера, а H зупиняється замість бігу вглиб. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Корнер біжить з C: пас на камбек X (1).",
+          "Корнер лишається на X: дивимось праворуч. Захисник флету тримає Z, пас на H (2).",
+          "Захисник флету йде на H: пас на Z (3).",
+          "H: коли його корнер відходить углиб, міняє віл на камбек на 12 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:44:00.000Z"
+  },
+  {
+    "id": "ig-DhV5_CehfjR",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DhV5_CehfjR.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhV5_CehfjR/",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Flood vs Cover 3",
+        "description": "Two routes at 5 and 15 yards arrive on the left against one flat defender. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Read: the flat defender, once the corner has gone deep with X.",
+          "He stays on Z: throw to H (1).",
+          "He drops to H: throw to Z (2).",
+          "X: fade, takes the corner deep.",
+          "C: corner to the right, keeps the safety away from H."
+        ]
+      },
+      "uk": {
+        "name": "Флад проти Cover 3",
+        "description": "Два маршрути на 5 і 15 ярдах приходять ліворуч проти одного захисника флету. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Читання: захисник флету, коли корнер пішов углиб за X.",
+          "Він лишається на Z: пас на H (1).",
+          "Він відходить до H: пас на Z (2).",
+          "X: фейд, забирає корнера вглиб.",
+          "C: корнер праворуч, відтягує сейфті від H."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:43:00.000Z"
+  },
+  {
+    "id": "ig-DhQwc4yBT3j",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhQwc4yBT3j.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhQwc4yBT3j/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Scissors to the Center Corner",
+        "description": "X and H cross on the left to occupy the safety, while the center and Z squeeze the right corner. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Right corner sits on Z: throw deep to C (1).",
+          "Right corner drops with C: throw to Z (2).",
+          "Left corner follows X inside: H is alone on the wheel (3).",
+          "X: inside stem, then post straight at the safety.",
+          "Z: in at 10 yards."
+        ]
+      },
+      "uk": {
+        "name": "Ножиці та корнер центру",
+        "description": "X та H перехрещуються ліворуч і займають сейфті, а центр і Z ставлять правого корнера перед вибором. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Правий корнер лишається на Z: пас углиб на C (1).",
+          "Правий корнер відходить з C: пас на Z (2).",
+          "Лівий корнер іде за X усередину: H сам на вілі (3).",
+          "X: усередину, потім пост прямо на сейфті.",
+          "Z: поворот у центр на 10 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:42:00.000Z"
+  },
+  {
+    "id": "ig-DhOLzaduN9R",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhOLzaduN9R.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhOLzaduN9R/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "RPO: X Throws",
+        "description": "The snap goes to H, who hands the ball to X in motion. X becomes the passer with four options. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Ball: snap to H (1), hand-off to X (2).",
+          "Left corner chases X: hand the ball back to H on the edge.",
+          "Corner stays in the flat: throw to H behind his back.",
+          "That window closes: throw to Z at 8 yards.",
+          "Rusher comes at X: pitch back to the QB on the right. Nothing open: X runs."
+        ]
+      },
+      "uk": {
+        "name": "RPO: кидає X",
+        "description": "Снеп іде на H, той одразу віддає м’яч X у моушні. X стає квотербеком і має чотири варіанти. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "М’яч: снеп на H (1), передача в руки X (2).",
+          "Лівий корнер біжить за X: віддати м’яч назад H на край.",
+          "Корнер лишається у флеті: пас на H йому за спину.",
+          "Вікно закрилося: пас на Z на 8 ярдах.",
+          "Рашер іде на X: відкидка назад квотербеку праворуч. Нічого немає: X біжить."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:41:00.000Z"
+  },
+  {
+    "id": "ig-DhLqIs9NHWb",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhLqIs9NHWb.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhLqIs9NHWb/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Goal Line: Read the Left Corner",
+        "description": "X stops short to hold the corner, and H slips behind him to the front pylon. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Corner follows X inside: throw to H at the pylon (1).",
+          "Corner stays home: throw to X in the middle (2).",
+          "Corner follows X and the safety jumps H: throw to Z at the back pylon (3).",
+          "C: drags to the right back pylon and pulls defenders with him."
+        ]
+      },
+      "uk": {
+        "name": "Біля залікової: читай лівого корнера",
+        "description": "X зупиняється й тримає корнера, а H заходить йому за спину до переднього пілона. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Корнер іде за X усередину: пас на H біля пілона (1).",
+          "Корнер лишається на місці: пас на X у центрі (2).",
+          "Корнер іде за X, а сейфті бере H: пас на Z біля заднього пілона (3).",
+          "C: іде до правого заднього пілона й тягне захисників за собою."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:40:00.000Z"
+  },
+  {
+    "id": "ig-DhJB8zlhKoQ",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhJB8zlhKoQ.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhJB8zlhKoQ/",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wheel Stop",
+        "description": "Z sells a deep wheel at full speed and stops at 8 yards behind the corner who is running away. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Before the snap Z shifts to the left. Nobody follows: it is zone.",
+          "Cover 3, corner drops deep: throw to Z (1).",
+          "Flat defender jumps Z: throw to H over the ball (2).",
+          "Cover 1: read the safety and throw to X or C, whoever he leaves.",
+          "X and C: cross and aim for the far pylons."
+        ]
+      },
+      "uk": {
+        "name": "Віл зі зупинкою",
+        "description": "Z на повній швидкості показує глибокий віл і зупиняється на 8 ярдах, поки корнер тікає вглиб. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "До снепу Z переходить ліворуч. Ніхто не пішов за ним: це зона.",
+          "Cover 3, корнер відходить углиб: пас на Z (1).",
+          "Захисник флету йде на Z: пас на H навпроти м’яча (2).",
+          "Cover 1: читай сейфті й кидай X або C, кого він лишив.",
+          "X і C: перехрещуються й біжать до дальніх пілонів."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:39:00.000Z"
+  },
+  {
+    "id": "ig-DhGdFhpK55O",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhGdFhpK55O.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhGdFhpK55O/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Bunch: Post Fake to the Pylon",
+        "description": "Three receivers leave a bunch one after another and one safety has to choose. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Read: the right safety.",
+          "He stays low: throw to H at the back pylon (1).",
+          "He runs with H: throw to X in the window (2).",
+          "Order: H first, Z second, X third.",
+          "C: fast to the left flat. Z: drag along the goal line."
+        ]
+      },
+      "uk": {
+        "name": "Банч: фейк посту і ривок до пілона",
+        "description": "Троє ресиверів виходять із банчу один за одним, і сейфті мусить обирати. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Читання: правий сейфті.",
+          "Він лишається низько: пас на H біля заднього пілона (1).",
+          "Він біжить з H: пас на X у вікно (2).",
+          "Порядок: першим H, другим Z, третім X.",
+          "C: швидко у флет ліворуч. Z: уздовж лінії залікової."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:38:00.000Z"
+  },
+  {
+    "id": "ig-DhD4mzNRmzf",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DhD4mzNRmzf.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhD4mzNRmzf/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Goal Line: Stair Step",
+        "description": "X steps inside, climbs and breaks along the end line, while the other three hold their defenders low. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Man coverage: X is the target along the end line (1).",
+          "Cover 2, safety carries X: throw to Z (2) or C (3), whoever the corner leaves.",
+          "X and Z: line up as wide as the field allows.",
+          "H: turns to the left on the goal line.",
+          "Z: slows down to keep space from H."
+        ]
+      },
+      "uk": {
+        "name": "Біля залікової: сходинка",
+        "description": "X робить кілька кроків усередину, іде вгору й повертає вздовж задньої лінії, а решта тримає захисників унизу. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Персональний захист: головна ціль X уздовж задньої лінії (1).",
+          "Cover 2, сейфті веде X: пас на Z (2) або C (3), кого лишив корнер.",
+          "X і Z: стають якомога ширше.",
+          "H: повертає ліворуч на лінії залікової.",
+          "Z: пригальмовує, щоб не заважати H."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:37:00.000Z"
+  },
+  {
+    "id": "ig-DhBTuY1I5KY",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DhBTuY1I5KY.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhBTuY1I5KY/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Bunch Motion vs Cover 2",
+        "description": "Z drags the right corner wide with motion and then cuts back inside him. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Read: the right corner.",
+          "He jumps C: throw to Z (1).",
+          "He stays on Z: throw to C at the front pylon (2).",
+          "H: corner to the back pylon, takes the right safety.",
+          "X: goes left at a slower pace and holds two defenders."
+        ]
+      },
+      "uk": {
+        "name": "Банч із моушном проти Cover 2",
+        "description": "Z моушном витягує правого корнера вшир, а потім повертається всередину. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Читання: правий корнер.",
+          "Він іде на C: пас на Z (1).",
+          "Він лишається на Z: пас на C біля переднього пілона (2).",
+          "H: корнер до заднього пілона, забирає правого сейфті.",
+          "X: іде ліворуч повільніше й тримає двох захисників."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:36:00.000Z"
+  },
+  {
+    "id": "ig-Dg-uCuQIbpl",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/Dg-uCuQIbpl.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dg-uCuQIbpl/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Two Quarterbacks",
+        "description": "The QB tosses the ball back to Z behind the line. Z has more time, and the receivers have more room. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Z: drops back behind the QB and becomes the second passer.",
+          "X and H: cross at 10 yards. X is the first target.",
+          "C: post, takes the safety deep.",
+          "Rusher follows Z: the first QB runs out and becomes a receiver."
+        ]
+      },
+      "uk": {
+        "name": "Два квотербеки",
+        "description": "Квотербек відкидає м’яч назад на Z за лінією. У Z більше часу, а в ресиверів більше місця. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Z: відходить за квотербека і стає другим пасером.",
+          "X і H: перехрещуються на 10 ярдах. Перша ціль X.",
+          "C: пост, забирає сейфті вглиб.",
+          "Рашер іде за Z: перший квотербек виходить у поле як ресивер."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:35:00.000Z"
+  },
+  {
+    "id": "ig-Dg8DOufI7o8",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/Dg8DOufI7o8.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dg8DOufI7o8/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Bunch: Hitch and Go",
+        "description": "H stops over the ball at 8 yards and then goes to the right pylon. It works against one, two or three deep defenders. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Cover 1: the safety bites on Z, throw deep to H.",
+          "Cover 2: H stays on the hitch. The left safety waits for Z, throw to H; he comes down, throw to Z.",
+          "Cover 3: the right corner runs with H, throw to C.",
+          "X and C: outs at 5 yards to both sides.",
+          "Z: post, pulls the safety."
+        ]
+      },
+      "uk": {
+        "name": "Банч: хітч і вперед",
+        "description": "H зупиняється навпроти м’яча на 8 ярдах, а потім іде до правого пілона. Працює проти одного, двох і трьох глибоких. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Cover 1: сейфті йде за Z, пас углиб на H.",
+          "Cover 2: H лишається на хітчі. Лівий сейфті чекає на Z: пас на H; спускається: пас на Z.",
+          "Cover 3: правий корнер біжить з H, пас на C.",
+          "X і C: аути на 5 ярдах у різні боки.",
+          "Z: пост, тягне сейфті за собою."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:34:00.000Z"
+  },
+  {
+    "id": "ig-Dg5kLwLIOvY",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/Dg5kLwLIOvY.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dg5kLwLIOvY/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Red Zone: Sell Right, Break Left",
+        "description": "H pulls the safety to the back pylon and the center fakes right before cutting back to the left. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Read: the safety. If he goes with H, look left.",
+          "Cover 3: the middle defender bites on the fake, throw to C.",
+          "Cover 1: the corner stays low on C, throw to X on the end line.",
+          "X: up, then inside along the end line.",
+          "Z: comeback to the front pylon, holds his corner."
+        ]
+      },
+      "uk": {
+        "name": "Червона зона: показав праворуч, пішов ліворуч",
+        "description": "H тягне сейфті до заднього пілона, а центр показує праворуч і різко повертає ліворуч. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Читання: сейфті. Якщо йде за H, дивись ліворуч.",
+          "Cover 3: захисник у центрі купився на фейк, пас на C.",
+          "Cover 1: корнер лишається низько на C, пас на X біля задньої лінії.",
+          "X: прямо, потім усередину вздовж задньої лінії.",
+          "Z: камбек до переднього пілона, тримає свого корнера."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:33:00.000Z"
+  },
+  {
+    "id": "ig-Dg3EkOCIGHb",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/Dg3EkOCIGHb.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dg3EkOCIGHb/",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Red Zone: Under the Safeties",
+        "description": "X and H pull both safeties deep, C takes the corner, and Z sneaks underneath. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Safeties go deep: throw to Z on the goal line (1).",
+          "Left safety comes down on Z: throw to X (2).",
+          "X: motion past the center, then corner to the left back pylon.",
+          "H: corner to the right and must take his safety along.",
+          "C: flat to the left front pylon."
+        ]
+      },
+      "uk": {
+        "name": "Червона зона: під сейфті",
+        "description": "X та H тягнуть обох сейфті вглиб, C забирає корнера, а Z тихо проходить під ними. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Сейфті йдуть углиб: пас на Z біля залікової (1).",
+          "Лівий сейфті спускається на Z: пас на X (2).",
+          "X: моушн за центр, потім корнер до лівого заднього пілона.",
+          "H: корнер праворуч, має забрати свого сейфті.",
+          "C: у флет до лівого переднього пілона."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:32:00.000Z"
+  },
+  {
+    "id": "ig-DhlW2KSvUNM",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DhlW2KSvUNM.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhlW2KSvUNM/",
+    "personnel": "5v5",
+    "formation": "3 deep",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Zone vs Bunch",
+        "description": "Crossing routes out of a bunch make man defenders run into each other, so play zone. The diagram shows Cover 3. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Everyone starts on one line and drops only after the snap.",
+          "4th and short: Cover 2, with two defenders in the flats.",
+          "2nd and medium: Cover 3, expect a deep shot.",
+          "Red zone: Cover 1, three defenders underneath.",
+          "R: starts more than 7 yards away and rushes the QB."
+        ]
+      },
+      "uk": {
+        "name": "Зона проти банчу",
+        "description": "Через перехресні маршрути з банчу захисники в персональному заважають один одному, тож граємо зону. На схемі Cover 3. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Усі стоять на одній лінії й розходяться лише після снепу.",
+          "4-та і мало ярдів: Cover 2, двоє захисників у флетах.",
+          "2-га і середня дистанція: Cover 3, чекайте глибокий пас.",
+          "Червона зона: Cover 1, троє внизу.",
+          "R: стартує далі ніж за 7 ярдів і рашить квотербека."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:31:00.000Z"
+  },
+  {
+    "id": "ig-DhdoYosBMQk",
+    "category": "defense_scheme",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DhdoYosBMQk.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhdoYosBMQk/",
+    "personnel": "5v5",
+    "formation": "5 on the line",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Hide the Coverage",
+        "description": "All five defenders line up just behind the 7-yard mark, so the QB cannot see the weak spot before the snap. Video and idea: @flagiq.lab.",
+        "keyPoints": [
+          "Agree on Cover 1, 2 or 3 in advance and show the same look every time.",
+          "After the snap: quick backpedal with eyes on the receivers.",
+          "Talk all the time and pass receivers to each other out loud.",
+          "Risk: fast teams that throw deep.",
+          "Easier version: one safety starts deep, the others stay on the line."
+        ]
+      },
+      "uk": {
+        "name": "Сховане покриття",
+        "description": "Усі п’ятеро стоять одразу за 7 ярдами, тож квотербек до снепу не бачить слабкого місця. Відео та ідея: @flagiq.lab.",
+        "keyPoints": [
+          "Домовтесь про Cover 1, 2 чи 3 заздалегідь і щоразу стійте однаково.",
+          "Після снепу: швидкий рух спиною вперед, очі на ресиверах.",
+          "Говоріть постійно й передавайте ресиверів уголос.",
+          "Ризик: швидкі команди, які кидають углиб.",
+          "Простіший варіант: один сейфті стоїть глибоко, решта на лінії."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:30:00.000Z"
+  },
+  {
+    "id": "ig-Dg7hfJlEVbC",
+    "category": "run_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/Dg7hfJlEVbC.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dg7hfJlEVbC/",
+    "personnel": "5v5",
+    "formation": "I-Form Split",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "First Play: Sweep Right",
+        "description": "A first play for kids aged 5-6. Children chase the ball to the middle, so the edge stays open. Video and idea: @sixplaycoach.",
+        "keyPoints": [
+          "X: takes the hand-off and runs to the right sideline, then straight up.",
+          "RB, C and Z: run straight up, away from the ball carrier.",
+          "Rule for the kids: first to the sideline, only then up the field."
+        ]
+      },
+      "uk": {
+        "name": "Перший плей: свіп праворуч",
+        "description": "Перший плей для дітей 5–6 років. Малеча біжить за м’ячем у центр, тож край лишається вільним. Відео та ідея: @sixplaycoach.",
+        "keyPoints": [
+          "X: бере м’яч у руки, біжить до правої бокової, потім прямо вгору.",
+          "RB, C і Z: біжать прямо, не поруч із бігуном.",
+          "Правило для дітей: спочатку до бокової, лише потім угору."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:29:00.000Z"
+  },
+  {
+    "id": "ig-DhMTZOWDEsD",
+    "category": "run_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DhMTZOWDEsD.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhMTZOWDEsD/",
+    "personnel": "5v5",
+    "formation": "I-Form Split",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Second Play: Sweep Left",
+        "description": "The same formation as Sweep Right, but the run goes the other way. The defense leans to the wrong side. Video and idea: @sixplaycoach.",
+        "keyPoints": [
+          "RB: takes the hand-off and runs to the left sideline, then straight up.",
+          "X: goes straight up and stays away from the runner.",
+          "C: short route up. Z: up, then to the middle.",
+          "Call it right after Sweep Right."
+        ]
+      },
+      "uk": {
+        "name": "Другий плей: свіп ліворуч",
+        "description": "Те саме формування, що й у свіпі праворуч, але біг в інший бік. Захист хилиться не туди. Відео та ідея: @sixplaycoach.",
+        "keyPoints": [
+          "RB: бере м’яч у руки, біжить до лівої бокової, потім прямо вгору.",
+          "X: іде прямо й тримається подалі від бігуна.",
+          "C: коротко прямо. Z: прямо, потім у центр.",
+          "Викликайте одразу після свіпу праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:28:00.000Z"
+  },
+  {
+    "id": "ig-Dhg5xMgDbMx",
+    "category": "run_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/Dhg5xMgDbMx.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dhg5xMgDbMx/",
+    "personnel": "5v5",
+    "formation": "I-Form",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Dive Up the Middle",
+        "description": "The simplest run: straight ahead, just right of the center. Video and idea: @sixplaycoach.",
+        "keyPoints": [
+          "RB: takes the hand-off and runs straight ahead.",
+          "X and Z: run deep on the outside and take defenders away.",
+          "C: short step to the left, out of the lane.",
+          "Call it when the defense backs off to stop the pass."
+        ]
+      },
+      "uk": {
+        "name": "Біг через центр",
+        "description": "Найпростіший біг: прямо вперед, одразу праворуч від центру. Відео та ідея: @sixplaycoach.",
+        "keyPoints": [
+          "RB: бере м’яч у руки й біжить прямо.",
+          "X і Z: біжать углиб по краях і відводять захисників.",
+          "C: короткий вихід ліворуч, звільняє коридор.",
+          "Викликайте, коли захист відійшов углиб проти пасу."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:27:00.000Z"
+  },
+  {
+    "id": "ig-DhO4FoODLPO",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DhO4FoODLPO.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhO4FoODLPO/",
+    "personnel": "5v5",
+    "formation": "I-Form",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Quick Slant",
+        "description": "The quickest pass: two hard steps, cut inside, and the ball is already there. Video and idea: @sixplaycoach.",
+        "keyPoints": [
+          "Z: two hard steps, then a cut inside.",
+          "QB: throws at the moment of the cut.",
+          "Works when the defender stands outside or straight in front of Z.",
+          "X: deep. RB: out to the left. C: straight up."
+        ]
+      },
+      "uk": {
+        "name": "Швидкий слент",
+        "description": "Найшвидший пас: два різкі кроки, поворот усередину, і м’яч уже там. Відео та ідея: @sixplaycoach.",
+        "keyPoints": [
+          "Z: два різкі кроки, потім поворот усередину.",
+          "QB: кидає в момент повороту.",
+          "Працює, коли захисник стоїть зовні або прямо навпроти Z.",
+          "X: углиб. RB: вихід ліворуч. C: прямо."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:26:00.000Z"
+  },
+  {
+    "id": "ig-DhCANRkgiGv",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DhCANRkgiGv.webp",
+    "videoUrl": "https://www.instagram.com/reel/DhCANRkgiGv/",
+    "personnel": "5v5",
+    "formation": "I-Form",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Four-Step Hitch",
+        "description": "The easiest catch: a short pass to a receiver who already faces the QB. Video and idea: @sixplaycoach.",
+        "keyPoints": [
+          "Z: four big steps, stop, turn, show the hands.",
+          "QB: throws right away.",
+          "Call it when the defense crowds the middle.",
+          "X: deep. RB: out to the left. C: short up and stop."
+        ]
+      },
+      "uk": {
+        "name": "Хітч на чотири кроки",
+        "description": "Найлегший прийом: короткий пас ресиверу, який уже стоїть обличчям до квотербека. Відео та ідея: @sixplaycoach.",
+        "keyPoints": [
+          "Z: чотири великі кроки, стоп, розворот, показати руки.",
+          "QB: кидає одразу.",
+          "Викликайте, коли захист збивається в центр.",
+          "X: углиб. RB: вихід ліворуч. C: коротко прямо і стоп."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T10:25:00.000Z"
   }
 ]
