@@ -7,12 +7,13 @@ import { Subscription } from 'rxjs';
 import { PlayCategory, PlayComplexity, PLAYS_CATEGORIES, PLAYS_COMPLEXITIES } from '../../models/plays.model';
 import { PlaysService } from '../../services/plays/plays.service';
 import { PlaysUiService } from '../../services/plays/plays-ui.service';
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import { PlayCardComponent } from '../../components/play-card/play-card.component';
 
 @Component({
   selector: 'app-combinations-catalog',
   standalone: true,
-  imports: [CommonModule, FormsModule, PlayCardComponent, TranslateModule],
+  imports: [CommonModule, FormsModule, PlayCardComponent, TranslateModule, LoadErrorComponent],
   templateUrl: './plays-catalog.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush
 })
@@ -26,7 +27,9 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
   readonly categories = PLAYS_CATEGORIES;
   readonly complexities = PLAYS_COMPLEXITIES;
 
-  isLoading = signal(false);
+  readonly isLoading = computed(() => this.playsService.state().status === 'loading');
+  readonly hasError = computed(() => this.playsService.state().status === 'error');
+  retry(): void { this.playsService.retry(); }
 
   // Filter Signals
   searchQuery = signal('');

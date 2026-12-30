@@ -1,11 +1,13 @@
-import { Component, computed, inject, OnInit, signal, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/core';
-import { CommonModule } from '@angular/common';
-import { FormsModule } from '@angular/forms';
-import { Router } from '@angular/router';
-import { CdkDragDrop, DragDropModule } from '@angular/cdk/drag-drop';
-import { filter } from 'rxjs';
-import { TranslateModule, TranslateService } from '@ngx-translate/core';
-import { SafeHtml } from '@angular/platform-browser';
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import {Component, computed, DestroyRef, inject, OnInit, signal, ViewEncapsulation, ChangeDetectionStrategy} from '@angular/core';
+import {CommonModule} from '@angular/common';
+import {FormsModule} from '@angular/forms';
+import {Router} from '@angular/router';
+import {CdkDragDrop, DragDropModule} from '@angular/cdk/drag-drop';
+import {filter, finalize} from 'rxjs';
+import {TranslateModule, TranslateService} from '@ngx-translate/core';
+import {SafeHtml} from '@angular/platform-browser';
 
 import { DrillService } from '../../services/drill/drill.service';
 import { TrainingService } from '../../services/training/training.service';
@@ -15,12 +17,13 @@ import { TrainingBuilderService } from '../../services/training/training-builder
 import { ToastService } from '../../services/toast.service';
 import { APP_ROUTES } from '../../core/constants/routes';
 
+import { BuilderDrill } from '../../models/training.model';
 import { Drill, DRILL_CATEGORIES, DRILL_LEVELS, DrillCategory, DrillLevel } from '../../models/drill.model';
 
 @Component({
   selector: 'app-training-builder',
   standalone: true,
-  imports: [CommonModule, FormsModule, DragDropModule, TranslateModule],
+  imports: [CommonModule, FormsModule, DragDropModule, TranslateModule, LoadErrorComponent],
   encapsulation: ViewEncapsulation.None,
   templateUrl: './training-builder.component.html',
   styles: [`
@@ -74,6 +77,8 @@ import { Drill, DRILL_CATEGORIES, DRILL_LEVELS, DrillCategory, DrillLevel } from
 })
 export class TrainingBuilderComponent implements OnInit {
   protected readonly APP_ROUTES = APP_ROUTES;
+  private readonly destroyRef = inject(DestroyRef);
+  readonly isSaving = signal(false);
   private readonly drillService = inject(DrillService);
   private readonly trainingService = inject(TrainingService);
   private readonly router = inject(Router);
@@ -82,6 +87,9 @@ export class TrainingBuilderComponent implements OnInit {
   private readonly drillUi = inject(DrillUiService);
   private readonly trainingBuilder = inject(TrainingBuilderService);
   private readonly toastService = inject(ToastService);
+
+  readonly catalogState = this.drillService.state;
+  retryCatalog(): void { this.drillService.retry(); }
 
   readonly categories = DRILL_CATEGORIES;
   readonly levels = DRILL_LEVELS;
@@ -141,7 +149,7 @@ export class TrainingBuilderComponent implements OnInit {
   }
 
   onDurationChange(index: number, newDuration: number): void {
-    if (newDuration && newDuration > 0) {
+    if (Number.isFinite(newDuration) && newDuration > 0) {
       this.trainingBuilder.updateDrillDuration(index, newDuration);
     }
   }
@@ -154,10 +162,11 @@ export class TrainingBuilderComponent implements OnInit {
     this.confirmationService.confirm({
       title: this.translate.instant('CONFIRMATION.TITLE'),
       message: this.translate.instant('TRAINING_BUILDER.CONFIRM_CLEAR'),
-      confirmText: this.translate.instant('TRAINING_BUILDER.CLEAR_ALL'),
+      confirmText: this.translate.instant('COMMON.CLEAR_ALL'),
       cancelText: this.translate.instant('COMMON.CANCEL')
     }).pipe(
-      filter(confirmed => confirmed)
+      filter(confirmed => confirmed),
+      takeUntilDestroyed(this.destroyRef)
     ).subscribe(() => {
       this.trainingBuilder.clearAllDrills();
     });
@@ -170,7 +179,7 @@ export class TrainingBuilderComponent implements OnInit {
     }
   }
 
-  onDrop(event: CdkDragDrop<any>): void {
+  onDrop(event: CdkDragDrop<BuilderDrill[]>): void {
     if (event.previousContainer === event.container) {
       // Reordering within the plan
       if (event.previousIndex === event.currentIndex) return;
@@ -179,29 +188,39 @@ export class TrainingBuilderComponent implements OnInit {
   }
 
   canSave(): boolean {
-    return this.trainingName().trim().length > 0 && this.trainingDrills().length > 0;
+    return !this.isSaving() && this.trainingName().trim().length > 0 && this.trainingDrills().length > 0;
   }
 
   saveTraining(): void {
+    if (this.isSaving()) return;
     if (!this.canSave()) {
       this.toastService.error(this.translate.instant('TRAINING_BUILDER.SAVE_ERROR'));
       return;
     }
 
+    const savedDrills = this.trainingDrills();
     const training = {
       name: this.trainingName(),
       description: this.trainingDescription() || null,
       level: this.trainingLevel(),
       scheduledDate: this.scheduledDate() ? new Date(this.scheduledDate()) : null,
       scheduledTime: this.scheduledTime() || null,
-      drills: this.trainingDrills().map(({ instanceId, drill, ...rest }) => rest),  // Exclude UI-only fields
+      drills: savedDrills.map(({ instanceId, drill, ...rest }) => rest),  // Exclude UI-only fields
       totalDuration: this.totalDuration()
     };
 
 
-    this.toastService.success(this.translate.instant('TRAINING_BUILDER.SAVE_SUCCESS'));
-    this.trainingService.createTraining(training).subscribe(() => {
-      this.router.navigate([this.APP_ROUTES.TRAININGS]);
+    this.isSaving.set(true);
+    this.trainingService.createTraining(training).pipe(
+      takeUntilDestroyed(this.destroyRef),
+      finalize(() => this.isSaving.set(false))
+    ).subscribe({
+      next: () => {
+        this.toastService.success(this.translate.instant('TRAINING_BUILDER.SAVE_SUCCESS'));
+        if (this.trainingDrills() === savedDrills) this.trainingBuilder.clearAllDrills();
+        this.router.navigate([APP_ROUTES.TRAININGS]);
+      },
+      error: () => this.toastService.error(this.translate.instant('TRAINING_BUILDER.SAVE_FAILED'))
     });
   }
 
@@ -212,7 +231,8 @@ export class TrainingBuilderComponent implements OnInit {
       confirmText: this.translate.instant('TRAINING_BUILDER.RESET'),
       cancelText: this.translate.instant('COMMON.CANCEL')
     }).pipe(
-      filter(confirmed => confirmed)
+      filter(confirmed => confirmed),
+      takeUntilDestroyed(this.destroyRef)
     ).subscribe(() => {
       this.trainingName.set('');
       this.trainingDescription.set('');

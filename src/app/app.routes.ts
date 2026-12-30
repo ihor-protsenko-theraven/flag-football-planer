@@ -1,5 +1,4 @@
 import { Routes } from '@angular/router';
-import { AdminLoginComponent } from './pages/admin/login/admin-login.component';
 import { ROUTE_PATTERNS } from './core/constants/routes';
 
 export const routes: Routes = [
@@ -34,7 +33,7 @@ export const routes: Routes = [
   },
 
   // Admin Routes
-  { path: ROUTE_PATTERNS.ADMIN.LOGIN, component: AdminLoginComponent },
+  { path: ROUTE_PATTERNS.ADMIN.LOGIN, loadComponent: () => import('./pages/admin/login/admin-login.component').then(m => m.AdminLoginComponent) },
   {
     path: ROUTE_PATTERNS.ADMIN.ROOT,
     loadChildren: () => import('./pages/admin/admin.routes').then(m => m.ADMIN_ROUTES)

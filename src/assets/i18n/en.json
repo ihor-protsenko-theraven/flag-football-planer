@@ -31,7 +31,9 @@
     "NOTES": "Notes",
     "LOADING": "Loading...",
     "NAME": "Name",
-    "NO_RESULTS": "No results found"
+    "NO_RESULTS": "No results found",
+    "LOAD_ERROR": "Could not load data. Check your connection and access permissions.",
+    "RETRY": "Try again"
   },
   "NAV": {
     "TITLE": "Flag Planner",
@@ -113,7 +115,8 @@
     "CREATE_FIRST_BTN": "Create Your First Training",
     "CONFIRM_DELETE": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
     "NO_SCHEDULE": "Not scheduled",
-    "SCHEDULED_FOR": "Scheduled for"
+    "SCHEDULED_FOR": "Scheduled for",
+    "DELETE_FAILED": "Could not delete the training. Please try again."
   },
   "CONFIRMATION": {
     "TITLE": "Confirm Action"
@@ -141,7 +144,9 @@
     "CONFIRM_CLEAR": "Are you sure you want to remove all drills?",
     "CONFIRM_RESET": "Are you sure you want to reset? All unsaved changes will be lost.",
     "SAVE_ERROR": "Please enter a training name and add at least one drill",
-    "SAVE_SUCCESS": "Training saved successfully!"
+    "SAVE_SUCCESS": "Training saved successfully!",
+    "SAVING": "Saving…",
+    "SAVE_FAILED": "Could not save the training. Your plan is still in the builder."
   },
   "TRAINING_VIEW": {
     "EXPORT_PDF": "Export to PDF",
@@ -153,7 +158,9 @@
     "PLAN_TITLE": "Training Plan",
     "MAIN_FOCUS": "Main focus",
     "CREATED_ON": "Created on",
-    "SCHEDULED_FOR": "Scheduled for"
+    "SCHEDULED_FOR": "Scheduled for",
+    "EXPORT_FAILED": "Could not create the PDF. Make sure all drills have loaded.",
+    "COACH_NOTES": "Coach Notes"
   },
   "EDITOR": {
     "COMMON": {
@@ -251,7 +258,8 @@
     "SIGN_IN": "Sign In",
     "AUTHENTICATING": "Authenticating...",
     "SUCCESS": "Login Successful",
-    "ERROR": "Invalid credentials"
+    "ERROR": "Invalid credentials",
+    "FORBIDDEN": "This account does not have administrator access."
   },
   "ADMIN_DASHBOARD": {
     "TITLE": "Admin Dashboard",
@@ -271,5 +279,16 @@
       "TEAM_MEMBERS": "Team Members",
       "TRAININGS": "Workshops Created"
     }
+  },
+  "PDF": {
+    "TITLE": "FLAG FOOTBALL TRAINING PLAN",
+    "SESSION": "Training session",
+    "DATE": "Date",
+    "DURATION": "Total duration",
+    "MINUTES": "min",
+    "DRILLS": "DRILLS",
+    "CATEGORY": "Category",
+    "LEVEL": "Level",
+    "NOTES": "Notes"
   }
 }

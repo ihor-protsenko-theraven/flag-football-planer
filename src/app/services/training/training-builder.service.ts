@@ -39,6 +39,7 @@ export class TrainingBuilderService {
    * This triggers automatic recalculation of totalDuration via computed signal.
    */
   updateDrillDuration(index: number, newDuration: number): void {
+    if (!Number.isFinite(newDuration) || newDuration <= 0) return;
     this._trainingDrills.update(drills => {
       const updated = [...drills];
       if (updated[index]) {
@@ -60,6 +61,9 @@ export class TrainingBuilderService {
   }
 
   reorderDrills(previousIndex: number, currentIndex: number): void {
+    const length = this._trainingDrills().length;
+    if (!Number.isInteger(previousIndex) || !Number.isInteger(currentIndex) ||
+        previousIndex < 0 || currentIndex < 0 || previousIndex >= length || currentIndex >= length) return;
     this._trainingDrills.update(drills => {
       const newDrills = [...drills];
       const [movedDrill] = newDrills.splice(previousIndex, 1);

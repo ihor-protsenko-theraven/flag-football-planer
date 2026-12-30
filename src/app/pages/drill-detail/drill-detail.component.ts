@@ -1,3 +1,5 @@
+import { BehaviorSubject, catchError, combineLatest, of } from 'rxjs';
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import { Component, computed, inject, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
@@ -18,7 +20,7 @@ import { APP_ROUTES } from '../../core/constants/routes';
 @Component({
   selector: 'app-drill-detail',
   standalone: true,
-  imports: [RouterModule, TranslateModule, DrillCardComponent, DrillDetailSkeletonComponent, LocalizedDrillPipe, VideoPlayerModalComponent],
+  imports: [RouterModule, TranslateModule, DrillCardComponent, DrillDetailSkeletonComponent, LocalizedDrillPipe, VideoPlayerModalComponent, LoadErrorComponent],
   templateUrl: './drill-detail.component.html',
   styles: [`
     .pb-safe-area {
@@ -51,6 +53,8 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
   private readonly toastService = inject(ToastService);
   private readonly translate = inject(TranslateService);
 
+  readonly hasError = signal(false);
+  private readonly reload$ = new BehaviorSubject<void>(undefined);
   private destroy$ = new Subject<void>();
 
   drill = signal<FirestoreDrill | null>(null);
@@ -64,32 +68,26 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
   ngOnInit(): void {
     window.scrollTo({ top: 0, behavior: 'smooth' });
 
-    const id = this.route.snapshot.paramMap.get('id');
-
-    if (id) {
-      this.loadDrill(id);
-    } else {
-      this.router.navigate([APP_ROUTES.CATALOG]);
-    }
+    combineLatest([this.route.paramMap, this.reload$]).pipe(
+      switchMap(([params]) => {
+        this.drill.set(null);
+        this.hasError.set(false);
+        return this.drillService.getDrillById(params.get('id') || '').pipe(
+          catchError(() => { this.hasError.set(true); return of(undefined); })
+        );
+      }),
+      takeUntil(this.destroy$)
+    ).subscribe(drill => {
+      if (drill) this.drill.set(drill);
+      else if (!this.hasError()) this.router.navigate([APP_ROUTES.CATALOG]);
+    });
   }
+
+  retry(): void { this.reload$.next(); }
 
   ngOnDestroy(): void {
     this.destroy$.next();
     this.destroy$.complete();
-  }
-
-  private loadDrill(id: string): void {
-    this.translate.onLangChange.pipe(
-      startWith({ lang: this.translate.currentLang }),
-      switchMap(() => this.drillService.getDrillById(id)),
-      takeUntil(this.destroy$)
-    ).subscribe(drillData => {
-      if (drillData) {
-        this.drill.set(drillData);
-      } else {
-        this.router.navigate([APP_ROUTES.CATALOG]);
-      }
-    });
   }
 
   relatedDrills = computed(() => {
@@ -98,7 +96,8 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
       return [];
     }
 
-    return this.drillService.filterAndSearchDrills(undefined, currentDrill.category as any, undefined)
+    // filterAndSearchDrills returns flattened Drill[], which is fine for display
+    return this.drillService.filterAndSearchDrills(undefined, currentDrill.category, undefined)
       .filter(d => d.id !== currentDrill.id)
       .slice(0, 3);
   });
@@ -118,7 +117,6 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
 
   onRelatedDrillClick(drillData: Drill | FirestoreDrill): void {
     this.router.navigate([APP_ROUTES.CATALOG_DETAIL(drillData.id)]);
-    this.loadDrill(drillData.id);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 

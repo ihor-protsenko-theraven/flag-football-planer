@@ -1,4 +1,5 @@
 import { Component, computed, inject, OnDestroy, OnInit, signal, ChangeDetectionStrategy } from '@angular/core';
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
@@ -24,7 +25,7 @@ import { APP_ROUTES } from '../../core/constants/routes';
 @Component({
   selector: 'app-drill-catalog',
   standalone: true,
-  imports: [CommonModule, FormsModule, DrillCardComponent, SkeletonCardComponent, TranslateModule],
+  imports: [CommonModule, FormsModule, DrillCardComponent, SkeletonCardComponent, TranslateModule, LoadErrorComponent],
   templateUrl: './drill-catalog.component.html',
   styles: [`
     .animate-fade-in {
@@ -86,7 +87,8 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
   selectedCategory = signal<DrillCategory | 'all'>('all');
   selectedLevel = signal<DrillLevel | 'all'>('all');
 
-  isLoading = signal(true);
+  readonly isLoading = computed(() => this.drillService.state().status === 'loading');
+  readonly hasError = computed(() => this.drillService.state().status === 'error');
   isMobileFiltersOpen = signal(false);
 
   private currentLang = toSignal(
@@ -98,11 +100,8 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
 
   private routeSub?: Subscription;
 
-  constructor() {
-    this.drillService.getDrills().subscribe({
-      next: () => this.isLoading.set(false),
-      error: () => this.isLoading.set(false)
-    });
+  retry(): void {
+    this.drillService.retry();
   }
 
   ngOnInit(): void {

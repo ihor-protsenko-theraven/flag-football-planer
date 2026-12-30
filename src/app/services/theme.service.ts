@@ -1,4 +1,4 @@
-import { effect, Injectable, signal } from '@angular/core';
+import { DestroyRef, effect, inject, Injectable, signal } from '@angular/core';
 
 export type Theme = 'light' | 'dark' | 'system';
 
@@ -20,11 +20,14 @@ export class ThemeService {
         });
 
         // Listen for system theme changes
-        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+        const query = window.matchMedia('(prefers-color-scheme: dark)');
+        const onChange = () => {
             if (this.theme() === 'system') {
                 this.applyTheme('system');
             }
-        });
+        };
+        query.addEventListener('change', onChange);
+        inject(DestroyRef).onDestroy(() => query.removeEventListener('change', onChange));
     }
 
     setTheme(theme: Theme): void {
