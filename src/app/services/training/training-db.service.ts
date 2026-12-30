@@ -1,4 +1,4 @@
-import { FIRESTORE } from '../../core/config/firebase.config';
+import { FIRESTORE } from '../../core/config/firestore.config';
 import {inject, Injectable} from '@angular/core';
 import {
   collection,
@@ -7,10 +7,10 @@ import {
   DocumentData,
   Firestore,
   onSnapshot,
-  orderBy,
   query,
   QuerySnapshot,
-  setDoc
+  setDoc,
+  where
 } from 'firebase/firestore';
 import {Observable} from 'rxjs';
 import {TrainingPlan} from '../../models/training-plan.interface';
@@ -22,9 +22,10 @@ export class TrainingDbService {
   private firestore: Firestore = inject(FIRESTORE);
   private collectionName = 'training-plans';
 
-  getAllPlans(): Observable<TrainingPlan[]> {
+  /** Plans of one author, newest first. The security rules reject any wider query. */
+  getPlansByAuthor(uid: string): Observable<TrainingPlan[]> {
     const plansCollection = collection(this.firestore, this.collectionName);
-    const plansQuery = query(plansCollection, orderBy('createdAt', 'desc'));
+    const plansQuery = query(plansCollection, where('createdBy', '==', uid));
 
     return new Observable<TrainingPlan[]>(subscriber => {
       const unsubscribe = onSnapshot(plansQuery, (snapshot: QuerySnapshot<DocumentData>) => {
@@ -32,6 +33,8 @@ export class TrainingDbService {
           ...doc.data(),
           id: doc.id
         } as TrainingPlan));
+        // Sorted here because where + orderBy would need a composite index.
+        plans.sort((a, b) => (b.createdAt ?? '').localeCompare(a.createdAt ?? ''));
         subscriber.next(plans);
       }, (error) => {
         subscriber.error(error);

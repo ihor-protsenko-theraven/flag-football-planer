@@ -1,9 +1,11 @@
 import { Component, inject, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { RouterModule } from '@angular/router';
+import { Router, RouterModule } from '@angular/router';
+import { toSignal } from '@angular/core/rxjs-interop';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { ThemeToggleComponent } from '../theme-toggle/theme-toggle.component';
 
+import { AuthService } from '../../core/auth/auth.service';
 import { APP_ROUTES } from '../../core/constants/routes';
 
 @Component({
@@ -91,6 +93,21 @@ import { APP_ROUTES } from '../../core/constants/routes';
             <app-theme-toggle></app-theme-toggle>
           </div>
 
+          <!-- Account -->
+          <div class="hidden md:flex items-center ml-4">
+            @if (user()) {
+              <button type="button" (click)="signOut()" [title]="user()?.email ?? ''"
+                class="px-3 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                {{ 'NAV.SIGN_OUT' | translate }}
+              </button>
+            } @else {
+              <a [routerLink]="APP_ROUTES.LOGIN"
+                class="px-3 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                {{ 'NAV.SIGN_IN' | translate }}
+              </a>
+            }
+          </div>
+
           <!-- Mobile Menu Button -->
           <button
             (click)="toggleMobileMenu()"
@@ -145,6 +162,18 @@ import { APP_ROUTES } from '../../core/constants/routes';
               {{ 'NAV.MY_TRAININGS' | translate }}
             </a>
 
+            @if (user()) {
+              <button type="button" (click)="signOut()" [title]="user()?.email ?? ''"
+                class="block w-full text-left px-4 py-3 rounded-xl font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                {{ 'NAV.SIGN_OUT' | translate }}
+              </button>
+            } @else {
+              <a [routerLink]="APP_ROUTES.LOGIN" (click)="closeMobileMenu()"
+                class="block w-full text-left px-4 py-3 rounded-xl font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                {{ 'NAV.SIGN_IN' | translate }}
+              </a>
+            }
+
             <!-- Mobile Language Switcher -->
             <div class="px-4 py-3 border-t border-slate-100 dark:border-slate-800 flex items-center space-x-4">
               <button
@@ -178,11 +207,22 @@ import { APP_ROUTES } from '../../core/constants/routes';
 export class NavbarComponent {
   protected readonly APP_ROUTES = APP_ROUTES;
   private readonly translate = inject(TranslateService);
+  private readonly auth = inject(AuthService);
+  private readonly router = inject(Router);
+
+  readonly user = toSignal(this.auth.user$, { initialValue: null });
 
   mobileMenuOpen = signal(false);
   currentLang = signal(
     this.translate.currentLang || this.translate.defaultLang || 'uk'
   );
+
+  async signOut(): Promise<void> {
+    this.closeMobileMenu();
+    // Leave the private page first so it does not react to its data disappearing.
+    await this.router.navigateByUrl(APP_ROUTES.CATALOG);
+    await this.auth.signOut();
+  }
 
   switchLanguage(lang: string): void {
     this.translate.use(lang);

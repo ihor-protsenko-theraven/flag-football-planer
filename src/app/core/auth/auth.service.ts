@@ -1,5 +1,5 @@
 import { Injectable, inject } from '@angular/core';
-import { User, onIdTokenChanged } from 'firebase/auth';
+import { GoogleAuthProvider, User, onIdTokenChanged, signInWithPopup, signOut } from 'firebase/auth';
 import { Observable, shareReplay } from 'rxjs';
 import { FIREBASE_AUTH } from '../config/firebase.config';
 
@@ -12,5 +12,16 @@ export class AuthService {
 
   async isAdmin(user: User | null): Promise<boolean> {
     return !!user && (await user.getIdTokenResult()).claims['admin'] === true;
+  }
+
+  async signInWithGoogle(): Promise<User> {
+    const provider = new GoogleAuthProvider();
+    // Let people on a shared computer pick the right account.
+    provider.setCustomParameters({ prompt: 'select_account' });
+    return (await signInWithPopup(this.auth, provider)).user;
+  }
+
+  signOut(): Promise<void> {
+    return signOut(this.auth);
   }
 }

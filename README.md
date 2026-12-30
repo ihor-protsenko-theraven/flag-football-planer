@@ -11,7 +11,7 @@ npm ci
 npm start -- --host 127.0.0.1 --port 4200
 ```
 
-Open http://127.0.0.1:4200. No `--legacy-peer-deps` or `--force` is needed. AngularFire has been replaced by the modular Firebase SDK and typed Angular injection tokens in `src/app/core/config/firebase.config.ts`.
+Open http://127.0.0.1:4200. No `--legacy-peer-deps` or `--force` is needed. AngularFire has been replaced by the modular Firebase SDK and typed Angular injection tokens in `src/app/core/config` (Firestore has its own file so that it stays out of the initial bundle).
 
 ## Firebase setup and access
 
@@ -20,10 +20,22 @@ The frontend uses Cloud Firestore collections `drills`, `plays` and `training-pl
 - Configure your development Firebase web app in `src/environments/environment.development.ts`; production uses `environment.ts`. Angular's development configuration replaces the environment file.
 - Localhost still connects to the configured remote Firebase project. No emulator or offline database is implicitly enabled.
 - A `Missing or insufficient permissions` error means the configured project's Firestore rules reject the request. The application now shows an error with a retry button instead of an indefinite skeleton.
-- The admin editor requires an authenticated Firebase user with the **boolean custom claim `admin: true`**. Merely signing in is insufficient. Assign claims only using a trusted Admin SDK environment; preserve existing claims. Sign in again or refresh the ID token after a claim change.
+- Catalogues are public. The builder and "My trainings" need a Google sign-in; each coach sees only their own plans (`createdBy` is the Firebase user id).
+- Enable **Google** under Authentication → Sign-in method, and add every host that serves the app under Authentication → Settings → Authorized domains.
+- The admin editor requires a signed-in user with the **boolean custom claim `admin: true`**. Merely signing in is insufficient. Grant it with `node scripts/set-admin.js <email>` (`--remove` to revoke); this needs `serviceAccountKey.json` in the repository root. Sign in again after a claim change.
 - The browser guard is only navigation control. The deployed Firestore rules must independently enforce read/write permissions and validate documents.
-- Production rules are not stored in this checkout and have not been changed by the frontend refactor. The training ownership policy is still pending: private per coach, publicly readable/admin writable, or shared among authenticated users. Decide this before deploying rules; existing records may need an explicit ownership migration.
-- Do not open all Firestore writes to fix local access. Export/review current rules and test the chosen policy in the Firebase Emulator Suite before deploying it.
+- Security rules live in `firestore.rules`: `training-plans` are private to their author, `drills` and `plays` are readable by everyone and writable by admins, everything else is denied. `npm run deploy` publishes hosting only.
+- A new `training-plans` field must also be added to `isValidPlan` in the rules, otherwise saves are rejected.
+- Do not open all Firestore writes to fix local access. Change `firestore.rules` and run `npm run test:rules`.
+
+### Going live with the rules
+
+Save a copy of the rules currently in the Firebase console first, then:
+
+1. Enable Google sign-in and sign in once with your own account.
+2. `node scripts/set-admin.js <email>` for every administrator.
+3. Old plans were all saved as `coach_default` and are hidden by the new rules. `node scripts/assign-legacy-trainings.js <email>` lists them; add `--apply` to give them to that account. A JSON backup is written first.
+4. Deploy the app and the rules together: `npm run deploy` and `firebase deploy --only firestore:rules`. An older app version cannot load or save trainings under these rules.
 
 Firebase web configuration is public client configuration, not an authorization mechanism. Keep Admin SDK credentials out of the repository; `serviceAccountKey.json` is ignored. The existing `public/*-uploader.script..js` files write remote data and are not part of the startup workflow.
 
@@ -33,12 +45,15 @@ References: [Firebase setup](https://firebase.google.com/docs/web/setup), [custo
 
 ```sh
 npm test -- --watch=false
+npm run test:rules
 npm run test:coverage
 npx tsc --noEmit -p tsconfig.app.json
 npm run build
 ```
 
-The regression suite covers training serialization, pending/failed saves, duplicate submissions, admin guard decisions, shared Firestore listeners and retry, drill ordering, and PDF fonts/localization. Coverage reports are written under `coverage/`; coverage is still partial and is not evidence that remote security rules are correct.
+`test:rules` runs `firestore-tests/` against the Firestore emulator. It needs the Firebase CLI and Java (firebase-tools 16 requires Java 25, version 15 works with Java 21).
+
+The regression suite covers training serialization, pending/failed saves, duplicate submissions, admin guard decisions, shared Firestore listeners and retry, drill ordering, and PDF fonts/localization. Coverage reports are written under `coverage/`; coverage is still partial and does not include the security rules.
 
 Production assets are generated in `dist/flag-football-planer/browser`. The build fetches Google Fonts, so it needs access to fonts.googleapis.com. Known build warnings: PDFMake is CommonJS; the admin editor stylesheet exceeds its 4 kB warning budget.
 
@@ -48,7 +63,7 @@ Production assets are generated in `dist/flag-football-planer/browser`. The buil
 - `src/app/services/drill`, `src/app/services/plays`: shared live catalogs, loading/error/retry state, localized views.
 - `src/app/pages/admin`: dashboard, drill editor and play editor, all behind the admin guard.
 - `src/app/services/training`: Firestore access, serialization, builder state.
-- `src/app/core/auth`: token state and administrator claim check.
+- `src/app/core/auth`: session state, Google sign-in and administrator claim check.
 - `src/assets/i18n`: Ukrainian and English translations, including PDF labels.
 
 Saving disables repeated submission while pending, omits absent fields from Firestore payloads, recalculates duration, and shows success only after persistence. A failed save retains the plan. Subscriptions are released with their component lifetime, and collection streams are shared rather than duplicated.

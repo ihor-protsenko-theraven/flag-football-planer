@@ -44,3 +44,9 @@ Thumbs.db
 serviceAccountKey.json
 .firebase/
 hosting.*.cache
+
+# Local backups of live data
+*.backup.json
+
+# Firebase emulators
+*-debug.log

@@ -1,4 +1,4 @@
-import { FIRESTORE } from '../../core/config/firebase.config';
+import { FIRESTORE } from '../../core/config/firestore.config';
 import { inject, Injectable } from '@angular/core';
 import {
   addDoc,
