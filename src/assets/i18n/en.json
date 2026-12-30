@@ -156,7 +156,7 @@
     "DRAFT_RESTORED": "Your unsaved draft has been restored.",
     "DRAFT_STALE": "Your unsaved changes have been restored, but this training has been changed since. Saving will overwrite the newer version; press Cancel to discard your changes.",
     "DRILL_UNAVAILABLE": "This drill is no longer in the catalog",
-    "NOT_FOUND": "This training was not found. It may have been deleted.",
+    "NOT_FOUND": "This training was not found. It may have been deleted, or you do not have access to it.",
     "LOAD_FAILED": "Could not load the training. Check the connection and try again."
   },
   "TRAINING_VIEW": {

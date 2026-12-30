@@ -204,6 +204,12 @@ describe('TrainingBuilderComponent', () => {
       expect(fixture.nativeElement.querySelector('#plan-list')).toBeNull();
     });
 
+    it('does not offer a retry when access is denied', () => {
+      load.mockReturnValue(throwError(() => Object.assign(new Error(), { code: 'permission-denied' })));
+      setup('edit');
+      expect(component.loadState()).toBe('missing');
+    });
+
     it('shows a loading error and can try again', () => {
       load.mockReturnValueOnce(throwError(() => new Error('offline')));
       setup('edit');

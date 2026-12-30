@@ -316,7 +316,8 @@ export class TrainingBuilderComponent implements OnInit {
       },
       error: error => {
         console.error('Error loading training:', error);
-        this.loadState.set('error');
+        // Access rules answer the same for a deleted training and for someone else's; retrying cannot help
+        this.loadState.set(error?.code === 'permission-denied' ? 'missing' : 'error');
       }
     });
   }
