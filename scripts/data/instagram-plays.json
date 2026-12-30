@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "ig-DMUiGoFsAjI",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DMUiGoFsAjI.webp",
+    "videoUrl": "https://www.instagram.com/reel/DMUiGoFsAjI/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Vinnytsia Wolves: Delayed Release Rollout",
+        "description": "All receivers step back first and release late while the QB rolls right.",
+        "keyPoints": [
+          "X: step back, then deep up the middle.",
+          "C: step back, then deep to the right.",
+          "Z: step back, then a diagonal route to the right sideline.",
+          "Y: releases to the left flat."
+        ]
+      },
+      "uk": {
+        "name": "Vinnytsia Wolves: Відкладений вихід і ролаут",
+        "description": "Усі ресивери спершу роблять крок назад і виходять із затримкою, а квотербек зміщується праворуч.",
+        "keyPoints": [
+          "X: крок назад, потім углиб по центру.",
+          "C: крок назад, потім углиб праворуч.",
+          "Z: крок назад, потім діагональ до правої бокової.",
+          "Y: виходить у флет ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T12:00:00.000Z"
+  },
+  {
+    "id": "ig-DEUcEs9t49U",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DEUcEs9t49U.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEUcEs9t49U/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico: Return Motion Rollout",
+        "description": "Three receivers pull the defense left while X fakes motion left and comes back alone to the right.",
+        "keyPoints": [
+          "X: goes left behind the QB, then breaks back to the right.",
+          "Y: deep across the field to the left.",
+          "Z: corner, breaking deep to the sideline.",
+          "C: releases to the left flat.",
+          "Q: rolls right toward X."
+        ]
+      },
+      "uk": {
+        "name": "Мексика: Зворотний моушн і ролаут",
+        "description": "Троє ресиверів тягнуть захист ліворуч, а X показує рух ліворуч і повертається сам у правий бік.",
+        "keyPoints": [
+          "X: рух ліворуч за квотербеком, потім різко назад праворуч.",
+          "Y: углиб через поле ліворуч.",
+          "Z: корнер: глибоко з поворотом до бокової.",
+          "C: виходить у флет ліворуч.",
+          "Q: зміщується праворуч, у бік X."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:59:00.000Z"
+  },
+  {
+    "id": "ig-DWmB6WADH27",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DWmB6WADH27.webp",
+    "videoUrl": "https://www.instagram.com/reel/DWmB6WADH27/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Panama: Double Toss Wheel",
+        "description": "The snap goes to X, who tosses to Z and then runs behind the line into a wheel route.",
+        "keyPoints": [
+          "Ball: snap to X (1), then X to Z (2).",
+          "X: after the toss runs behind the line to the right and turns upfield.",
+          "Y: crosses to the middle and hooks up.",
+          "C: up the middle, then deep to the right."
+        ]
+      },
+      "uk": {
+        "name": "Панама: Подвійна передача і віл",
+        "description": "Снеп іде на X, той віддає м’яч Z і сам біжить за лінією у маршрут «віл».",
+        "keyPoints": [
+          "М’яч: снеп на X (1), далі X віддає Z (2).",
+          "X: після передачі біжить за лінією праворуч і повертає вгору.",
+          "Y: зміщується в центр і зупиняється.",
+          "C: прямо по центру, потім углиб праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:58:00.000Z"
+  },
+  {
+    "id": "ig-DTDiMa4DPZQ",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DTDiMa4DPZQ.webp",
+    "videoUrl": "https://www.instagram.com/reel/DTDiMa4DPZQ/",
+    "personnel": "5v5",
+    "formation": "3 deep",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Italy: Cover 3 Double Rush",
+        "description": "Three deep zones behind two rushers.",
+        "keyPoints": [
+          "R: rushes toward the player in the backfield (Z).",
+          "LB: rushes the QB.",
+          "Two C: cover the deep outside thirds.",
+          "S: covers the deep middle third."
+        ]
+      },
+      "uk": {
+        "name": "Італія: Cover 3 з подвійним рашем",
+        "description": "Три глибокі зони за спинами двох рашерів.",
+        "keyPoints": [
+          "R: рашить у бік гравця в бекфілді (Z).",
+          "LB: рашить квотербека.",
+          "Два C: закривають глибокі зовнішні третини.",
+          "S: закриває глибоку центральну третину."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:57:00.000Z"
+  },
+  {
+    "id": "ig-DQjD-0xjJ3L",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DQjD-0xjJ3L.webp",
+    "videoUrl": "https://www.instagram.com/reel/DQjD-0xjJ3L/",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Brazil: Trips Out-and-Up",
+        "description": "Three receivers line up left; Z crosses to the open right side and turns deep.",
+        "keyPoints": [
+          "Z: across to the right sideline, then straight up.",
+          "X: post, breaking deep to the middle.",
+          "Y: dig, breaking inside toward the middle.",
+          "C: releases to the left flat."
+        ]
+      },
+      "uk": {
+        "name": "Бразилія: Тріпс аут-енд-ап",
+        "description": "Троє ресиверів ліворуч, Z перетинає поле на вільний правий бік і йде вглиб.",
+        "keyPoints": [
+          "Z: через поле до правої бокової, потім прямо вгору.",
+          "X: пост: глибоко з поворотом у центр.",
+          "Y: діг: поворот усередину, у центр.",
+          "C: виходить у флет ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:56:00.000Z"
+  },
+  {
+    "id": "ig-DOqPUVTDPC5",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DOqPUVTDPC5.webp",
+    "videoUrl": "https://www.instagram.com/reel/DOqPUVTDPC5/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Panama: Deep Post with Dig",
+        "description": "X attacks deep in two breaks while Y digs in under it; C and Z widen the defense.",
+        "keyPoints": [
+          "X: short break inside, then deep post.",
+          "Y: dig, breaking inside toward the middle.",
+          "Z: releases to the right flat.",
+          "C: releases to the left flat."
+        ]
+      },
+      "uk": {
+        "name": "Панама: Глибокий пост і діг",
+        "description": "X двома зламами йде вглиб, Y під ним іде дігом у центр, а C і Z розтягують захист.",
+        "keyPoints": [
+          "X: короткий злам усередину, потім глибокий пост.",
+          "Y: діг: поворот усередину, у центр.",
+          "Z: виходить у флет праворуч.",
+          "C: виходить у флет ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:55:00.000Z"
+  },
+  {
+    "id": "ig-DOlB-6_jGpp",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DOlB-6_jGpp.webp",
+    "videoUrl": "https://www.instagram.com/reel/DOlB-6_jGpp/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico: Direct Snap to X",
+        "description": "The snap skips the QB and goes to X, who drops back behind the line.",
+        "keyPoints": [
+          "Ball: direct snap to X (1).",
+          "Z: a short fake inside, then deep.",
+          "Y: dig, breaking inside toward the middle.",
+          "C: drops back to the right behind the line."
+        ]
+      },
+      "uk": {
+        "name": "Мексика: Прямий снеп на X",
+        "description": "Снеп іде повз квотербека на X, який відступає за лінію.",
+        "keyPoints": [
+          "М’яч: прямий снеп на X (1).",
+          "Z: короткий фейк усередину, потім углиб.",
+          "Y: діг: поворот усередину, у центр.",
+          "C: відходить праворуч за лінію."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:54:00.000Z"
+  },
+  {
+    "id": "ig-DNq4lNxMx9b",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DNq4lNxMx9b.webp",
+    "videoUrl": "https://www.instagram.com/reel/DNq4lNxMx9b/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico: Throwback to Y",
+        "description": "The QB rolls right and throws back across the field to Y behind the line.",
+        "keyPoints": [
+          "Ball: Q to Y behind the line (1).",
+          "Y: leaves behind the QB to the left.",
+          "Z: double move: a step to one side, then deep to the other.",
+          "X: dig, breaking inside toward the middle.",
+          "C: out to the left, then hooks up."
+        ]
+      },
+      "uk": {
+        "name": "Мексика: Зворотний пас на Y",
+        "description": "Квотербек зміщується праворуч і віддає назад через поле на Y за лінією.",
+        "keyPoints": [
+          "М’яч: Q віддає Y за лінією (1).",
+          "Y: виходить за квотербеком ліворуч.",
+          "Z: подвійний рух: крок в один бік, ривок углиб в інший.",
+          "X: діг: поворот усередину, у центр.",
+          "C: діагональ ліворуч, потім зупинка."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:53:00.000Z"
+  },
+  {
+    "id": "ig-DNp2xYPs2Vp",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DNp2xYPs2Vp.webp",
+    "videoUrl": "https://www.instagram.com/reel/DNp2xYPs2Vp/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Great Britain: Motion Wheel",
+        "description": "Y goes in motion behind the bunch and wheels up the left side.",
+        "keyPoints": [
+          "Y: motion right to left, then up the sideline.",
+          "Z: dig, breaking inside toward the middle.",
+          "X: up, then deep to the right.",
+          "C: short crossing route to the left."
+        ]
+      },
+      "uk": {
+        "name": "Велика Британія: Моушн і віл",
+        "description": "Y рухається за банчем і виходить у «віл» лівою стороною.",
+        "keyPoints": [
+          "Y: моушн справа наліво, потім уздовж бокової вгору.",
+          "Z: діг: поворот усередину, у центр.",
+          "X: прямо, потім углиб праворуч.",
+          "C: короткий крос ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:52:00.000Z"
+  },
+  {
+    "id": "ig-DNT-6P0sN7I",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DNT-6P0sN7I.webp",
+    "videoUrl": "https://www.instagram.com/reel/DNT-6P0sN7I/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Walldorf Wanderers: Center Post-Corner",
+        "description": "Outside comebacks hold the corners while the center fakes left and breaks deep right.",
+        "keyPoints": [
+          "C: fakes to the left, then breaks deep to the right.",
+          "Z: corner, breaking deep to the sideline.",
+          "X: comeback, turning back to the sideline.",
+          "Y: comeback, turning back to the sideline."
+        ]
+      },
+      "uk": {
+        "name": "Walldorf Wanderers: Пост-корнер центру",
+        "description": "Крайні камбеки тримають корнерів, а центр показує ліворуч і йде вглиб праворуч.",
+        "keyPoints": [
+          "C: фейк ліворуч, потім углиб праворуч.",
+          "Z: корнер: глибоко з поворотом до бокової.",
+          "X: камбек: розворот назад до бокової.",
+          "Y: камбек: розворот назад до бокової."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:51:00.000Z"
+  },
+  {
+    "id": "ig-DNCxW9Us01z",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DNCxW9Us01z.webp",
+    "videoUrl": "https://www.instagram.com/reel/DNCxW9Us01z/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Domžale Tigers: Bunch Double Fakes",
+        "description": "Three receivers change direction out of a tight bunch while X runs a clean corner.",
+        "keyPoints": [
+          "X: corner, breaking deep to the sideline.",
+          "Y: post-corner, faking inside and breaking to the sideline.",
+          "Z: starts right, then cuts back deep to the left.",
+          "C: starts left, then loops back to the middle."
+        ]
+      },
+      "uk": {
+        "name": "Domžale Tigers: Банч із подвійними фейками",
+        "description": "Троє ресиверів змінюють напрямок зі щільного банчу, а X біжить чистий корнер.",
+        "keyPoints": [
+          "X: корнер: глибоко з поворотом до бокової.",
+          "Y: пост-корнер: фейк усередину й ривок до бокової.",
+          "Z: починає праворуч, потім різко назад углиб ліворуч.",
+          "C: починає ліворуч, потім розвертається назад у центр."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:50:00.000Z"
+  },
+  {
+    "id": "ig-DM5Jlq7MZn2",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DM5Jlq7MZn2.webp",
+    "videoUrl": "https://www.instagram.com/reel/DM5Jlq7MZn2/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Zdolbuniv Eagles: Direct Snap Wheel",
+        "description": "X takes the snap while the QB rolls right as a decoy or a target.",
+        "keyPoints": [
+          "Ball: direct snap to X (1).",
+          "Z: to the right sideline, then up the field.",
+          "Y: dig, breaking inside toward the middle.",
+          "C: short crossing route to the left.",
+          "Q: runs right behind the line."
+        ]
+      },
+      "uk": {
+        "name": "Zdolbuniv Eagles: Прямий снеп і віл",
+        "description": "X отримує снеп, а квотербек зміщується праворуч як приманка або ціль.",
+        "keyPoints": [
+          "М’яч: прямий снеп на X (1).",
+          "Z: до правої бокової, потім угору полем.",
+          "Y: діг: поворот усередину, у центр.",
+          "C: короткий крос ліворуч.",
+          "Q: біжить праворуч за лінією."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:49:00.000Z"
+  },
+  {
+    "id": "ig-DM5CmJuMRba",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DM5CmJuMRba.webp",
+    "videoUrl": "https://www.instagram.com/reel/DM5CmJuMRba/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Vinnytsia Wolves: Goal Line Orbit Wheel",
+        "description": "A 4th and goal call: Y loops behind the line to the far right side.",
+        "keyPoints": [
+          "Y: behind the line from left to right, then up the sideline.",
+          "X: go, straight up the field.",
+          "Z: dig, breaking inside toward the middle.",
+          "C: up, then deep to the left corner."
+        ]
+      },
+      "uk": {
+        "name": "Vinnytsia Wolves: Орбіт-віл біля залікової",
+        "description": "Комбінація на 4-й даун біля залікової: Y обходить за лінією на далекий правий бік.",
+        "keyPoints": [
+          "Y: за лінією зліва направо, потім угору вздовж бокової.",
+          "X: гоу: прямо вгору полем.",
+          "Z: діг: поворот усередину, у центр.",
+          "C: прямо, потім углиб у лівий кут."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:48:00.000Z"
+  },
+  {
+    "id": "ig-DMpeioAs1sL",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DMpeioAs1sL.webp",
+    "videoUrl": "https://www.instagram.com/reel/DMpeioAs1sL/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Celtic Tigers: Triple Toss",
+        "description": "The ball travels C to Z to Y and back to the QB on the left.",
+        "keyPoints": [
+          "Ball: C to Z (1), Z to Y (2), Y to Q (3).",
+          "Q: moves left to receive the last toss.",
+          "X: post, breaking deep to the middle.",
+          "Z: after the toss wheels up the right side.",
+          "Y: after the toss slants inside.",
+          "C: releases to the left flat."
+        ]
+      },
+      "uk": {
+        "name": "Celtic Tigers: Потрійна передача",
+        "description": "М’яч іде від C до Z, далі до Y і повертається квотербеку ліворуч.",
+        "keyPoints": [
+          "М’яч: C на Z (1), Z на Y (2), Y на Q (3).",
+          "Q: зміщується ліворуч, щоб отримати останню передачу.",
+          "X: пост: глибоко з поворотом у центр.",
+          "Z: після передачі виходить «вілом» правою стороною.",
+          "Y: після передачі біжить слент усередину.",
+          "C: виходить у флет ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:47:00.000Z"
+  },
+  {
+    "id": "ig-DMaP6JRMoEy",
+    "category": "trick_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DMaP6JRMoEy.webp",
+    "videoUrl": "https://www.instagram.com/reel/DMaP6JRMoEy/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Button Hookers: Direct Snap Twin Posts",
+        "description": "Z takes the snap and both outside receivers run posts.",
+        "keyPoints": [
+          "Ball: direct snap to Z (1).",
+          "X: post, breaking deep to the middle.",
+          "Y: post, breaking deep to the middle.",
+          "C: releases to the left flat.",
+          "Q: runs right behind the line."
+        ]
+      },
+      "uk": {
+        "name": "Button Hookers: Прямий снеп і два пости",
+        "description": "Z отримує снеп, а обидва крайні ресивери біжать пости.",
+        "keyPoints": [
+          "М’яч: прямий снеп на Z (1).",
+          "X: пост: глибоко з поворотом у центр.",
+          "Y: пост: глибоко з поворотом у центр.",
+          "C: виходить у флет ліворуч.",
+          "Q: біжить праворуч за лінією."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:46:00.000Z"
+  },
+  {
+    "id": "ig-DMadjcVMlmQ",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DMadjcVMlmQ.webp",
+    "videoUrl": "https://www.instagram.com/reel/DMadjcVMlmQ/",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Canada: Trips Motion Post",
+        "description": "X leaves the trips side in motion and runs a post on the open left side.",
+        "keyPoints": [
+          "X: motion right to left, then up and post to the middle.",
+          "C: to the left, then up the field.",
+          "Y: hook, stopping and turning back.",
+          "Z: go, straight up the field."
+        ]
+      },
+      "uk": {
+        "name": "Канада: Тріпс, моушн і пост",
+        "description": "X моушном залишає бік тріпсу й біжить пост на вільному лівому боці.",
+        "keyPoints": [
+          "X: моушн справа наліво, потім угору й пост у центр.",
+          "C: ліворуч, потім угору полем.",
+          "Y: хук: зупинка й розворот назад.",
+          "Z: гоу: прямо вгору полем."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:45:00.000Z"
+  },
+  {
+    "id": "ig-DMXgo2ismKf",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DMXgo2ismKf.webp",
+    "videoUrl": "https://www.instagram.com/reel/DMXgo2ismKf/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Roosters: Hitch and Go",
+        "description": "Y sells a stop and goes deep while the twins cross on the left.",
+        "keyPoints": [
+          "Y: fakes a stop, then goes deep.",
+          "X: dig, breaking inside toward the middle.",
+          "Z: post-corner, faking inside and breaking to the sideline.",
+          "C: short crossing route to the right."
+        ]
+      },
+      "uk": {
+        "name": "Roosters: Хітч-енд-гоу",
+        "description": "Y показує зупинку й іде вглиб, а твінс перетинаються ліворуч.",
+        "keyPoints": [
+          "Y: фейк зупинки, потім углиб.",
+          "X: діг: поворот усередину, у центр.",
+          "Z: пост-корнер: фейк усередину й ривок до бокової.",
+          "C: короткий крос праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:44:00.000Z"
+  },
+  {
+    "id": "ig-DMVKVjKMkVM",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DMVKVjKMkVM.webp",
+    "videoUrl": "https://www.instagram.com/reel/DMVKVjKMkVM/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Spain: Double Corner Whip",
+        "description": "Corners on both sides with a short option under each.",
+        "keyPoints": [
+          "X: corner, breaking deep to the sideline.",
+          "Y: corner, breaking deep to the sideline.",
+          "Z: a step inside, then breaks to the right sideline.",
+          "C: releases to the left flat."
+        ]
+      },
+      "uk": {
+        "name": "Іспанія: Два корнери й віп",
+        "description": "Корнери з обох боків і коротка опція під кожним.",
+        "keyPoints": [
+          "X: корнер: глибоко з поворотом до бокової.",
+          "Y: корнер: глибоко з поворотом до бокової.",
+          "Z: крок усередину, потім до правої бокової.",
+          "C: виходить у флет ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:43:00.000Z"
+  },
+  {
+    "id": "ig-DMVGM2wM266",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DMVGM2wM266.webp",
+    "videoUrl": "https://www.instagram.com/reel/DMVGM2wM266/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Israel: Toss Back and Loop",
+        "description": "Z takes the snap, tosses back to the QB and loops out into a route.",
+        "keyPoints": [
+          "Ball: C to Z (1), Z to Q (2).",
+          "Z: loops behind the line to the left, then up.",
+          "X: go, straight up the field.",
+          "Y: fakes a stop inside, then goes deep.",
+          "C: straight up, right of the middle."
+        ]
+      },
+      "uk": {
+        "name": "Ізраїль: Передача назад і петля",
+        "description": "Z отримує снеп, віддає квотербеку й петлею виходить у маршрут.",
+        "keyPoints": [
+          "М’яч: C на Z (1), Z на Q (2).",
+          "Z: петля за лінією ліворуч, потім угору.",
+          "X: гоу: прямо вгору полем.",
+          "Y: фейк зупинки всередину, потім углиб.",
+          "C: угору праворуч від центру."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:42:00.000Z"
+  },
+  {
+    "id": "ig-DMUlZOUspf7",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DMUlZOUspf7.webp",
+    "videoUrl": "https://www.instagram.com/reel/DMUlZOUspf7/",
+    "personnel": "5v5",
+    "formation": "2 deep",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico: Cover 2 Blitz",
+        "description": "Two deep safeties, two short zones and one blitzer.",
+        "keyPoints": [
+          "BL: blitzes straight past the center.",
+          "FS and SS: drop into the deep halves.",
+          "Two CB: slide left into the short zones."
+        ]
+      },
+      "uk": {
+        "name": "Мексика: Cover 2 з бліцом",
+        "description": "Двоє сейфті в глибині, дві короткі зони й один бліцер.",
+        "keyPoints": [
+          "BL: бліцує прямо повз центр.",
+          "FS і SS: відходять у глибокі половини.",
+          "Два CB: зміщуються ліворуч у короткі зони."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:41:00.000Z"
+  },
+  {
+    "id": "ig-DGwCS7DNUce",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DGwCS7DNUce.webp",
+    "videoUrl": "https://www.instagram.com/reel/DGwCS7DNUce/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico: QB Step-Up Options",
+        "description": "The QB moves up to the line with two outlets behind it and two receivers ahead.",
+        "keyPoints": [
+          "Q: moves up toward the line to the left of the center.",
+          "Y: drops back behind the line on the left.",
+          "Z: runs right in the backfield.",
+          "C: post-corner, faking inside and breaking to the sideline.",
+          "X: dig, breaking inside toward the middle."
+        ]
+      },
+      "uk": {
+        "name": "Мексика: Вихід квотербека з опціями",
+        "description": "Квотербек рухається до лінії: дві опції позаду неї та двоє ресиверів попереду.",
+        "keyPoints": [
+          "Q: рухається до лінії ліворуч від центру.",
+          "Y: відходить за лінію ліворуч.",
+          "Z: біжить праворуч у бекфілді.",
+          "C: пост-корнер: фейк усередину й ривок до бокової.",
+          "X: діг: поворот усередину, у центр."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:40:00.000Z"
+  },
+  {
+    "id": "ig-DGYVCg5Nexm",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DGYVCg5Nexm.webp",
+    "videoUrl": "https://www.instagram.com/reel/DGYVCg5Nexm/",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Italy: Trips Cross",
+        "description": "Y and C cross in front of the line while Z and X stretch the defense deep.",
+        "keyPoints": [
+          "X: go, straight up the field.",
+          "Z: post, breaking deep to the middle.",
+          "Y: up, then breaks left.",
+          "C: short crossing route to the right."
+        ]
+      },
+      "uk": {
+        "name": "Італія: Тріпс із перехрестям",
+        "description": "Y та C перехрещуються перед лінією, а Z і X розтягують захист углиб.",
+        "keyPoints": [
+          "X: гоу: прямо вгору полем.",
+          "Z: пост: глибоко з поворотом у центр.",
+          "Y: прямо, потім поворот ліворуч.",
+          "C: короткий крос праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:39:00.000Z"
+  },
+  {
+    "id": "ig-DGMJCpCtiQG",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DGMJCpCtiQG.webp",
+    "videoUrl": "https://www.instagram.com/reel/DGMJCpCtiQG/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Sweden: Double Corner, Center Whip",
+        "description": "A goal line call: two corners open the middle for the short routes.",
+        "keyPoints": [
+          "X: corner, breaking deep to the sideline.",
+          "Z: corner, breaking deep to the sideline.",
+          "C: fakes left, then comes back to the right.",
+          "Y: up, then breaks right."
+        ]
+      },
+      "uk": {
+        "name": "Швеція: Два корнери й віп центру",
+        "description": "Комбінація біля залікової: два корнери звільняють центр для коротких маршрутів.",
+        "keyPoints": [
+          "X: корнер: глибоко з поворотом до бокової.",
+          "Z: корнер: глибоко з поворотом до бокової.",
+          "C: фейк ліворуч, потім назад праворуч.",
+          "Y: прямо, потім поворот праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:38:00.000Z"
+  },
+  {
+    "id": "ig-DF_Q5OrNise",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DF_Q5OrNise.webp",
+    "videoUrl": "https://www.instagram.com/reel/DF_Q5OrNise/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Spain: Bunch Scissors",
+        "description": "Y and Z cross deep on the left while C and X work underneath.",
+        "keyPoints": [
+          "Y: post, breaking deep to the middle.",
+          "Z: corner, breaking deep to the sideline.",
+          "C: short crossing route to the left.",
+          "X: up, then a short break inside."
+        ]
+      },
+      "uk": {
+        "name": "Іспанія: Банч «ножиці»",
+        "description": "Y та Z перехрещуються вглибині ліворуч, а C і X працюють під ними.",
+        "keyPoints": [
+          "Y: пост: глибоко з поворотом у центр.",
+          "Z: корнер: глибоко з поворотом до бокової.",
+          "C: короткий крос ліворуч.",
+          "X: прямо, потім короткий поворот усередину."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:37:00.000Z"
+  },
+  {
+    "id": "ig-DFtH0h2ROKl",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DFtH0h2ROKl.webp",
+    "videoUrl": "https://www.instagram.com/reel/DFtH0h2ROKl/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "USA: Bunch Split",
+        "description": "A 5 yards and goal call: every receiver breaks to a different part of the field.",
+        "keyPoints": [
+          "Y: corner, breaking deep to the sideline.",
+          "Z: post, breaking deep to the middle.",
+          "C: up, then breaks left.",
+          "X: releases to the right flat."
+        ]
+      },
+      "uk": {
+        "name": "США: Розходження з банчу",
+        "description": "Комбінація за 5 ярдів до залікової: кожен ресивер іде у свою частину поля.",
+        "keyPoints": [
+          "Y: корнер: глибоко з поворотом до бокової.",
+          "Z: пост: глибоко з поворотом у центр.",
+          "C: прямо, потім поворот ліворуч.",
+          "X: виходить у флет праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:36:00.000Z"
+  },
+  {
+    "id": "ig-DFi_xReNmQ2",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DFi_xReNmQ2.webp",
+    "videoUrl": "https://www.instagram.com/reel/DFi_xReNmQ2/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Australia: Slant and Drag Cross",
+        "description": "X and C cross in the short middle while Y and Z work the right side.",
+        "keyPoints": [
+          "X: slant to the middle.",
+          "C: short crossing route to the left.",
+          "Y: post-corner, faking inside and breaking to the sideline.",
+          "Z: go, straight up the field."
+        ]
+      },
+      "uk": {
+        "name": "Австралія: Перехрестя слент і драг",
+        "description": "X та C перехрещуються в короткій зоні, а Y і Z працюють праворуч.",
+        "keyPoints": [
+          "X: слент у центр.",
+          "C: короткий крос ліворуч.",
+          "Y: пост-корнер: фейк усередину й ривок до бокової.",
+          "Z: гоу: прямо вгору полем."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:35:00.000Z"
+  },
+  {
+    "id": "ig-DFYu3jANTyq",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DFYu3jANTyq.webp",
+    "videoUrl": "https://www.instagram.com/reel/DFYu3jANTyq/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Germany: Split Backfield Swing",
+        "description": "X and Y move behind the line in opposite directions while C and Z attack upfield.",
+        "keyPoints": [
+          "X: runs left behind the QB.",
+          "Y: drops back to the right.",
+          "C: a step to the right, then deep to the left.",
+          "Z: loops left, then crosses to the right."
+        ]
+      },
+      "uk": {
+        "name": "Німеччина: Виходи з бекфілду",
+        "description": "X та Y рухаються за лінією в різні боки, а C і Z атакують угору.",
+        "keyPoints": [
+          "X: біжить ліворуч за квотербеком.",
+          "Y: відходить назад праворуч.",
+          "C: крок праворуч, потім углиб ліворуч.",
+          "Z: петля ліворуч, потім крос праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:34:00.000Z"
+  },
+  {
+    "id": "ig-DFOdoOgtNTo",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DFOdoOgtNTo.webp",
+    "videoUrl": "https://www.instagram.com/reel/DFOdoOgtNTo/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Finland: Mesh",
+        "description": "X and Y cross at different depths while C and Z pull the defense deep.",
+        "keyPoints": [
+          "X: short crossing route to the right.",
+          "Y: short crossing route to the left, under X.",
+          "C: up, then deep to the left.",
+          "Z: corner, breaking deep to the sideline."
+        ]
+      },
+      "uk": {
+        "name": "Фінляндія: Меш",
+        "description": "X та Y перехрещуються на різній глибині, а C і Z тягнуть захист углиб.",
+        "keyPoints": [
+          "X: короткий крос праворуч.",
+          "Y: короткий крос ліворуч, під X.",
+          "C: прямо, потім углиб ліворуч.",
+          "Z: корнер: глибоко з поворотом до бокової."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:33:00.000Z"
+  },
+  {
+    "id": "ig-DFGrA3dt8PY",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DFGrA3dt8PY.webp",
+    "videoUrl": "https://www.instagram.com/reel/DFGrA3dt8PY/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Spain: Double Out with Post",
+        "description": "A 4th and 7 call: outs on both sides and a post behind them.",
+        "keyPoints": [
+          "X: post, breaking deep to the middle.",
+          "Y: out, breaking to the sideline.",
+          "Z: out, breaking to the sideline.",
+          "C: hook, stopping and turning back."
+        ]
+      },
+      "uk": {
+        "name": "Іспанія: Два аути й пост",
+        "description": "Комбінація на 4-й даун і 7 ярдів: аути в обидва боки й пост за ними.",
+        "keyPoints": [
+          "X: пост: глибоко з поворотом у центр.",
+          "Y: аут: поворот до бокової.",
+          "Z: аут: поворот до бокової.",
+          "C: хук: зупинка й розворот назад."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:32:00.000Z"
+  },
+  {
+    "id": "ig-DE-sv7qRpYB",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DE-sv7qRpYB.webp",
+    "videoUrl": "https://www.instagram.com/reel/DE-sv7qRpYB/",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Kuwait: Trips Switch",
+        "description": "The three right-side players trade places while X runs a whip alone on the left.",
+        "keyPoints": [
+          "X: whip, faking inside and breaking back to the sideline.",
+          "Z: post, breaking deep to the middle.",
+          "Y: post-corner, faking inside and breaking to the sideline.",
+          "C: up, then breaks right."
+        ]
+      },
+      "uk": {
+        "name": "Кувейт: Тріпс зі зміною місць",
+        "description": "Троє гравців праворуч міняються місцями, а X сам біжить віп ліворуч.",
+        "keyPoints": [
+          "X: віп: фейк усередину й різко назад до бокової.",
+          "Z: пост: глибоко з поворотом у центр.",
+          "Y: пост-корнер: фейк усередину й ривок до бокової.",
+          "C: прямо, потім поворот праворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:31:00.000Z"
+  },
+  {
+    "id": "ig-DE3C2icRf6y",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DE3C2icRf6y.webp",
+    "videoUrl": "https://www.instagram.com/reel/DE3C2icRf6y/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Austria: Double Whip Crosser",
+        "description": "Two whips underneath, a deep crosser and a comeback on the right.",
+        "keyPoints": [
+          "X: whip, faking inside and breaking back to the sideline.",
+          "C: fakes right, then comes back to the left.",
+          "Z: deep across the field to the right.",
+          "Y: deep, then back to the right sideline."
+        ]
+      },
+      "uk": {
+        "name": "Австрія: Два віпи й глибокий крос",
+        "description": "Два віпи внизу, глибокий крос і камбек праворуч.",
+        "keyPoints": [
+          "X: віп: фейк усередину й різко назад до бокової.",
+          "C: фейк праворуч, потім назад ліворуч.",
+          "Z: углиб через поле праворуч.",
+          "Y: углиб, потім назад до правої бокової."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:30:00.000Z"
+  },
+  {
+    "id": "ig-DE0ahvvRtIV",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DE0ahvvRtIV.webp",
+    "videoUrl": "https://www.instagram.com/reel/DE0ahvvRtIV/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Ukraine: Goal Line Corner",
+        "description": "A 2 yards and goal call: X holds the left side short while C breaks over the top.",
+        "keyPoints": [
+          "C: up, then deep to the left corner.",
+          "X: whip, faking inside and breaking back to the sideline.",
+          "Y: out, breaking to the sideline.",
+          "Z: post, breaking deep to the middle."
+        ]
+      },
+      "uk": {
+        "name": "Україна: Корнер біля залікової",
+        "description": "Комбінація за 2 ярди до залікової: X тримає короткий лівий бік, а C іде над ним.",
+        "keyPoints": [
+          "C: прямо, потім углиб у лівий кут.",
+          "X: віп: фейк усередину й різко назад до бокової.",
+          "Y: аут: поворот до бокової.",
+          "Z: пост: глибоко з поворотом у центр."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:29:00.000Z"
+  },
+  {
+    "id": "ig-DEvqmGBNlHA",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DEvqmGBNlHA.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEvqmGBNlHA/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico: Quick Post and Flat",
+        "description": "Y posts over the middle while C takes the flat underneath.",
+        "keyPoints": [
+          "Y: up, then deep to the left.",
+          "C: releases to the right flat.",
+          "X: hook, stopping and turning back.",
+          "Z: short route straight up."
+        ]
+      },
+      "uk": {
+        "name": "Мексика: Швидкий пост і флет",
+        "description": "Y біжить пост у центр, а C виходить у флет під ним.",
+        "keyPoints": [
+          "Y: прямо, потім углиб ліворуч.",
+          "C: виходить у флет праворуч.",
+          "X: хук: зупинка й розворот назад.",
+          "Z: короткий маршрут прямо."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:28:00.000Z"
+  },
+  {
+    "id": "ig-DEqWCWztVMr",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DEqWCWztVMr.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEqWCWztVMr/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Vinnytsia Wolves: Twin Posts and Hooks",
+        "description": "Two posts pull the defense deep and two hooks settle in front of it.",
+        "keyPoints": [
+          "X: post, breaking deep to the middle.",
+          "Z: post, breaking deep to the middle.",
+          "C: hook, stopping and turning back.",
+          "Y: hook, stopping and turning back."
+        ]
+      },
+      "uk": {
+        "name": "Vinnytsia Wolves: Два пости й два хуки",
+        "description": "Два пости тягнуть захист углиб, а два хуки сідають перед ним.",
+        "keyPoints": [
+          "X: пост: глибоко з поворотом у центр.",
+          "Z: пост: глибоко з поворотом у центр.",
+          "C: хук: зупинка й розворот назад.",
+          "Y: хук: зупинка й розворот назад."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:27:00.000Z"
+  },
+  {
+    "id": "ig-DEqSY79tAm3",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DEqSY79tAm3.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEqSY79tAm3/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Japan: QB Wheel",
+        "description": "A 6 yards and goal call: Z comes into the backfield and the QB leaves it as a receiver.",
+        "keyPoints": [
+          "Q: runs left behind the line, then up the field.",
+          "Z: motion into the backfield.",
+          "C: runs right behind the line, then up the field.",
+          "Y: corner, breaking deep to the sideline.",
+          "X: dig, breaking inside toward the middle."
+        ]
+      },
+      "uk": {
+        "name": "Японія: Віл квотербека",
+        "description": "Комбінація за 6 ярдів до залікової: Z заходить у бекфілд, а квотербек виходить із нього як ресивер.",
+        "keyPoints": [
+          "Q: біжить ліворуч за лінією, потім угору полем.",
+          "Z: моушн у бекфілд.",
+          "C: біжить праворуч за лінією, потім угору полем.",
+          "Y: корнер: глибоко з поворотом до бокової.",
+          "X: діг: поворот усередину, у центр."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:26:00.000Z"
+  },
+  {
+    "id": "ig-DEnxY70t-RN",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DEnxY70t-RN.webp",
+    "videoUrl": "https://www.instagram.com/reel/DEnxY70t-RN/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Poland: Dig Sit with Out",
+        "description": "A 5 yards and goal call: Y sits down inside while Z runs out under it.",
+        "keyPoints": [
+          "Y: breaks inside and stops.",
+          "Z: out, breaking to the sideline.",
+          "C: short crossing route to the right.",
+          "X: post, breaking deep to the middle."
+        ]
+      },
+      "uk": {
+        "name": "Польща: Зупинка в центрі й аут",
+        "description": "Комбінація за 5 ярдів до залікової: Y зупиняється всередині, а Z іде в аут під ним.",
+        "keyPoints": [
+          "Y: повертає всередину й зупиняється.",
+          "Z: аут: поворот до бокової.",
+          "C: короткий крос праворуч.",
+          "X: пост: глибоко з поворотом у центр."
+        ]
+      }
+    },
+    "createdAt": "2026-12-30T11:25:00.000Z"
+  }
+]
