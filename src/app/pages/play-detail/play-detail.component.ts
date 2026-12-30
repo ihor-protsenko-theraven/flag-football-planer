@@ -57,6 +57,7 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
     ).subscribe(play => {
       this.play.set(play || null);
       this.loader.set(false);
+      if (!play && !this.hasError()) this.goBack();
     });
   }
 
