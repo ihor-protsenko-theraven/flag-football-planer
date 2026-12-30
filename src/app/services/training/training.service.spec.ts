@@ -56,9 +56,9 @@ describe('TrainingService', () => {
     expect(save.mock.calls[0][0]).toMatchObject({ totalDuration: 10, scheduledDate: '2026-09-29T00:00:00.000Z' });
   });
 
-  it('writes a new training under the given id', async () => {
-    await firstValueFrom(service.createTraining(input, 'draft-id'));
-    expect(save.mock.calls[0][1]).toBe('draft-id');
+  it('writes a new training under the given id and creation date', async () => {
+    await firstValueFrom(service.createTraining(input, { id: 'draft-id', createdAt: '2026-01-01T00:00:00.000Z' }));
+    expect(save).toHaveBeenCalledWith(expect.objectContaining({ createdAt: '2026-01-01T00:00:00.000Z' }), 'draft-id');
   });
 
   it('updates a training without touching its author and creation date', async () => {

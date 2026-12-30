@@ -7,6 +7,8 @@ const saved: DraftContent = {
   name: 'Practice', description: '', level: 'advanced', scheduledDate: '2026-09-29', scheduledTime: '18:00',
   drills: [{ drillId: 'one', duration: 10, order: 0, notes: 'slow' }]
 };
+const first = { id: 'doc-1', createdAt: '2026-01-01T00:00:00.000Z' };
+const second = { id: 'doc-2', createdAt: '2026-02-01T00:00:00.000Z' };
 const catalogDrill = { id: 'two', duration: 15, name: 'Two' } as Drill;
 
 /** A new injector stands for a page refresh: only localStorage survives. */
@@ -48,7 +50,7 @@ describe('TrainingBuilderService', () => {
   });
 
   describe('draft', () => {
-    it('restores every field and the save id after a refresh', () => {
+    it('restores every field and the save identity after a refresh', () => {
       service.name.set('Draft');
       service.description.set('Goals');
       service.level.set('advanced');
@@ -56,24 +58,24 @@ describe('TrainingBuilderService', () => {
       service.scheduledTime.set('19:30');
       service.addDrill(catalogDrill);
       service.updateDrillNotes(0, 'fast');
-      service.ensureSaveId(() => 'doc-1');
+      service.ensureIdentity(() => first);
 
       const restored = refresh();
       expect(restored.draftStatus()).toBe('restored');
       expect([restored.name(), restored.description(), restored.level(), restored.scheduledDate(), restored.scheduledTime()])
         .toEqual(['Draft', 'Goals', 'advanced', '2026-10-01', '19:30']);
       expect(restored.trainingDrills()[0]).toMatchObject({ drillId: 'two', duration: 15, notes: 'fast' });
-      expect(restored.ensureSaveId(() => 'doc-2')).toBe('doc-1');
+      expect(restored.ensureIdentity(() => second)).toEqual(first);
     });
 
-    it('forgets a discarded draft and its save id', () => {
+    it('forgets a discarded draft and its save identity', () => {
       service.name.set('Draft');
-      service.ensureSaveId(() => 'doc-1');
+      service.ensureIdentity(() => first);
       service.discard();
       const next = refresh();
       expect(next.name()).toBe('');
       expect(next.draftStatus()).toBe('clean');
-      expect(next.ensureSaveId(() => 'doc-2')).toBe('doc-2');
+      expect(next.ensureIdentity(() => second)).toEqual(second);
     });
 
     it.each(['{broken', '{"base":"x","content":{"name":"No drills"}}'])('ignores a damaged draft: %s', value => {

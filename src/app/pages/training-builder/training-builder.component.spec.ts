@@ -18,6 +18,7 @@ const training = {
   scheduledDate: new Date('2026-09-29T00:00:00Z'), scheduledTime: '18:00',
   drills: [{ drillId: 'known', duration: 10, order: 0, notes: 'slow' }]
 } as Training;
+const identity = { id: 'new-id', createdAt: '2026-01-01T00:00:00.000Z' };
 const drills = [{ id: 'known', name: 'Known drill', duration: 5, category: 'passing', level: 'beginner' }] as Drill[];
 
 describe('TrainingBuilderComponent', () => {
@@ -54,9 +55,9 @@ describe('TrainingBuilderComponent', () => {
           snapshot: { data: mode ? { mode } : {}, paramMap: convertToParamMap(mode ? { id: 'a' } : {}) }
         } },
         { provide: TrainingService, useValue: {
-          createTraining: create, updateTraining: update, loadTraining: load, newTrainingId: () => 'new-id'
+          createTraining: create, updateTraining: update, loadTraining: load, newIdentity: () => ({ ...identity })
         } },
-        { provide: DrillService, useValue: { drills: signal(drills), filterAndSearchDrills: () => drills } },
+        { provide: DrillService, useValue: { state: signal({ status: 'ready', data: [] }), drills: signal(drills), filterAndSearchDrills: () => drills } },
         { provide: DrillUiService, useValue: {
           getCategoryStyle: () => '', getLevelStyle: () => '', getCategoryIcon: () => '', getLevelIcon: () => ''
         } },
@@ -103,7 +104,7 @@ describe('TrainingBuilderComponent', () => {
       expect(navigate).toHaveBeenCalledWith(['/trainings']);
     });
 
-    it('shows a failed write, keeps the draft and retries under the same id', () => {
+    it('shows a failed write, keeps the draft and retries under the same identity', () => {
       component.saveTraining();
       result.error(new Error('permission-denied'));
       expect(error).toHaveBeenCalledWith('TRAINING_BUILDER.SAVE_FAILED', expect.any(Number));
@@ -113,7 +114,7 @@ describe('TrainingBuilderComponent', () => {
       expect(component.canSave()).toBe(true);
 
       component.saveTraining();
-      expect(create.mock.calls.map(call => call[1])).toEqual(['new-id', 'new-id']);
+      expect(create.mock.calls.map(call => call[1])).toEqual([identity, identity]);
     });
 
     it('tells an unconfirmed write from a rejected one', () => {
@@ -225,7 +226,7 @@ describe('TrainingBuilderComponent', () => {
       expect(create).toHaveBeenCalledWith(expect.objectContaining({
         name: 'Practice (copy)', scheduledDate: null, scheduledTime: null,
         drills: [expect.objectContaining({ drillId: 'known', duration: 10, notes: 'slow' })]
-      }), 'new-id');
+      }), identity);
       succeed();
       expect(navigate).toHaveBeenCalledWith(['/trainings']);
     });

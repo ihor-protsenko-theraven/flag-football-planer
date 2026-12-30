@@ -1,6 +1,6 @@
 import { computed, effect, Injectable, signal } from '@angular/core';
 import { Drill, DrillLevel } from '../../models/drill.model';
-import { BuilderDrill, Training, TrainingDrill } from '../../models/training.model';
+import { BuilderDrill, Training, TrainingDrill, TrainingIdentity } from '../../models/training.model';
 
 /** `new` is the draft of the builder page; every edited or copied training has a draft of its own. */
 export type DraftSlot = 'new' | `edit:${string}` | `copy:${string}`;
@@ -20,7 +20,7 @@ export interface DraftContent {
 interface StoredDraft {
   content: DraftContent;
   base: string;  // Fingerprint of the content the draft was started from
-  saveId?: string;
+  identity?: TrainingIdentity;
 }
 
 const STORAGE_PREFIX = 'ffp-training-draft:';
@@ -65,7 +65,7 @@ export class TrainingBuilderService {
   private readonly _slot = signal<DraftSlot>('new');
   private readonly _status = signal<DraftStatus>('clean');
   private readonly pristine = signal(EMPTY_DRAFT);
-  private readonly saveId = signal<string | undefined>(undefined);
+  private readonly identity = signal<TrainingIdentity | undefined>(undefined);
   private base = this.fingerprint(EMPTY_DRAFT);
 
   readonly slot = this._slot.asReadonly();
@@ -106,7 +106,7 @@ export class TrainingBuilderService {
   /** Drops the unsaved changes of the current draft. */
   discard(): void {
     this.setContent(this.pristine());
-    this.saveId.set(undefined);
+    this.identity.set(undefined);
     this.base = this.fingerprint(this.pristine());
     this._status.set('clean');
     this.persist();
@@ -133,15 +133,12 @@ export class TrainingBuilderService {
     return true;
   }
 
-  /**
-   * The document id a new training is saved under. It stays the same for the whole draft, so
-   * repeating a save whose outcome is unknown overwrites the document and never duplicates it.
-   */
-  ensureSaveId(createId: () => string): string {
-    const id = this.saveId() ?? createId();
-    this.saveId.set(id);
+  /** What the new training is saved under; stays the same until the draft is saved or discarded. */
+  ensureIdentity(create: () => TrainingIdentity): TrainingIdentity {
+    const identity = this.identity() ?? create();
+    this.identity.set(identity);
     this.persist();
-    return id;
+    return identity;
   }
 
   /**
@@ -227,7 +224,7 @@ export class TrainingBuilderService {
     this._slot.set(slot);
     this.pristine.set(initial);
     this.setContent(hasChanges ? stored.content : initial);
-    this.saveId.set(hasChanges ? stored.saveId : undefined);
+    this.identity.set(hasChanges ? stored.identity : undefined);
     this.base = hasChanges ? stored.base : source;
     if (!hasChanges) {
       this._status.set('clean');
@@ -258,7 +255,7 @@ export class TrainingBuilderService {
   private persist(): void {
     const slot = this._slot();
     const content = this.content();
-    const saveId = this.saveId();
+    const identity = this.identity();
     if (!this.isDirty()) {
       this.remove(slot);
       return;
@@ -269,7 +266,7 @@ export class TrainingBuilderService {
         drills: content.drills.map(({ drillId, duration, notes, order }) => ({ drillId, duration, notes, order }))
       },
       base: this.base,
-      saveId
+      identity
     };
     try {
       localStorage.setItem(STORAGE_PREFIX + slot, JSON.stringify(draft));
@@ -297,7 +294,9 @@ export class TrainingBuilderService {
 
   private isStoredDraft(value: any): value is StoredDraft {
     const content = value?.content;
+    const identity = value?.identity;
     return typeof value?.base === 'string' && !!content &&
+      (!identity || (typeof identity.id === 'string' && typeof identity.createdAt === 'string')) &&
       [content.name, content.description, content.scheduledDate, content.scheduledTime]
         .every(field => typeof field === 'string') &&
       LEVELS.includes(content.level) &&

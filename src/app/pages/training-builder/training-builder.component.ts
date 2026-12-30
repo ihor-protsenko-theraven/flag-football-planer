@@ -8,6 +8,7 @@ import { filter, finalize, map, of, switchMap, take, TimeoutError } from 'rxjs';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { SafeHtml } from '@angular/platform-browser';
 
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import { DrillService } from '../../services/drill/drill.service';
 import { TrainingService } from '../../services/training/training.service';
 import { ConfirmationService } from '../../services/confirmation.service';
@@ -16,13 +17,13 @@ import { DraftSlot, toDraftContent, TrainingBuilderService } from '../../service
 import { ToastService } from '../../services/toast.service';
 import { APP_ROUTES } from '../../core/constants/routes';
 
-import { Training, TrainingInput } from '../../models/training.model';
+import { BuilderDrill, Training, TrainingInput } from '../../models/training.model';
 import { Drill, DRILL_CATEGORIES, DRILL_LEVELS, DrillCategory, DrillLevel } from '../../models/drill.model';
 
 @Component({
   selector: 'app-training-builder',
   standalone: true,
-  imports: [CommonModule, FormsModule, RouterModule, DragDropModule, TranslateModule],
+  imports: [CommonModule, FormsModule, RouterModule, DragDropModule, TranslateModule, LoadErrorComponent],
   encapsulation: ViewEncapsulation.None,
   templateUrl: './training-builder.component.html',
   styles: [`
@@ -100,6 +101,9 @@ export class TrainingBuilderComponent implements OnInit {
   readonly isSaving = signal(false);
   readonly loadState = signal<'loading' | 'ready' | 'missing' | 'error'>(this.mode === 'new' ? 'ready' : 'loading');
 
+  readonly catalogState = this.drillService.state;
+  retryCatalog(): void { this.drillService.retry(); }
+
   readonly categories = DRILL_CATEGORIES;
   readonly levels = DRILL_LEVELS;
 
@@ -145,7 +149,7 @@ export class TrainingBuilderComponent implements OnInit {
     ...item,
     drill: this.catalogById().get(item.drillId) ?? item.drill
   })));
-  isCatalogLoaded = computed(() => this.catalogById().size > 0);
+  isCatalogLoaded = computed(() => this.catalogState().status === 'ready');
 
   ngOnInit(): void {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -191,10 +195,11 @@ export class TrainingBuilderComponent implements OnInit {
     this.confirmationService.confirm({
       title: this.translate.instant('CONFIRMATION.TITLE'),
       message: this.translate.instant('TRAINING_BUILDER.CONFIRM_CLEAR'),
-      confirmText: this.translate.instant('TRAINING_BUILDER.CLEAR_ALL'),
+      confirmText: this.translate.instant('COMMON.CLEAR_ALL'),
       cancelText: this.translate.instant('COMMON.CANCEL')
     }).pipe(
-      filter(confirmed => confirmed)
+      filter(confirmed => confirmed),
+      takeUntilDestroyed(this.destroyRef)
     ).subscribe(() => {
       this.trainingBuilder.clearAllDrills();
     });
@@ -207,7 +212,7 @@ export class TrainingBuilderComponent implements OnInit {
     }
   }
 
-  onDrop(event: CdkDragDrop<any>): void {
+  onDrop(event: CdkDragDrop<BuilderDrill[]>): void {
     if (event.previousContainer === event.container) {
       // Reordering within the plan
       if (event.previousIndex === event.currentIndex) return;
@@ -242,7 +247,7 @@ export class TrainingBuilderComponent implements OnInit {
       ? this.trainingService.updateTraining(this.sourceId, training)
       : this.trainingService.createTraining(
         training,
-        this.trainingBuilder.ensureSaveId(() => this.trainingService.newTrainingId())
+        this.trainingBuilder.ensureIdentity(() => this.trainingService.newIdentity())
       );
 
     this.isSaving.set(true);
@@ -274,7 +279,8 @@ export class TrainingBuilderComponent implements OnInit {
       confirmText: this.translate.instant('TRAINING_BUILDER.RESET'),
       cancelText: this.translate.instant('COMMON.CANCEL')
     }).pipe(
-      filter(confirmed => confirmed)
+      filter(confirmed => confirmed),
+      takeUntilDestroyed(this.destroyRef)
     ).subscribe(() => {
       this.trainingBuilder.discard();
       this.clearFilters();

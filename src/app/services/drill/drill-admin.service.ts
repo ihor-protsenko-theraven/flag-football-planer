@@ -1,8 +1,10 @@
+import { FIRESTORE } from '../../core/config/firebase.config';
 import { inject, Injectable } from '@angular/core';
 import {
   addDoc,
   collection,
   deleteDoc,
+  getDoc,
   doc,
   DocumentData,
   Firestore,
@@ -11,7 +13,7 @@ import {
   query,
   QuerySnapshot,
   updateDoc
-} from '@angular/fire/firestore';
+} from 'firebase/firestore';
 import { Observable } from 'rxjs';
 import { FirestoreDrill } from '../../models/drill.model';
 import { CrudService } from '../../core/interfaces/crud-service.interface';
@@ -20,7 +22,7 @@ import { CrudService } from '../../core/interfaces/crud-service.interface';
   providedIn: 'root'
 })
 export class DrillAdminService implements CrudService<FirestoreDrill> {
-  private readonly firestore = inject(Firestore);
+  private readonly firestore = inject(FIRESTORE);
 
   getAllList(): Observable<FirestoreDrill[]> {
     return new Observable<FirestoreDrill[]>(subscriber => {
@@ -69,7 +71,7 @@ export class DrillAdminService implements CrudService<FirestoreDrill> {
     return new Observable<FirestoreDrill | undefined>(subscriber => {
       const unsubscribe = onSnapshot(drillRef, (docSnap) => {
         if (docSnap.exists()) {
-          subscriber.next({ id: docSnap.id, ...docSnap.data() } as FirestoreDrill);
+          subscriber.next({ ...docSnap.data(), id: docSnap.id } as FirestoreDrill);
         } else {
           subscriber.next(undefined);
         }

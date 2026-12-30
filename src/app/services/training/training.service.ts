@@ -1,9 +1,9 @@
 import { inject, Injectable } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { catchError, defer, from, map, Observable, of, timeout } from 'rxjs';
+import { catchError, defer, map, Observable, of, shareReplay, timeout } from 'rxjs';
 import { TrainingDbService } from './training-db.service';
 import { TrainingPlan, TrainingPlanContent } from '../../models/training-plan.interface';
-import { Training, TrainingInput } from '../../models/training.model';
+import { Training, TrainingIdentity, TrainingInput } from '../../models/training.model';
 
 /** Without a connection Firestore never settles a write, so the wait needs a limit. */
 export const SAVE_TIMEOUT_MS = 15_000;
@@ -15,10 +15,15 @@ export class TrainingService {
   private readonly trainingDb = inject(TrainingDbService);
 
   public readonly trainings$ = this.trainingDb.getAllPlans().pipe(
-    map(plans => plans.map(plan => this.toTraining(plan)))
+    map(plans => plans.map(plan => this.toTraining(plan))),
+    shareReplay({ bufferSize: 1, refCount: true })
   );
 
-  public readonly trainings = toSignal(this.trainings$, { initialValue: [] as Training[] });
+  // Used for counters only: a failed read must not make the signal throw in templates.
+  public readonly trainings = toSignal(
+    this.trainings$.pipe(catchError(() => of([] as Training[]))),
+    { initialValue: [] as Training[] }
+  );
 
   getTrainings(): Observable<Training[]> {
     return this.trainings$;
@@ -38,20 +43,20 @@ export class TrainingService {
     );
   }
 
-  newTrainingId(): string {
-    return this.trainingDb.createPlanId();
+  newIdentity(): TrainingIdentity {
+    return { id: this.trainingDb.createPlanId(), createdAt: new Date().toISOString() };
   }
 
   /**
    * Emits only after the server has confirmed the write.
-   * Repeating the call with the same id overwrites the training instead of adding another one.
+   * Repeating the call with the same identity overwrites the training instead of adding another one.
    */
-  createTraining(training: TrainingInput, id = this.newTrainingId()): Observable<void> {
+  createTraining(training: TrainingInput, identity = this.newIdentity()): Observable<void> {
     return defer(() => this.trainingDb.saveNewPlan({
       ...this.toPlanContent(training),
       createdBy: training.createdBy || 'coach_default',
-      createdAt: new Date().toISOString()
-    }, id)).pipe(timeout(SAVE_TIMEOUT_MS));
+      createdAt: identity.createdAt
+    }, identity.id)).pipe(timeout(SAVE_TIMEOUT_MS));
   }
 
   /** Emits only after the server has confirmed the write. Keeps the author and the creation date. */
@@ -63,9 +68,8 @@ export class TrainingService {
   }
 
   deleteTraining(id: string): Observable<boolean> {
-    return from(this.trainingDb.deletePlan(id)).pipe(
-      map(() => true),
-      catchError(() => of(false))
+    return defer(() => this.trainingDb.deletePlan(id)).pipe(
+      map(() => true)
     );
   }
 

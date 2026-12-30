@@ -1,20 +1,17 @@
 import { inject } from '@angular/core';
 import { Router, CanActivateFn } from '@angular/router';
-import { Auth, authState } from '@angular/fire/auth';
-import { map, take, tap } from 'rxjs/operators';
+import { catchError, map, of, switchMap, take } from 'rxjs';
 import { APP_ROUTES } from '../constants/routes';
+import { AuthService } from '../auth/auth.service';
 
-export const adminGuard: CanActivateFn = (route, state) => {
-    const auth = inject(Auth);
-    const router = inject(Router);
-
-    return authState(auth).pipe(
-        take(1),
-        map(user => !!user),
-        tap(isLoggedIn => {
-            if (!isLoggedIn) {
-                router.navigate([APP_ROUTES.ADMIN.LOGIN], { queryParams: { returnUrl: state.url } });
-            }
-        })
-    );
+export const adminGuard: CanActivateFn = (_route, state) => {
+  const auth = inject(AuthService);
+  const router = inject(Router);
+  const login = () => router.createUrlTree([APP_ROUTES.ADMIN.LOGIN], { queryParams: { returnUrl: state.url } });
+  return auth.user$.pipe(
+    take(1),
+    switchMap(user => auth.isAdmin(user)),
+    map(isAdmin => isAdmin ? true : login()),
+    catchError(() => of(login()))
+  );
 };

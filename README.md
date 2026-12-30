@@ -1,96 +1,68 @@
 # Flag Football Planner 🏈
 
-A production-ready web application for planning and managing flag football training sessions. Built with **Angular 21**, **Firebase**, and **Tailwind CSS**, featuring full bilingual support.
+Angular 21 application for building flag-football training plans, with Ukrainian/English UI, a Firestore drill catalog, a drag-and-drop builder, and PDF export.
 
-![Angular](https://img.shields.io/badge/Angular-21-red)
-![Firebase](https://img.shields.io/badge/Firebase-v12-orange)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)
+## Local development
 
-## 🌟 Features
+Use Node.js 24 LTS (also supported: Node 20.19+ or 22.12+) and npm 11.
 
-- **Drill Catalog**: Comprehensive database of drills fetched from **Firestore** with dynamic filtering by category and level.
-- **Training Builder**: Create and manage custom training sessions with a reactive drag-and-drop interface.
-- **Admin Portal**: Secure dashboard for administrators to manage drills, plays, and global content.
-- **Bilingual Support (i18n)**: Full internationalization (English/Ukrainian) using `@ngx-translate`.
-- **Media Integration**: Built-in video player with support for **YouTube** and **Instagram Reels**.
-- **Modern Performance**: Utilizes **Angular Signals**, **Standalone Components**, and **Deferred Views** (`@defer`) for sub-second page loads.
-- **Responsive Design**: Lightweight Tailwind-based UI optimized for mobile, tablet, and desktop.
-- **PDF Export**: Generate professional, ready-to-print training plans.
-
-## 🚀 Quick Start
-
-### Prerequisites
-- Node.js 18+ and npm
-- Firebase CLI (`npm install -g firebase-tools`)
-
-### Installation
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/ihor-protsenko-theraven/flag-football-planer.git
-   cd flag-football-planer
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Start development server**
-   ```bash
-   npm start
-   ```
-   Navigate to `http://localhost:4200`
-
-## 🛠️ Tech Stack
-
-- **Framework**: Angular 21 (Signals, Standalone, Modern Control Flow)
-- **Styling**: Tailwind CSS (Native, zero UI-library overhead)
-- **Backend**: Firebase (Firestore, Authentication, Hosting)
-- **I18n**: ngx-translate
-- **Utility**: Angular CDK (Drag & Drop), pdfmake (PDF Generation)
-- **Build Tool**: Vitest (Unit Testing)
-
-## 📦 Project Structure
-
-```bash
-src/
-├── app/
-│   ├── core/            # Guards, Interceptors, Constants (APP_ROUTES)
-│   ├── pages/           # Feature pages (Admin, Catalog, Builder, Trainings)
-│   ├── services/        # Firebase data services (Drill, Plays, Training)
-│   ├── components/      # Shared UI components (Modals, Nav, Cards)
-│   └── models/          # Strict TypeScript interfaces
-├── assets/
-│   ├── i18n/           # en.json, uk.json
-│   └── images/         # Visual assets
-└── styles.css          # Tailwind & Global styles
+```sh
+npm ci
+npm start -- --host 127.0.0.1 --port 4200
 ```
 
-## 🔐 Administration
+Open http://127.0.0.1:4200. No `--legacy-peer-deps` or `--force` is needed. AngularFire has been replaced by the modular Firebase SDK and typed Angular injection tokens in `src/app/core/config/firebase.config.ts`.
 
-The **Admin Portal** is protected by `AdminGuard` and uses Firebase Authentication. It features:
-- Centralized Routing via `APP_ROUTES`.
-- Real-time statistics dashboard.
-- Integrated editors for Drills and Plays with multi-language form support.
+## Firebase setup and access
 
-## 🌐 Internationalization
+The frontend uses Cloud Firestore collections `drills`, `plays` and `training-plans`. The JSON files under `src/assets/data` are not an automatic fallback for Firestore errors.
 
-- **Default**: Ukrainian (`uk`) / English (`en`).
-- Navigation and data strictly follow the locale, with fallback mechanisms.
+- Configure your development Firebase web app in `src/environments/environment.development.ts`; production uses `environment.ts`. Angular's development configuration replaces the environment file.
+- Localhost still connects to the configured remote Firebase project. No emulator or offline database is implicitly enabled.
+- A `Missing or insufficient permissions` error means the configured project's Firestore rules reject the request. The application now shows an error with a retry button instead of an indefinite skeleton.
+- The admin editor requires an authenticated Firebase user with the **boolean custom claim `admin: true`**. Merely signing in is insufficient. Assign claims only using a trusted Admin SDK environment; preserve existing claims. Sign in again or refresh the ID token after a claim change.
+- The browser guard is only navigation control. The deployed Firestore rules must independently enforce read/write permissions and validate documents.
+- Production rules are not stored in this checkout and have not been changed by the frontend refactor. The training ownership policy is still pending: private per coach, publicly readable/admin writable, or shared among authenticated users. Decide this before deploying rules; existing records may need an explicit ownership migration.
+- Do not open all Firestore writes to fix local access. Export/review current rules and test the chosen policy in the Firebase Emulator Suite before deploying it.
 
-## 🚀 Deployment
+Firebase web configuration is public client configuration, not an authorization mechanism. Keep Admin SDK credentials out of the repository; `serviceAccountKey.json` is ignored. The existing `public/*-uploader.script..js` files write remote data and are not part of the startup workflow.
 
-The project is configured for **Firebase Hosting**:
+References: [Firebase setup](https://firebase.google.com/docs/web/setup), [custom claims](https://firebase.google.com/docs/auth/admin/custom-claims), [security rules](https://firebase.google.com/docs/firestore/security/get-started).
 
-```bash
-# Build and deploy in one command
-npm run deploy
+## Verification
+
+```sh
+npm test -- --watch=false
+npm run test:coverage
+npx tsc --noEmit -p tsconfig.app.json
+npm run build
 ```
 
-## 📄 License
+The regression suite covers training serialization, pending/failed saves, duplicate submissions, admin guard decisions, shared Firestore listeners and retry, drill ordering, and PDF fonts/localization. Coverage reports are written under `coverage/`; coverage is still partial and is not evidence that remote security rules are correct.
 
-This project is licensed under the MIT License.
+Production assets are generated in `dist/flag-football-planer/browser`. The build fetches Google Fonts, so it needs access to fonts.googleapis.com. Known build warnings: PDFMake is CommonJS; the admin editor stylesheet exceeds its 4 kB warning budget.
 
----
-**Built with ❤️ for flag football coaches and players**
+## Architecture and behavior
+
+- `src/app/pages`: lazy-loaded routed components.
+- `src/app/services/drill`, `src/app/services/plays`: shared live catalogs, loading/error/retry state, localized views.
+- `src/app/pages/admin`: dashboard, drill editor and play editor, all behind the admin guard.
+- `src/app/services/training`: Firestore access, serialization, builder state.
+- `src/app/core/auth`: token state and administrator claim check.
+- `src/assets/i18n`: Ukrainian and English translations, including PDF labels.
+
+Saving disables repeated submission while pending, omits absent fields from Firestore payloads, recalculates duration, and shows success only after persistence. A failed save retains the plan. Subscriptions are released with their component lifetime, and collection streams are shared rather than duplicated.
+
+PDFMake and its embedded fonts are loaded only when exporting. PDF labels follow the current language; the scheduled date is used when available. Export preserves the training's drill order in memory. Initial production bundle budgets are 900 kB warning / 1 MB error.
+
+Unsaved builder changes are kept in the browser's `localStorage` and survive a refresh; a new training, each edited training and each copy have separate drafts. A new training keeps its document ID and creation date across save attempts, so a retry never creates a duplicate. A save not confirmed by the server within 15 seconds is reported as an error.
+
+## Hosting
+
+`firebase.json` configures Firebase Hosting with an SPA rewrite. The existing `npm run deploy` command requires an installed/authenticated Firebase CLI and publishes to the project in `.firebaserc`; deployment is not part of local verification.
+
+GitHub Pages is also configured via `angular-cli-ghpages`. Use the repository's actual base path when deploying there:
+
+```sh
+npx ng deploy --base-href=/flag-football-planer/
+```

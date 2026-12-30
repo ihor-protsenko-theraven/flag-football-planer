@@ -1,3 +1,4 @@
+@if (hasError() || catalogState().status === 'error') { <app-load-error (retry)="retry()" /> }
 <div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-6 md:py-12 pb-32 md:pb-16">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     @if (training(); as trainingData) {
@@ -83,7 +84,7 @@
             </svg>
             {{ 'COMMON.COPY' | translate }}
           </a>
-          <button (click)="exportToPDF()"
+          <button (click)="exportToPDF()" [disabled]="isExporting() || catalogState().status !== 'ready'"
             class="hidden md:flex items-center gap-3 px-8 py-4 bg-slate-900 dark:bg-slate-800 text-white rounded-2xl font-black text-lg shadow-xl shadow-slate-900/20 hover:bg-slate-800 transition-all active:scale-95 group shrink-0">
             <div
               class="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center group-hover:scale-110 transition-transform">

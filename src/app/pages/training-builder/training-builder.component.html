@@ -1,3 +1,6 @@
+@if (catalogState().status === 'error') {
+  <app-load-error (retry)="retryCatalog()" />
+}
 <div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-6 md:py-10 pb-32 md:pb-40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
@@ -255,7 +258,7 @@
                                     class="w-12 h-12 rounded-xl bg-green-200/50 dark:bg-green-900/40 flex items-center justify-center text-green-700 dark:text-green-400">
                                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M12 8v4l3 3m6-3a9 0 11-18 0 9 9 0 0118 0z" />
+                                            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                                     </svg>
                                 </div>
                                 <div>

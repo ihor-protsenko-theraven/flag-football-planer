@@ -1,7 +1,8 @@
 import { computed, inject, Injectable } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { combineLatest, Observable } from 'rxjs';
-import { map, startWith } from 'rxjs/operators';
+import { BehaviorSubject, catchError, combineLatest, map, Observable, of, shareReplay, startWith, switchMap } from 'rxjs';
+import { FIRESTORE } from '../../core/config/firebase.config';
+import { LoadState } from '../../core/models/load-state';
 import { TranslateService } from '@ngx-translate/core';
 import {
   addDoc,
@@ -10,13 +11,12 @@ import {
   doc,
   DocumentData,
   DocumentSnapshot,
-  Firestore,
   onSnapshot,
   orderBy,
   query,
   QuerySnapshot,
   updateDoc
-} from '@angular/fire/firestore';
+} from 'firebase/firestore';
 import { FirestorePlays, Play, PlayCategory, PlayComplexity } from '../../models/plays.model';
 import { CrudService } from '../../core/interfaces/crud-service.interface';
 
@@ -24,7 +24,7 @@ import { CrudService } from '../../core/interfaces/crud-service.interface';
   providedIn: 'root'
 })
 export class PlaysService implements CrudService<FirestorePlays> {
-  private firestore = inject(Firestore);
+  private firestore = inject(FIRESTORE);
   private translate = inject(TranslateService);
   private collectionName = 'plays';
 
@@ -45,7 +45,19 @@ export class PlaysService implements CrudService<FirestorePlays> {
     return () => unsubscribe();
   });
 
-  private rawPlays = toSignal(this.rawPlays$, { initialValue: [] });
+  private readonly reload$ = new BehaviorSubject<void>(undefined);
+  private readonly state$ = this.reload$.pipe(
+    switchMap(() => this.rawPlays$.pipe(
+      map(data => ({ status: 'ready', data }) as LoadState<FirestorePlays[]>),
+      startWith({ status: 'loading', data: [] } as LoadState<FirestorePlays[]>),
+      catchError(() => of<LoadState<FirestorePlays[]>>({ status: 'error', data: [] }))
+    )),
+    shareReplay({ bufferSize: 1, refCount: true })
+  );
+  readonly state = toSignal(this.state$, { initialValue: { status: 'loading', data: [] } as LoadState<FirestorePlays[]> });
+  private readonly rawPlays = computed(() => this.state().data);
+
+  retry(): void { this.reload$.next(); }
 
   private currentLang = toSignal(
     this.translate.onLangChange.pipe(
@@ -86,7 +98,7 @@ export class PlaysService implements CrudService<FirestorePlays> {
 
   getCombinationsStream(): Observable<Play[]> {
     return combineLatest([
-      this.rawPlays$,
+      this.state$.pipe(map(state => state.data)),
       this.translate.onLangChange.pipe(startWith({ lang: this.translate.currentLang || 'en' }))
     ]).pipe(
       map(([items, langEvent]) => {
@@ -101,7 +113,7 @@ export class PlaysService implements CrudService<FirestorePlays> {
     return new Observable<FirestorePlays | undefined>(subscriber => {
       const unsubscribe = onSnapshot(docRef, (docSnap: DocumentSnapshot<DocumentData>) => {
         if (docSnap.exists()) {
-          const data = { id: docSnap.id, ...docSnap.data() } as FirestorePlays;
+          const data = { ...docSnap.data(), id: docSnap.id } as FirestorePlays;
           subscriber.next(data);
         } else {
           subscriber.next(undefined);
