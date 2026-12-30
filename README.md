@@ -70,7 +70,7 @@ Saving disables repeated submission while pending, omits absent fields from Fire
 
 PDFMake and its embedded fonts are loaded only when exporting. PDF labels follow the current language; the scheduled date is used when available. Export preserves the training's drill order in memory. Initial production bundle budgets are 900 kB warning / 1 MB error.
 
-Builder drafts are still in-memory; refreshing the page discards them. Persistent drafts and training duplication are separate follow-up features.
+Unsaved builder changes are kept in the browser's `localStorage` and survive a refresh; a new training, each edited training and each copy have separate drafts. A new training keeps its document ID and creation date across save attempts, so a retry never creates a duplicate. A save not confirmed by the server within 15 seconds is reported as an error.
 
 ## Hosting
 

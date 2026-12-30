@@ -32,8 +32,10 @@
     "LOADING": "Loading...",
     "NAME": "Name",
     "NO_RESULTS": "No results found",
-    "LOAD_ERROR": "Could not load data. Check your connection and access permissions.",
-    "RETRY": "Try again"
+    "RETRY": "Try again",
+    "EDIT": "Edit",
+    "COPY": "Copy",
+    "LOAD_ERROR": "Could not load data. Check your connection and access permissions."
   },
   "NAV": {
     "TITLE": "Flag Planner",
@@ -147,8 +149,17 @@
     "CONFIRM_RESET": "Are you sure you want to reset? All unsaved changes will be lost.",
     "SAVE_ERROR": "Please enter a training name and add at least one drill",
     "SAVE_SUCCESS": "Training saved successfully!",
-    "SAVING": "Saving…",
-    "SAVE_FAILED": "Could not save the training. Your plan is still in the builder."
+    "EDIT_TITLE": "Edit Training",
+    "COPY_TITLE": "Copy Training",
+    "COPY_NAME": "{{name}} (copy)",
+    "SAVING": "Saving...",
+    "SAVE_FAILED": "The training was not saved. Your changes are still here, please try again.",
+    "SAVE_TIMEOUT": "The server has not confirmed the save. Your changes are still here: check the connection and try again.",
+    "DRAFT_RESTORED": "Your unsaved draft has been restored.",
+    "DRAFT_STALE": "Your unsaved changes have been restored, but this training has been changed since. Saving will overwrite the newer version; press Cancel to discard your changes.",
+    "DRILL_UNAVAILABLE": "This drill is no longer in the catalog",
+    "NOT_FOUND": "This training was not found. It may have been deleted, or you do not have access to it.",
+    "LOAD_FAILED": "Could not load the training. Check the connection and try again."
   },
   "TRAINING_VIEW": {
     "EXPORT_PDF": "Export to PDF",
