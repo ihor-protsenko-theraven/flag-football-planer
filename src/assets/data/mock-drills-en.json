@@ -6,7 +6,7 @@
     "duration": 8,
     "category": "passing",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_001.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_001.webp",
     "instructions": [
       "Pair up players and have them stand 5-10 yards apart.",
       "On the whistle, pass back and forth for 60 seconds without dropping the ball.",
@@ -30,7 +30,7 @@
     "duration": 12,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_002.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_002.webp",
     "instructions": [
       "Mark 4 zones with cones.",
       "Assign one defender to each zone.",
@@ -55,7 +55,7 @@
     "duration": 15,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_003.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_003.webp",
     "instructions": [
       "Set up cones to mark the breaking points of routes.",
       "Players line up and run a specific route (e.g., Slant) one by one.",
@@ -79,7 +79,7 @@
     "duration": 10,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_004.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_004.webp",
     "instructions": [
       "Lay out the agility ladder on flat ground.",
       "Players run through: 'one foot in', 'two feet in', 'lateral shuffle'.",
@@ -103,7 +103,7 @@
     "duration": 5,
     "category": "warmup",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_005.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_005.webp",
     "instructions": [
       "Line up players on the sideline.",
       "Mark a distance of 20 yards.",
@@ -126,7 +126,7 @@
     "duration": 15,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_006.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_006.webp",
     "instructions": [
       "One Receiver vs. One Defender (DB).",
       "Receiver chooses any route.",
@@ -150,7 +150,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_007.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_007.webp",
     "instructions": [
       "Place the ball on the 10-yard line going in.",
       "Offense has 4 downs to score.",
@@ -175,7 +175,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_008.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_008.webp",
     "instructions": [
       "Line players up at the start line.",
       "On the whistle, sprint 40 yards at 100% effort.",
@@ -199,7 +199,7 @@
     "duration": 10,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_009.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_009.webp",
     "instructions": [
       "Set clock to 2 minutes. Score is tied or offense is down.",
       "Ball on own 20-yard line. One timeout remaining.",
@@ -224,7 +224,7 @@
     "duration": 10,
     "category": "flag_pulling",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_010.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_010.webp",
     "instructions": [
       "Runner jogs at 50% speed past the defender.",
       "Defender steps forward, breaks down, and targets the hips.",
@@ -248,7 +248,7 @@
     "duration": 12,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_011.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_011.webp",
     "instructions": [
       "Two receivers start from opposite sides.",
       "One runs a shallow cross (5 yards), one runs a deep cross (7-10 yards).",
@@ -272,7 +272,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_012.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_012.webp",
     "instructions": [
       "Set up cones in a slalom or 'M' shape.",
       "Player runs through cones, touching the ground at turns.",
@@ -295,7 +295,7 @@
     "duration": 15,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_013.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_013.webp",
     "instructions": [
       "Assign a blitzer/rusher at 7 yards.",
       "On the snap, blitzer sprints to the QB.",
@@ -319,7 +319,7 @@
     "duration": 10,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_014.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_014.webp",
     "instructions": [
       "QB fakes a long pass, defense drops back.",
       "Receiver 1 steps back behind the line.",
@@ -343,7 +343,7 @@
     "duration": 7,
     "category": "warmup",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_015.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_015.webp",
     "instructions": [
       "Circle up or form lines.",
       "Captain/Coach leads the count to 10.",
@@ -366,7 +366,7 @@
     "duration": 15,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_016.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_016.webp",
     "instructions": [
       "Place a defender (or cone) in the receiver's path.",
       "Receiver runs straight.",
@@ -391,7 +391,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_017.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_017.webp",
     "instructions": [
       "Ball on the 5-yard line.",
       "Defense plays Man or tight Zone.",
@@ -416,7 +416,7 @@
     "duration": 6,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_018.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_018.webp",
     "instructions": [
       "Place 3 cones in a line, 5 yards apart.",
       "Start at center cone.",
@@ -441,7 +441,7 @@
     "duration": 12,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_019.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_019.webp",
     "instructions": [
       "QB and RB practice the mesh point.",
       "QB extends ball to RB belly, pulls it back at last second.",
@@ -465,7 +465,7 @@
     "duration": 5,
     "category": "warmup",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_020.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_020.webp",
     "instructions": [
       "Team jogs slowly around the field.",
       "Transition to walking.",
@@ -488,7 +488,7 @@
     "duration": 8,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_021.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_021.webp",
     "instructions": [
       "Centers line up, QB stands 5 yards back.",
       "Wide stance, head up (looking at defense).",
@@ -512,7 +512,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_022.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_022.webp",
     "instructions": [
       "DB starts in athletic stance.",
       "Coach signals backpedal.",
@@ -535,7 +535,7 @@
     "duration": 12,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_023.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_023.webp",
     "instructions": [
       "Receiver runs down a line (20-30 yards).",
       "5-6 throwers stand on alternating sides.",
@@ -558,7 +558,7 @@
     "duration": 8,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_024.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_024.webp",
     "instructions": [
       "Group of defenders in the End Zone.",
       "Coach throws a high 'jump ball'.",
@@ -581,7 +581,7 @@
     "duration": 15,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_025.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_025.webp",
     "instructions": [
       "Play starts normally.",
       "Coach yells 'Scramble!'.",
@@ -605,7 +605,7 @@
     "duration": 10,
     "category": "defense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_026.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_026.webp",
     "instructions": [
       "Place a cone on the sideline (runner start) and in the middle of the field (defender start).",
       "Runner sprints straight down the sideline.",
@@ -630,7 +630,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_027.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_027.webp",
     "instructions": [
       "Create a 5-yard wide corridor.",
       "Offensive player zig-zags or fakes.",
@@ -654,7 +654,7 @@
     "duration": 12,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_028.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_028.webp",
     "instructions": [
       "Receiver runs a short route (e.g., Hitch at 5 yards).",
       "Aggressively sells the stop (drops hips, turns head).",
@@ -678,7 +678,7 @@
     "duration": 6,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_029.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_029.webp",
     "instructions": [
       "QB and RB stand in formation.",
       "RB runs past QB, forming a pocket with arms (elbow up, palm up).",
@@ -701,7 +701,7 @@
     "duration": 15,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_030.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_030.webp",
     "instructions": [
       "Two defenders stand side-by-side covering their zones.",
       "Two receivers cross paths (switch).",
@@ -725,7 +725,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_031.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_031.webp",
     "instructions": [
       "Defender lines up 1 yard opposite the receiver.",
       "Receiver tries to release left or right.",
@@ -748,7 +748,7 @@
     "duration": 12,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_032.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_032.webp",
     "instructions": [
       "Coach secretly signals a defender to blitz.",
       "On snap, defender rushes.",
@@ -772,7 +772,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_033.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_033.webp",
     "instructions": [
       "Players jog in place.",
       "Coach raises a colored cone/bag.",
@@ -795,7 +795,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_034.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_034.webp",
     "instructions": [
       "Receiver 1 runs a short Slant.",
       "Receiver 2 runs an Out or Flat route right behind Receiver 1.",
@@ -819,7 +819,7 @@
     "duration": 10,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_035.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_035.webp",
     "instructions": [
       "Situation: 4th and 5 yards to gain.",
       "Defense changes alignment every play.",
@@ -843,7 +843,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_036.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_036.webp",
     "instructions": [
       "Receiver starts 2 yards ahead of defender.",
       "Defender runs in the receiver's 'back pocket'.",
@@ -867,7 +867,7 @@
     "duration": 10,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_037.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_037.webp",
     "instructions": [
       "Receiver runs an Out route to the sideline.",
       "QB throws the ball wide.",
@@ -891,7 +891,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_038.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_038.webp",
     "instructions": [
       "Players get in stance.",
       "Coach holds a ball. Movement of ball = Go.",
@@ -914,7 +914,7 @@
     "duration": 15,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_039.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_039.webp",
     "instructions": [
       "Run a play.",
       "Everyone sprints back to line of scrimmage.",
@@ -938,7 +938,7 @@
     "duration": 10,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_040.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_040.webp",
     "instructions": [
       "Receiver runs to back corner of End Zone.",
       "QB throws a high lob pass.",
@@ -962,7 +962,7 @@
     "duration": 12,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_041.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_041.webp",
     "instructions": [
       "Runner tries to sweep outside.",
       "Defender moves parallel, keeping outside shoulder free.",
@@ -987,7 +987,7 @@
     "duration": 8,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_042.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_042.webp",
     "instructions": [
       "Two rows of players with soft pads or hands.",
       "Runner goes through the tunnel.",
@@ -1011,7 +1011,7 @@
     "duration": 12,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_043.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_043.webp",
     "instructions": [
       "QB takes 3 step drop.",
       "Coach points direction for rollout.",
@@ -1035,7 +1035,7 @@
     "duration": 10,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_044.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_044.webp",
     "instructions": [
       "Two rushers side-by-side.",
       "Rusher 1 attacks center angle.",
@@ -1058,7 +1058,7 @@
     "duration": 10,
     "category": "passing",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_045.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_045.webp",
     "instructions": [
       "Receiver runs straight line (Go route).",
       "QB throws high lead pass.",
@@ -1081,7 +1081,7 @@
     "duration": 8,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_046.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_046.webp",
     "instructions": [
       "Place a cone 5 yards from start.",
       "Receiver runs to cone, turns, catches pass.",
@@ -1105,7 +1105,7 @@
     "duration": 6,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_047.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_047.webp",
     "instructions": [
       "Use a Reaction Ball (bumpy).",
       "Player is in defensive stance.",
@@ -1128,7 +1128,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_048.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_048.webp",
     "instructions": [
       "Offense lines up, then one player Motions across.",
       "Defense must communicate ('Motion!') and bump zones.",
@@ -1151,7 +1151,7 @@
     "duration": 12,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_049.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_049.webp",
     "instructions": [
       "Receiver runs down sideline, defender slightly ahead.",
       "QB throws behind and outside the receiver.",
@@ -1175,7 +1175,7 @@
     "duration": 10,
     "category": "conditioning",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_050.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_050.webp",
     "instructions": [
       "Team jogs in single file line around field.",
       "On whistle, last player sprints to the front.",
@@ -1198,7 +1198,7 @@
     "duration": 10,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_051.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_051.webp",
     "instructions": [
       "QB holds ball with two hands near chest.",
       "Move laterally or forward through the ladder without looking down.",
@@ -1223,7 +1223,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_052.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_052.webp",
     "instructions": [
       "Set 3 cones in an L shape, 5 yards apart.",
       "Sprint from Cone 1 to 2, touch line, sprint back to 1.",
@@ -1247,7 +1247,7 @@
     "duration": 15,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_053.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_053.webp",
     "instructions": [
       "QB and RB in shotgun. One WR runs a Slant.",
       "Identify the 'Read Key' defender (usually edge rusher).",
@@ -1271,7 +1271,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_054.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_054.webp",
     "instructions": [
       "Swim: Slap blocker's arm, swim other arm over the top.",
       "Rip: Uppercut under blocker's arm, drive shoulder through.",
@@ -1293,7 +1293,7 @@
     "duration": 10,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_055.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_055.webp",
     "instructions": [
       "Inside WR bubbles back. Two outside WRs block.",
       "QB throws immediately upon snap.",
@@ -1318,7 +1318,7 @@
     "duration": 12,
     "category": "defense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_056.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_056.webp",
     "instructions": [
       "Runner gets 5-yard head start.",
       "3-4 defenders start from different field angles.",
@@ -1343,7 +1343,7 @@
     "duration": 10,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_057.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_057.webp",
     "instructions": [
       "Receiver sprints 12 yards, drops hips to stop.",
       "Turns back towards QB at 45 degrees (towards sideline).",
@@ -1367,7 +1367,7 @@
     "duration": 8,
     "category": "flag_pulling",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_058.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_058.webp",
     "instructions": [
       "Mark a 10x10 yard box.",
       "Release 3 runners with flags.",
@@ -1392,7 +1392,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_059.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_059.webp",
     "instructions": [
       "WR goes in Motion parallel to line.",
       "Snap ball when WR passes behind Tackle.",
@@ -1416,7 +1416,7 @@
     "duration": 8,
     "category": "passing",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_060.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_060.webp",
     "instructions": [
       "Coach throws ball gripping the nose (knuckleball).",
       "Ball flutters in the air.",
@@ -1439,7 +1439,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_061.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_061.webp",
     "instructions": [
       "Jump onto box with two feet.",
       "Step/jump down (land softly).",
@@ -1463,7 +1463,7 @@
     "duration": 12,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_062.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_062.webp",
     "instructions": [
       "DB aligns 1 yard from WR.",
       "Disrupt release with feet/body (shadow).",
@@ -1487,7 +1487,7 @@
     "duration": 10,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_063.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_063.webp",
     "instructions": [
       "Catch 5-yard hitch.",
       "Turn and weave through cones.",
@@ -1512,7 +1512,7 @@
     "duration": 6,
     "category": "passing",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_064.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_064.webp",
     "instructions": [
       "Line of WRs near QB.",
       "WR pats ball in QB hand, sprints straight.",
@@ -1535,7 +1535,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_065.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_065.webp",
     "instructions": [
       "QB hands to RB going Right.",
       "WR coming from Right runs Left.",
@@ -1559,7 +1559,7 @@
     "duration": 10,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_066.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_066.webp",
     "instructions": [
       "Hold a tarp/sheet at eye level.",
       "Defender stands behind it.",
@@ -1584,7 +1584,7 @@
     "duration": 8,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_067.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_067.webp",
     "instructions": [
       "Run 10 yards.",
       "Plant outside foot hard (Stick).",
@@ -1608,7 +1608,7 @@
     "duration": 7,
     "category": "conditioning",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_068.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_068.webp",
     "instructions": [
       "4 colored cones in a square.",
       "Player in center.",
@@ -1631,7 +1631,7 @@
     "duration": 15,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_069.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_069.webp",
     "instructions": [
       "Hook & Ladder: Catch curl, pitch to teammate running by.",
       "Flea Flicker: Run, toss back to QB, QB throws deep.",
@@ -1654,7 +1654,7 @@
     "duration": 8,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_070.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_070.webp",
     "instructions": [
       "Receiver runs towards QB.",
       "QB throws at shin/shoelace level.",
@@ -1677,7 +1677,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_071.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_071.webp",
     "instructions": [
       "One defender (Spy) stands behind Line of Scrimmage.",
       "QB moves around pocket.",
@@ -1702,7 +1702,7 @@
     "duration": 10,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_072.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_072.webp",
     "instructions": [
       "Run 6 yards, stop hard, turn to QB.",
       "QB pump fakes.",
@@ -1726,7 +1726,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_073.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_073.webp",
     "instructions": [
       "Attach chute to waist.",
       "Sprint 20-30 yards against resistance.",
@@ -1750,7 +1750,7 @@
     "duration": 10,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_074.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_074.webp",
     "instructions": [
       "Defender stands 7 yards back.",
       "Rush on snap.",
@@ -1774,7 +1774,7 @@
     "duration": 5,
     "category": "offense",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_075.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_075.webp",
     "instructions": [
       "Two safety valve receivers deep.",
       "QB takes snap, immediately kneels.",
@@ -1797,7 +1797,7 @@
     "duration": 15,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_076.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_076.webp",
     "instructions": [
       "Position 2 safeties deep (10-12 yards), splitting field in half.",
       "Position corners at the line of scrimmage opposite receivers.",
@@ -1822,7 +1822,7 @@
     "duration": 8,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_077.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_077.webp",
     "instructions": [
       "QB in passing stance, RB behind or to side.",
       "QB raises non-throwing arm high as if to pass.",
@@ -1846,7 +1846,7 @@
     "duration": 10,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_078.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_078.webp",
     "instructions": [
       "Place defenders (or dummies) 5 yards apart.",
       "Runner approaches, slows slightly at half-step.",
@@ -1871,7 +1871,7 @@
     "duration": 12,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_079.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_079.webp",
     "instructions": [
       "Offense lines up. Coach flashes a card to Defense (e.g., Blitz).",
       "QB approaches line, recognizes threat, yells code (e.g., 'Blue! Blue!').",
@@ -1896,7 +1896,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_080.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_080.webp",
     "instructions": [
       "Safety in middle of field. Coach (QB) at line.",
       "On signal, safety backpedals.",
@@ -1920,7 +1920,7 @@
     "duration": 12,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_081.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_081.webp",
     "instructions": [
       "Inside WR runs Corner route.",
       "Outside WR runs Post route.",
@@ -1944,7 +1944,7 @@
     "duration": 8,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_082.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_082.webp",
     "instructions": [
       "Create a narrow lane (1-2 yards) with cones.",
       "Defenders stand on sides reaching in.",
@@ -1969,7 +1969,7 @@
     "duration": 10,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_083.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_083.webp",
     "instructions": [
       "Mark a 5x5 yard box.",
       "Defender tries to touch a cone behind the attacker.",
@@ -1992,7 +1992,7 @@
     "duration": 5,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_084.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_084.webp",
     "instructions": [
       "QB in Shotgun uses leg lift or head bob signal.",
       "Center looks through legs or watches for cue.",
@@ -2015,7 +2015,7 @@
     "duration": 10,
     "category": "defense",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_085.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_085.webp",
     "instructions": [
       "Coach throws ball to defender.",
       "Defender catches and yells 'Oskie!' or 'Bingo!'.",
@@ -2039,7 +2039,7 @@
     "duration": 8,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_086.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_086.webp",
     "instructions": [
       "Receiver runs Fade or Post.",
       "Coach throws ball slightly high.",
@@ -2063,7 +2063,7 @@
     "duration": 10,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_087.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_087.webp",
     "instructions": [
       "Position 3 safeties very deep (20+ yards).",
       "LBs cover middle but don't chase short routes.",
@@ -2087,7 +2087,7 @@
     "duration": 12,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_088.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_088.webp",
     "instructions": [
       "RB starts flat, then turns vertical up sideline.",
       "QB drops, waits for the turn.",
@@ -2111,7 +2111,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_089.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_089.webp",
     "instructions": [
       "Set start line, 10-yard line, finish line.",
       "Players start on all fours (knees off ground).",
@@ -2134,7 +2134,7 @@
     "duration": 10,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_090.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_090.webp",
     "instructions": [
       "Place blocker/cone in front of rusher.",
       "Rusher steps one way to shift blocker.",
@@ -2157,7 +2157,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_091.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_091.webp",
     "instructions": [
       "Outside WR steps back for screen.",
       "Inside WR blocks middle LB.",
@@ -2182,7 +2182,7 @@
     "duration": 15,
     "category": "warmup",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_092.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_092.webp",
     "instructions": [
       "Field 40x20 yards.",
       "Ball carrier max 2 steps.",
@@ -2207,7 +2207,7 @@
     "duration": 8,
     "category": "defense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_093.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_093.webp",
     "instructions": [
       "Pair up in 5 yard lane.",
       "Offense shuffles left/right.",
@@ -2230,7 +2230,7 @@
     "duration": 15,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_094.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_094.webp",
     "instructions": [
       "WR1 runs deep (Go).",
       "WR2 runs intermediate (Out at 10 yds).",
@@ -2254,7 +2254,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_095.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_095.webp",
     "instructions": [
       "Lay out ladder.",
       "Run '2 feet in' pattern fast.",
@@ -2278,7 +2278,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_096.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_096.webp",
     "instructions": [
       "QB hands off to RB running to sideline.",
       "WR blocks then releases deep.",
@@ -2302,7 +2302,7 @@
     "duration": 12,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_097.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_097.webp",
     "instructions": [
       "Set up zone defense/cones.",
       "Receiver runs route, finds gap, stops.",
@@ -2327,7 +2327,7 @@
     "duration": 10,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_098.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_098.webp",
     "instructions": [
       "Two WRs cross shallow (4-5 yards).",
       "Pass shoulder-to-shoulder (mesh point).",
@@ -2351,7 +2351,7 @@
     "duration": 8,
     "category": "flag_pulling",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_099.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_099.webp",
     "instructions": [
       "Ball at 5-yard line. 1v1.",
       "Whistle -> Runner tries to score.",
@@ -2376,7 +2376,7 @@
     "duration": 5,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_100.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_100.webp",
     "instructions": [
       "QB throws high from midfield.",
       "3-4 WRs jump to catch/tip.",

@@ -5,6 +5,7 @@ import { SafeHtml } from '@angular/platform-browser';
 import { Drill, FirestoreDrill } from '../../models/drill.model';
 import { DrillUiService } from '../../services/drill/drill-ui.service';
 import { LocalizedDrillPipe } from '../../core/pipes/localized-drill.pipe';
+import { resolveImageUrl } from '../../core/utils/image-url';
 
 @Component({
   selector: 'app-drill-card',
@@ -100,7 +101,7 @@ export class DrillCardComponent {
   private readonly PLACEHOLDER_IMAGE = 'assets/images/logo.png';
 
   get getImageUrl(): string {
-    return this.drill.imageUrl || this.PLACEHOLDER_IMAGE;
+    return resolveImageUrl(this.drill.imageUrl, this.PLACEHOLDER_IMAGE);
   }
 
   onImageLoad(): void {
