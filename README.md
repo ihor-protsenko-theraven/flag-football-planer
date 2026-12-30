@@ -39,7 +39,7 @@ Save a copy of the rules currently in the Firebase console first, then:
 
 Firebase web configuration is public client configuration, not an authorization mechanism. Keep Admin SDK credentials out of the repository; `serviceAccountKey.json` is ignored. The existing `public/*-uploader.script..js` files write remote data and are not part of the startup workflow.
 
-Plays from the Instagram page live in `scripts/data/instagram-plays.json`. `node scripts/import-instagram-plays.js` lists the ones missing from Firestore, and `--write` adds them. Existing plays are never overwritten. It needs `serviceAccountKey.json`. Deploy hosting first, so that the diagrams are online. `node scripts/set-play-video.js <playId> <url> --write` replaces the video of one play.
+Plays and drills taken from Instagram live in `scripts/data/instagram-plays.json` and `scripts/data/instagram-drills.json`. `node scripts/import-instagram-plays.js` lists the ones missing from Firestore, and `--write` adds them. Existing documents are never overwritten. It needs `serviceAccountKey.json`. Deploy hosting first, so that the diagrams are online. `node scripts/set-play-video.js <playId> <url> --write` replaces the video of one play.
 
 References: [Firebase setup](https://firebase.google.com/docs/web/setup), [custom claims](https://firebase.google.com/docs/auth/admin/custom-claims), [security rules](https://firebase.google.com/docs/firestore/security/get-started).
 
