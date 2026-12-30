@@ -1,4 +1,6 @@
 import { TestBed } from '@angular/core/testing';
+import { BehaviorSubject, Subject } from 'rxjs';
+import { AuthService } from '../../core/auth/auth.service';
 import { DraftContent, toDraftContent, TrainingBuilderService } from './training-builder.service';
 import { Training } from '../../models/training.model';
 import { Drill } from '../../models/drill.model';
@@ -11,11 +13,18 @@ const first = { id: 'doc-1', createdAt: '2026-01-01T00:00:00.000Z' };
 const second = { id: 'doc-2', createdAt: '2026-02-01T00:00:00.000Z' };
 const catalogDrill = { id: 'two', duration: 15, name: 'Two' } as Drill;
 
+let user$: Subject<{ uid: string } | null>;
+
+function start(): TrainingBuilderService {
+  TestBed.configureTestingModule({ providers: [{ provide: AuthService, useValue: { user$ } }] });
+  return TestBed.inject(TrainingBuilderService);
+}
+
 /** A new injector stands for a page refresh: only localStorage survives. */
 function refresh(): TrainingBuilderService {
   TestBed.tick();
   TestBed.resetTestingModule();
-  return TestBed.inject(TrainingBuilderService);
+  return start();
 }
 
 describe('TrainingBuilderService', () => {
@@ -23,7 +32,8 @@ describe('TrainingBuilderService', () => {
 
   beforeEach(() => {
     localStorage.clear();
-    service = TestBed.inject(TrainingBuilderService);
+    user$ = new BehaviorSubject<{ uid: string } | null>({ uid: 'ann' });
+    service = start();
   });
 
   it('keeps duplicate drills as separate instances when reordering and editing duration', () => {
@@ -79,7 +89,7 @@ describe('TrainingBuilderService', () => {
     });
 
     it.each(['{broken', '{"base":"x","content":{"name":"No drills"}}'])('ignores a damaged draft: %s', value => {
-      localStorage.setItem('ffp-training-draft:new', value);
+      localStorage.setItem('ffp-draft:ann:new', value);
       expect(refresh().name()).toBe('');
     });
 
@@ -107,7 +117,7 @@ describe('TrainingBuilderService', () => {
       service.open('edit:a', saved);
       TestBed.tick();
       expect(service.isDirty()).toBe(false);
-      expect(localStorage.getItem('ffp-training-draft:edit:a')).toBeNull();
+      expect(localStorage.getItem('ffp-draft:ann:edit:a')).toBeNull();
     });
 
     it('reports that the saved training has changed since the draft was started', () => {
@@ -125,7 +135,7 @@ describe('TrainingBuilderService', () => {
       const snapshot = service.snapshot();
       service.close('edit:a');
       expect(service.markSaved('edit:a', snapshot)).toBe(true);
-      expect(localStorage.getItem('ffp-training-draft:edit:a')).toBeNull();
+      expect(localStorage.getItem('ffp-draft:ann:edit:a')).toBeNull();
     });
 
     it('keeps changes made after the save has started', () => {
@@ -139,6 +149,71 @@ describe('TrainingBuilderService', () => {
       next.open('edit:a', { ...saved, name: 'Changed' });
       expect(next.name()).toBe('Changed again');
       expect(next.draftStatus()).toBe('restored');
+    });
+  });
+
+  describe('accounts', () => {
+    it('hides a draft from the next account and gives it back to its owner', () => {
+      service.name.set('Plan of Ann');
+      service.addDrill(catalogDrill);
+      user$.next(null);
+      expect(service.name()).toBe('');
+      user$.next({ uid: 'bob' });
+      expect(service.name()).toBe('');
+      expect(service.trainingDrills()).toEqual([]);
+      service.name.set('Plan of Bob');
+      user$.next({ uid: 'ann' });
+      expect(service.name()).toBe('Plan of Ann');
+      expect(service.trainingDrills()).toHaveLength(1);
+    });
+
+    it('closes an edit on sign-out and keeps its draft', () => {
+      service.open('edit:a', saved);
+      service.name.set('Changed');
+      user$.next(null);
+      expect(service.slot()).toBe('new');
+      expect(service.name()).toBe('');
+      user$.next({ uid: 'ann' });
+      service.open('edit:a', saved);
+      expect(service.name()).toBe('Changed');
+    });
+
+    it('adds the drills picked by a guest to the draft of the account, once', () => {
+      service.name.set('Plan of Ann');
+      service.addDrill(catalogDrill);
+      user$.next(null);
+      service.addDrill({ ...catalogDrill, id: 'three' });
+      user$.next({ uid: 'ann' });
+      expect(service.name()).toBe('Plan of Ann');
+      expect(service.trainingDrills().map(d => [d.drillId, d.order])).toEqual([['two', 0], ['three', 1]]);
+      user$.next(null);
+      expect(service.trainingDrills()).toEqual([]);
+    });
+
+    it('keeps drills added before the session is restored', () => {
+      service.name.set('Plan of Ann');
+      service.addDrill(catalogDrill);
+      TestBed.tick();
+      user$ = new Subject();
+      const next = refresh();
+      next.addDrill({ ...catalogDrill, id: 'three' });
+      TestBed.tick();
+      user$.next({ uid: 'ann' });
+      expect(next.name()).toBe('Plan of Ann');
+      expect(next.trainingDrills().map(d => d.drillId)).toEqual(['two', 'three']);
+    });
+
+    it('does not reload the draft when the token of the same user is renewed', () => {
+      service.addDrill(catalogDrill);
+      const instance = service.trainingDrills()[0].instanceId;
+      user$.next({ uid: 'ann' });
+      expect(service.trainingDrills()[0].instanceId).toBe(instance);
+    });
+
+    it('removes drafts that belong to no account', () => {
+      localStorage.setItem('ffp-training-draft:new', '{}');
+      refresh();
+      expect(localStorage.getItem('ffp-training-draft:new')).toBeNull();
     });
   });
 
