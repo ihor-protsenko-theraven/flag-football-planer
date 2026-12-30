@@ -28,6 +28,18 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/training-view/training-view.component').then(m => m.TrainingViewComponent)
   },
   {
+    path: ROUTE_PATTERNS.TRAINING_EDIT,
+    canActivate: [authGuard],
+    data: { mode: 'edit' },
+    loadComponent: () => import('./pages/training-builder/training-builder.component').then(m => m.TrainingBuilderComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.TRAINING_COPY,
+    canActivate: [authGuard],
+    data: { mode: 'copy' },
+    loadComponent: () => import('./pages/training-builder/training-builder.component').then(m => m.TrainingBuilderComponent)
+  },
+  {
     path: ROUTE_PATTERNS.PLAYS,
     loadComponent: () => import('./pages/plays-catalog/plays-catalog.component').then(m => m.PlaysCatalogComponent)
   },

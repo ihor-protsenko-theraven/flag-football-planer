@@ -13,6 +13,17 @@ export interface Training {
   totalDuration: number;  // Calculated from Training Builder (sum of drill durations)
 }
 
+export type TrainingInput = Omit<Training, 'id' | 'createdAt'>;
+
+/**
+ * What a new training is saved under. It is fixed before the first attempt, so that repeating a
+ * save whose outcome is unknown writes the same document again and never adds a second one.
+ */
+export interface TrainingIdentity {
+  id: string;
+  createdAt: string;
+}
+
 export interface TrainingDrill {
   instanceId?: string;  // Unique ID for this drill instance (UI only, not saved to DB)
   drillId: string;  // Reference to the catalog drill

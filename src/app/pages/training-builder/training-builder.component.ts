@@ -1,29 +1,29 @@
-import { LoadErrorComponent } from '../../components/load-error/load-error.component';
+import { Component, computed, DestroyRef, inject, OnInit, signal, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { FormsModule } from '@angular/forms';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import {Component, computed, DestroyRef, inject, OnInit, signal, ViewEncapsulation, ChangeDetectionStrategy} from '@angular/core';
-import {CommonModule} from '@angular/common';
-import {FormsModule} from '@angular/forms';
-import {Router} from '@angular/router';
-import {CdkDragDrop, DragDropModule} from '@angular/cdk/drag-drop';
-import {filter, finalize} from 'rxjs';
-import {TranslateModule, TranslateService} from '@ngx-translate/core';
-import {SafeHtml} from '@angular/platform-browser';
+import { ActivatedRoute, Router, RouterModule } from '@angular/router';
+import { CdkDragDrop, DragDropModule } from '@angular/cdk/drag-drop';
+import { filter, finalize, map, of, switchMap, take, TimeoutError } from 'rxjs';
+import { TranslateModule, TranslateService } from '@ngx-translate/core';
+import { SafeHtml } from '@angular/platform-browser';
 
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import { DrillService } from '../../services/drill/drill.service';
 import { TrainingService } from '../../services/training/training.service';
 import { ConfirmationService } from '../../services/confirmation.service';
 import { DrillUiService } from '../../services/drill/drill-ui.service';
-import { TrainingBuilderService } from '../../services/training/training-builder.service';
+import { DraftSlot, toDraftContent, TrainingBuilderService } from '../../services/training/training-builder.service';
 import { ToastService } from '../../services/toast.service';
 import { APP_ROUTES } from '../../core/constants/routes';
 
-import { BuilderDrill } from '../../models/training.model';
+import { BuilderDrill, Training, TrainingInput } from '../../models/training.model';
 import { Drill, DRILL_CATEGORIES, DRILL_LEVELS, DrillCategory, DrillLevel } from '../../models/drill.model';
 
 @Component({
   selector: 'app-training-builder',
   standalone: true,
-  imports: [CommonModule, FormsModule, DragDropModule, TranslateModule, LoadErrorComponent],
+  imports: [CommonModule, FormsModule, RouterModule, DragDropModule, TranslateModule, LoadErrorComponent],
   encapsulation: ViewEncapsulation.None,
   templateUrl: './training-builder.component.html',
   styles: [`
@@ -77,8 +77,6 @@ import { Drill, DRILL_CATEGORIES, DRILL_LEVELS, DrillCategory, DrillLevel } from
 })
 export class TrainingBuilderComponent implements OnInit {
   protected readonly APP_ROUTES = APP_ROUTES;
-  private readonly destroyRef = inject(DestroyRef);
-  readonly isSaving = signal(false);
   private readonly drillService = inject(DrillService);
   private readonly trainingService = inject(TrainingService);
   private readonly router = inject(Router);
@@ -87,6 +85,21 @@ export class TrainingBuilderComponent implements OnInit {
   private readonly drillUi = inject(DrillUiService);
   private readonly trainingBuilder = inject(TrainingBuilderService);
   private readonly toastService = inject(ToastService);
+
+  private readonly destroyRef = inject(DestroyRef);
+  private readonly route = inject(ActivatedRoute);
+  private isDestroyed = false;
+
+  readonly mode: 'new' | 'edit' | 'copy' = this.route.snapshot.data['mode'] ?? 'new';
+  private readonly sourceId = this.route.snapshot.paramMap.get('id') ?? '';
+  readonly titleKey = {
+    new: 'TRAINING_BUILDER.TITLE',
+    edit: 'TRAINING_BUILDER.EDIT_TITLE',
+    copy: 'TRAINING_BUILDER.COPY_TITLE'
+  }[this.mode];
+
+  readonly isSaving = signal(false);
+  readonly loadState = signal<'loading' | 'ready' | 'missing' | 'error'>(this.mode === 'new' ? 'ready' : 'loading');
 
   readonly catalogState = this.drillService.state;
   retryCatalog(): void { this.drillService.retry(); }
@@ -98,13 +111,13 @@ export class TrainingBuilderComponent implements OnInit {
   selectedCategory = signal<DrillCategory | undefined>(undefined);
   selectedLevel = signal<DrillLevel | undefined>(undefined);
 
-  // Form signals
-  trainingName = signal('');
-  trainingDescription = signal('');
-  trainingLevel = signal<DrillLevel>('beginner');
-  scheduledDate = signal<string>('');  // ISO date string for input[type="date"]
-  scheduledTime = signal<string>('');  // Time string for input[type="time"]
-
+  // The draft lives in the service, which keeps it across page refreshes
+  trainingName = this.trainingBuilder.name;
+  trainingDescription = this.trainingBuilder.description;
+  trainingLevel = this.trainingBuilder.level;
+  scheduledDate = this.trainingBuilder.scheduledDate;  // ISO date string for input[type="date"]
+  scheduledTime = this.trainingBuilder.scheduledTime;  // Time string for input[type="time"]
+  draftStatus = this.trainingBuilder.draftStatus;
 
   areFiltersActive = computed(() => {
     return this.searchQuery().trim() !== '' ||
@@ -130,8 +143,21 @@ export class TrainingBuilderComponent implements OnInit {
   trainingDrills = this.trainingBuilder.trainingDrills;
   totalDuration = this.trainingBuilder.totalDuration;
 
+  // A restored or saved plan holds only drill ids, so names come from the catalog
+  private readonly catalogById = computed(() => new Map(this.drillService.drills().map(drill => [drill.id, drill])));
+  planItems = computed(() => this.trainingDrills().map(item => ({
+    ...item,
+    drill: this.catalogById().get(item.drillId) ?? item.drill
+  })));
+  isCatalogLoaded = computed(() => this.catalogState().status === 'ready');
+
   ngOnInit(): void {
     window.scrollTo({ top: 0, behavior: 'smooth' });
+    this.destroyRef.onDestroy(() => {
+      this.isDestroyed = true;
+      if (this.mode !== 'new') this.trainingBuilder.close(`${this.mode}:${this.sourceId}` as DraftSlot);
+    });
+    this.loadSource();
   }
 
   onFilterChange(): void {
@@ -149,9 +175,16 @@ export class TrainingBuilderComponent implements OnInit {
   }
 
   onDurationChange(index: number, newDuration: number): void {
-    if (Number.isFinite(newDuration) && newDuration > 0) {
-      this.trainingBuilder.updateDrillDuration(index, newDuration);
-    }
+    this.trainingBuilder.updateDrillDuration(index, newDuration);
+  }
+
+  /** An empty or invalid duration is not accepted, so show again the one that will be saved. */
+  restoreDuration(event: Event, duration: number): void {
+    (event.target as HTMLInputElement).value = String(duration);
+  }
+
+  onNotesChange(index: number, notes: string): void {
+    this.trainingBuilder.updateDrillNotes(index, notes);
   }
 
   removeDrill(index: number): void {
@@ -188,7 +221,8 @@ export class TrainingBuilderComponent implements OnInit {
   }
 
   canSave(): boolean {
-    return !this.isSaving() && this.trainingName().trim().length > 0 && this.trainingDrills().length > 0;
+    return this.loadState() === 'ready' && !this.isSaving() &&
+      this.trainingName().trim().length > 0 && this.trainingDrills().length > 0;
   }
 
   saveTraining(): void {
@@ -198,33 +232,47 @@ export class TrainingBuilderComponent implements OnInit {
       return;
     }
 
-    const savedDrills = this.trainingDrills();
-    const training = {
+    const training: TrainingInput = {
       name: this.trainingName(),
       description: this.trainingDescription() || null,
       level: this.trainingLevel(),
       scheduledDate: this.scheduledDate() ? new Date(this.scheduledDate()) : null,
       scheduledTime: this.scheduledTime() || null,
-      drills: savedDrills.map(({ instanceId, drill, ...rest }) => rest),  // Exclude UI-only fields
+      drills: this.trainingDrills().map(({ instanceId, drill, ...rest }) => rest),  // Exclude UI-only fields
       totalDuration: this.totalDuration()
     };
-
+    const slot = this.trainingBuilder.slot();
+    const snapshot = this.trainingBuilder.snapshot();
+    const save$ = this.mode === 'edit'
+      ? this.trainingService.updateTraining(this.sourceId, training)
+      : this.trainingService.createTraining(
+        training,
+        this.trainingBuilder.ensureIdentity(() => this.trainingService.newIdentity())
+      );
 
     this.isSaving.set(true);
-    this.trainingService.createTraining(training).pipe(
-      takeUntilDestroyed(this.destroyRef),
+    // Not tied to the component: the coach has to learn the outcome even after leaving the page
+    save$.pipe(
       finalize(() => this.isSaving.set(false))
     ).subscribe({
       next: () => {
         this.toastService.success(this.translate.instant('TRAINING_BUILDER.SAVE_SUCCESS'));
-        if (this.trainingDrills() === savedDrills) this.trainingBuilder.clearAllDrills();
-        this.router.navigate([APP_ROUTES.TRAININGS]);
+        const isDraftDone = this.trainingBuilder.markSaved(slot, snapshot);
+        if (isDraftDone && !this.isDestroyed) this.leave();
       },
-      error: () => this.toastService.error(this.translate.instant('TRAINING_BUILDER.SAVE_FAILED'))
+      error: error => {
+        console.error('Error saving training:', error);
+        const key = error instanceof TimeoutError ? 'SAVE_TIMEOUT' : 'SAVE_FAILED';
+        this.toastService.error(this.translate.instant(`TRAINING_BUILDER.${key}`), 8000);
+      }
     });
   }
 
   resetBuilder(): void {
+    if (this.mode !== 'new' && !this.trainingBuilder.isDirty()) {
+      this.leave();
+      return;
+    }
     this.confirmationService.confirm({
       title: this.translate.instant('CONFIRMATION.TITLE'),
       message: this.translate.instant('TRAINING_BUILDER.CONFIRM_RESET'),
@@ -234,16 +282,50 @@ export class TrainingBuilderComponent implements OnInit {
       filter(confirmed => confirmed),
       takeUntilDestroyed(this.destroyRef)
     ).subscribe(() => {
-      this.trainingName.set('');
-      this.trainingDescription.set('');
-      this.trainingLevel.set('beginner');
-      this.scheduledDate.set('');
-      this.scheduledTime.set('');
-      this.trainingBuilder.clearAllDrills();
-      this.searchQuery.set('');
-      this.selectedCategory.set(undefined);
-      this.selectedLevel.set(undefined);
+      this.trainingBuilder.discard();
+      this.clearFilters();
+      if (this.mode !== 'new') this.leave();
     });
+  }
+
+  /** Loads the training to edit or copy. The builder page itself has nothing to load. */
+  loadSource(): void {
+    if (this.mode === 'new') {
+      this.trainingBuilder.open('new');
+      return;
+    }
+    this.loadState.set('loading');
+    this.trainingService.loadTraining(this.sourceId).pipe(
+      switchMap(training => {
+        if (!training || this.mode === 'edit') return of(training);
+        // get() waits for the translation file, which may still be loading after a refresh
+        return this.translate.get('TRAINING_BUILDER.COPY_NAME', { name: training.name }).pipe(
+          take(1),
+          map((name: string): Training => ({ ...training, name, scheduledDate: null, scheduledTime: null }))
+        );
+      }),
+      takeUntilDestroyed(this.destroyRef)
+    ).subscribe({
+      next: training => {
+        if (!training) {
+          this.loadState.set('missing');
+          return;
+        }
+        this.trainingBuilder.open(`${this.mode}:${this.sourceId}` as DraftSlot, toDraftContent(training));
+        this.loadState.set('ready');
+      },
+      error: error => {
+        console.error('Error loading training:', error);
+        // Access rules answer the same for a deleted training and for someone else's; retrying cannot help
+        this.loadState.set(error?.code === 'permission-denied' ? 'missing' : 'error');
+      }
+    });
+  }
+
+  private leave(): void {
+    this.router.navigate([
+      this.mode === 'edit' ? this.APP_ROUTES.TRAINING_DETAIL(this.sourceId) : this.APP_ROUTES.TRAININGS
+    ]);
   }
 
   getCategoryStyle(category: DrillCategory | undefined): string {
