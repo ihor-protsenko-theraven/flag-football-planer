@@ -6,7 +6,7 @@
 
       <div class="mb-8 flex flex-col md:flex-row md:items-start justify-between gap-4">
         <div class="space-y-4">
-          <button [routerLink]="APP_ROUTES.TRAININGS"
+          <button [routerLink]="APP_ROUTES.TRAININGS" [queryParams]="isBase(trainingData) ? { tab: 'base' } : {}"
             class="group inline-flex items-center text-slate-500 hover:text-green-600 font-bold transition-all text-sm md:text-base">
             <div
               class="w-8 h-8 rounded-full bg-white dark:bg-slate-800 shadow-sm flex items-center justify-center mr-2 group-hover:-translate-x-1 transition-transform">
@@ -68,6 +68,7 @@
         </div>
 
         <div class="flex flex-wrap items-center gap-3 md:shrink-0">
+          @if (canManage(trainingData)) {
           <a [routerLink]="APP_ROUTES.TRAINING_EDIT(trainingData.id)"
             class="flex flex-1 md:flex-none items-center justify-center gap-2 px-5 py-3 md:py-4 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 rounded-2xl font-bold hover:border-green-400 hover:text-green-600 transition-all active:scale-95">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -76,13 +77,14 @@
             </svg>
             {{ 'COMMON.EDIT' | translate }}
           </a>
+          }
           <a [routerLink]="APP_ROUTES.TRAINING_COPY(trainingData.id)"
             class="flex flex-1 md:flex-none items-center justify-center gap-2 px-5 py-3 md:py-4 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 rounded-2xl font-bold hover:border-green-400 hover:text-green-600 transition-all active:scale-95">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                 d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
             </svg>
-            {{ 'COMMON.COPY' | translate }}
+            {{ (isBase(trainingData) ? 'MY_TRAININGS.USE_AS_BASE' : 'COMMON.COPY') | translate }}
           </a>
           <button (click)="exportToPDF()" [disabled]="isExporting() || catalogState().status !== 'ready'"
             class="hidden md:flex items-center gap-3 px-8 py-4 bg-slate-900 dark:bg-slate-800 text-white rounded-2xl font-black text-lg shadow-xl shadow-slate-900/20 hover:bg-slate-800 transition-all active:scale-95 group shrink-0">

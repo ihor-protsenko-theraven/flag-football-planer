@@ -1,10 +1,10 @@
 import { inject, Injectable } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { catchError, defer, distinctUntilChanged, map, Observable, of, shareReplay, switchMap, take, timeout } from 'rxjs';
+import { catchError, defer, distinctUntilChanged, from, map, Observable, of, shareReplay, startWith, switchMap, take, timeout } from 'rxjs';
 import { AuthService } from '../../core/auth/auth.service';
 import { TrainingDbService } from './training-db.service';
 import { TrainingPlan, TrainingPlanContent } from '../../models/training-plan.interface';
-import { Training, TrainingIdentity, TrainingInput } from '../../models/training.model';
+import { BASE_AUTHORS, isBaseTraining, Training, TrainingIdentity, TrainingInput } from '../../models/training.model';
 
 /** Without a connection Firestore never settles a write, so the wait needs a limit. */
 export const SAVE_TIMEOUT_MS = 15_000;
@@ -15,14 +15,32 @@ export const SAVE_TIMEOUT_MS = 15_000;
 export class TrainingService {
   private readonly trainingDb = inject(TrainingDbService);
 
-  private readonly uid$ = inject(AuthService).user$.pipe(
+  private readonly auth = inject(AuthService);
+
+  /** Who is looking at the page; undefined until the session is known. */
+  readonly viewer = toSignal(this.auth.user$.pipe(
+    switchMap(user => from(this.auth.isAdmin(user)).pipe(
+      catchError(() => of(false)),
+      startWith(false),
+      map(isAdmin => ({ uid: user?.uid ?? null, isAdmin }))
+    )),
+    catchError(() => of({ uid: null, isAdmin: false }))
+  ));
+
+  private readonly uid$ = this.auth.user$.pipe(
     map(user => user?.uid ?? null),
     distinctUntilChanged()  // user$ also emits on every token refresh
   );
 
   /** Trainings of the signed-in user; empty for guests. */
   public readonly trainings$ = this.uid$.pipe(
-    switchMap(uid => uid ? this.trainingDb.getPlansByAuthor(uid) : of([] as TrainingPlan[])),
+    switchMap(uid => uid ? this.trainingDb.getPlansByAuthors([uid]) : of([] as TrainingPlan[])),
+    map(plans => plans.map(plan => this.toTraining(plan))),
+    shareReplay({ bufferSize: 1, refCount: true })
+  );
+
+  /** The starter set, visible to everyone including guests. */
+  public readonly baseTrainings$ = defer(() => this.trainingDb.getPlansByAuthors(BASE_AUTHORS)).pipe(
     map(plans => plans.map(plan => this.toTraining(plan))),
     shareReplay({ bufferSize: 1, refCount: true })
   );
@@ -37,9 +55,26 @@ export class TrainingService {
     return this.trainings$;
   }
 
+  /** Looks among the user's own trainings first, then in the starter set. */
   getTrainingById(id: string): Observable<Training | undefined> {
+    const find = map((trainings: Training[]) => trainings.find(t => t.id === id));
     return this.trainings$.pipe(
-      map(trainings => trainings.find(t => t.id === id))
+      find,
+      switchMap(own => own ? of(own) : this.baseTrainings$.pipe(find))
+    );
+  }
+
+  /** For templates; the security rules make the final decision. */
+  canManage(training: Training): boolean {
+    const viewer = this.viewer();
+    return !!viewer && this.isManager(training, viewer.uid, viewer.isAdmin);
+  }
+
+  /** Like canManage, but waits until the session and the admin role are known. */
+  checkCanManage(training: Training): Observable<boolean> {
+    return this.auth.user$.pipe(
+      take(1),
+      switchMap(async user => this.isManager(training, user?.uid ?? null, await this.auth.isAdmin(user)))
     );
   }
 
@@ -82,6 +117,10 @@ export class TrainingService {
     return defer(() => this.trainingDb.deletePlan(id)).pipe(
       map(() => true)
     );
+  }
+
+  private isManager(training: Training, uid: string | null, isAdmin: boolean): boolean {
+    return isBaseTraining(training) ? isAdmin : !!uid && training.createdBy === uid;
   }
 
   private toTraining(plan: TrainingPlan): Training {

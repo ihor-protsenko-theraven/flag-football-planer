@@ -4,10 +4,10 @@
     <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
       <div class="space-y-2">
         <h1 class="text-3xl md:text-5xl font-display font-extrabold text-slate-900 dark:text-white tracking-tight">
-          {{ 'MY_TRAININGS.TITLE' | translate }}
+          {{ (tab() === 'base' ? 'MY_TRAININGS.BASE_TITLE' : 'MY_TRAININGS.TITLE') | translate }}
         </h1>
         <p class="text-slate-500 dark:text-slate-400 font-medium text-lg max-w-2xl">
-          {{ 'MY_TRAININGS.SUBTITLE' | translate }}
+          {{ (tab() === 'base' ? 'MY_TRAININGS.BASE_SUBTITLE' : 'MY_TRAININGS.SUBTITLE') | translate }}
         </p>
       </div>
 
@@ -22,6 +22,22 @@
         </button>
       </div>
     </div>
+
+    <nav class="mb-6 inline-flex gap-1 p-1 rounded-2xl bg-slate-200/60 dark:bg-slate-800">
+        <a [routerLink]="isGuest() ? APP_ROUTES.LOGIN : APP_ROUTES.TRAININGS"
+          [queryParams]="isGuest() ? { returnUrl: APP_ROUTES.TRAININGS } : {}"
+          class="px-5 py-2.5 rounded-xl text-sm font-bold transition-colors"
+          [class]="tab() === 'mine' ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
+          [attr.aria-current]="tab() === 'mine' ? 'page' : null">
+          {{ 'MY_TRAININGS.TITLE' | translate }}
+        </a>
+        <a [routerLink]="APP_ROUTES.TRAININGS" [queryParams]="{ tab: 'base' }"
+          class="px-5 py-2.5 rounded-xl text-sm font-bold transition-colors"
+          [class]="tab() === 'base' ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
+          [attr.aria-current]="tab() === 'base' ? 'page' : null">
+          {{ 'MY_TRAININGS.BASE_TITLE' | translate }}
+        </a>
+    </nav>
 
     <div
       class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-800 p-5 mb-10 sticky top-4 z-30 backdrop-blur-xl bg-opacity-90 dark:bg-opacity-90">
@@ -114,6 +130,7 @@
             </span>
 
             <div class="relative z-10 -mr-2 -mt-2 flex items-center">
+              @if (canManage(training)) {
               <a [routerLink]="APP_ROUTES.TRAINING_EDIT(training.id)"
                 class="p-2.5 text-slate-400 hover:text-green-600 hover:bg-green-50 dark:hover:bg-green-900/20 rounded-xl transition-colors duration-200"
                 [title]="'COMMON.EDIT' | translate" [attr.aria-label]="'COMMON.EDIT' | translate">
@@ -122,14 +139,16 @@
                     d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
                 </svg>
               </a>
+              }
               <a [routerLink]="APP_ROUTES.TRAINING_COPY(training.id)"
                 class="p-2.5 text-slate-400 hover:text-green-600 hover:bg-green-50 dark:hover:bg-green-900/20 rounded-xl transition-colors duration-200"
-                [title]="'COMMON.COPY' | translate" [attr.aria-label]="'COMMON.COPY' | translate">
+                [title]="copyKey() | translate" [attr.aria-label]="copyKey() | translate">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                     d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
                 </svg>
               </a>
+              @if (canManage(training)) {
               <button (click)="deleteTraining($event, training)"
                 class="p-2.5 text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-900/20 rounded-xl transition-colors duration-200 group/delete"
                 title="{{ 'COMMON.DELETE' | translate }}">
@@ -139,6 +158,7 @@
                     d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
                 </svg>
               </button>
+              }
             </div>
           </div>
 
@@ -153,6 +173,7 @@
             <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2 mb-3">
               {{ training.description || 'No description provided' }}
             </p>
+              @if (tab() === 'mine') {
             <!-- Scheduled Date/Time -->
             <div class="flex items-center gap-2 text-xs">
               <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -164,6 +185,7 @@
                 {{ formatScheduledDateTime(training) }}
               </span>
             </div>
+              }
           </div>
 
           <div class="mt-auto pt-5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
@@ -228,11 +250,12 @@
         </div>
       </div>
       <h3 class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-2">
-        {{ 'MY_TRAININGS.NO_TRAININGS_TITLE' | translate }}
+        {{ (tab() === 'base' ? 'MY_TRAININGS.NO_BASE_TITLE' : 'MY_TRAININGS.NO_TRAININGS_TITLE') | translate }}
       </h3>
       <p class="text-slate-500 dark:text-slate-400 mb-8 max-w-sm text-center">
-        {{ 'MY_TRAININGS.NO_TRAININGS_DESC' | translate }}
+        {{ (tab() === 'base' ? 'MY_TRAININGS.NO_BASE_DESC' : 'MY_TRAININGS.NO_TRAININGS_DESC') | translate }}
       </p>
+      @if (tab() === 'mine') {
       <button [routerLink]="APP_ROUTES.BUILDER"
         class="group flex items-center gap-2 px-8 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-2xl hover:bg-slate-800 dark:hover:bg-slate-100 font-bold transition-all shadow-xl shadow-slate-900/10 active:scale-95">
         <svg class="w-5 h-5 transition-transform group-hover:rotate-90" fill="none" stroke="currentColor"
@@ -241,6 +264,11 @@
         </svg>
         {{ 'MY_TRAININGS.CREATE_FIRST_BTN' | translate }}
       </button>
+      <a [routerLink]="APP_ROUTES.TRAININGS" [queryParams]="{ tab: 'base' }"
+        class="mt-5 text-sm font-bold text-green-700 dark:text-green-400 hover:underline">
+        {{ 'MY_TRAININGS.OPEN_BASE' | translate }}
+      </a>
+      }
     </div>
     }
     }

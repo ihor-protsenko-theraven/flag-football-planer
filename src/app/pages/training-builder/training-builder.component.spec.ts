@@ -30,6 +30,7 @@ describe('TrainingBuilderComponent', () => {
   const create = vi.fn();
   const update = vi.fn();
   const load = vi.fn();
+  const canManage = vi.fn();
   const success = vi.fn();
   const error = vi.fn();
   const confirm = vi.fn();
@@ -44,6 +45,7 @@ describe('TrainingBuilderComponent', () => {
     create.mockReturnValue(result);
     update.mockReturnValue(result);
     load.mockReturnValue(of(training));
+    canManage.mockReturnValue(of(true));
     confirm.mockReturnValue(of(true));
   });
 
@@ -56,7 +58,7 @@ describe('TrainingBuilderComponent', () => {
           snapshot: { data: mode ? { mode } : {}, paramMap: convertToParamMap(mode ? { id: 'a' } : {}) }
         } },
         { provide: TrainingService, useValue: {
-          createTraining: create, updateTraining: update, loadTraining: load, newIdentity: () => ({ ...identity })
+          createTraining: create, updateTraining: update, loadTraining: load, checkCanManage: canManage, newIdentity: () => ({ ...identity })
         } },
         { provide: DrillService, useValue: { state: signal({ status: 'ready', data: [] }), drills: signal(drills), filterAndSearchDrills: () => drills } },
         { provide: DrillUiService, useValue: {
@@ -162,6 +164,12 @@ describe('TrainingBuilderComponent', () => {
   });
 
   describe('editing', () => {
+    it('does not open a training that the coach may not change', () => {
+      canManage.mockReturnValue(of(false));
+      setup('edit');
+      expect(component.loadState()).toBe('missing');
+    });
+
     it('fills the form and updates the same training', () => {
       setup('edit');
       expect(load).toHaveBeenCalledWith('a');

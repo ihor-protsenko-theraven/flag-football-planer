@@ -115,11 +115,39 @@ describe("training-plans: other people's data", () => {
     await assertFails(updateDoc(ref, { createdAt: '2020-01-01T00:00:00.000Z' }));
   });
 
-  it('hides legacy coach_default plans and does not let anyone claim them', async () => {
-    const ref = doc(alice(), 'training-plans/old');
-    await assertFails(getDoc(ref));
-    await assertFails(updateDoc(ref, { createdBy: 'alice' }));
-    await assertFails(deleteDoc(ref));
+});
+
+describe('training-plans: starter set', () => {
+  const baseAuthors = ['coach_default', 'coach_mid', 'coach_pro'];
+
+  it('is listed and readable for guests and coaches, without private plans', async () => {
+    for (const db of [guest(), alice()]) {
+      await assertSucceeds(getDoc(doc(db, 'training-plans/old')));
+      const base = query(collection(db, 'training-plans'), where('createdBy', 'in', baseAuthors));
+      expect((await assertSucceeds(getDocs(base))).docs.map((d) => d.id)).toEqual(['old']);
+      const mixed = query(collection(db, 'training-plans'), where('createdBy', 'in', [...baseAuthors, 'bob']));
+      await assertFails(getDocs(mixed));
+    }
+  });
+
+  it('cannot be changed, claimed, deleted or extended by guests and coaches', async () => {
+    for (const db of [guest(), alice()]) {
+      const ref = doc(db, 'training-plans/old');
+      await assertFails(updateDoc(ref, { name: 'Hacked' }));
+      await assertFails(updateDoc(ref, { createdBy: 'alice' }));
+      await assertFails(deleteDoc(ref));
+      await assertFails(setDoc(doc(db, 'training-plans/x'), plan('x', 'coach_mid')));
+    }
+    await assertFails(updateDoc(doc(alice(), 'training-plans/a1'), { createdBy: 'coach_default' }));
+  });
+
+  it('is managed by admins, who still cannot create plans for other coaches', async () => {
+    const ref = doc(admin(), 'training-plans/old');
+    await assertSucceeds(updateDoc(ref, { name: 'Better name' }));
+    await assertFails(updateDoc(ref, { createdBy: 'root' }));
+    await assertSucceeds(deleteDoc(ref));
+    await assertSucceeds(setDoc(doc(admin(), 'training-plans/x'), plan('x', 'coach_pro')));
+    await assertFails(setDoc(doc(admin(), 'training-plans/y'), plan('y', 'alice')));
   });
 });
 

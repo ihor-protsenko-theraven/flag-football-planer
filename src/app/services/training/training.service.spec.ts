@@ -9,7 +9,10 @@ describe('TrainingService', () => {
   const save = vi.fn();
   const update = vi.fn();
   const getPlan = vi.fn();
-  const plansByAuthor = vi.fn((uid: string) => of([{ id: `plan-of-${uid}`, createdAt: '2026-12-01T09:00:00.000Z' }]));
+  const plansByAuthor = vi.fn((authors: readonly string[]) => of([
+    { id: `plan-of-${authors[0]}`, createdBy: authors[0], createdAt: '2026-12-01T09:00:00.000Z' }
+  ]));
+  const isAdmin = vi.fn();
   let user$: BehaviorSubject<{ uid: string } | null>;
   let service: TrainingService;
   const input: TrainingInput = {
@@ -22,12 +25,13 @@ describe('TrainingService', () => {
     update.mockReset().mockResolvedValue(undefined);
     getPlan.mockReset();
     plansByAuthor.mockClear();
+    isAdmin.mockReset().mockResolvedValue(false);
     user$ = new BehaviorSubject<{ uid: string } | null>({ uid: 'alice' });
     TestBed.configureTestingModule({ providers: [
       { provide: TrainingDbService, useValue: {
-        getPlansByAuthor: plansByAuthor, createPlanId: () => 'generated', saveNewPlan: save, updatePlan: update, getPlan
+        getPlansByAuthors: plansByAuthor, createPlanId: () => 'generated', saveNewPlan: save, updatePlan: update, getPlan
       } },
-      { provide: AuthService, useValue: { user$ } }
+      { provide: AuthService, useValue: { user$, isAdmin } }
     ] });
     service = TestBed.inject(TrainingService);
   });
@@ -58,7 +62,29 @@ describe('TrainingService', () => {
     user$.next(null);
     user$.next({ uid: 'bob' });
     expect(seen).toEqual([['plan-of-alice'], [], ['plan-of-bob']]);
-    expect(plansByAuthor.mock.calls.map(([uid]) => uid)).toEqual(['alice', 'bob']);
+    expect(plansByAuthor.mock.calls.map(([authors]) => authors)).toEqual([['alice'], ['bob']]);
+  });
+
+  it('shows the starter set to guests and finds its trainings by id', async () => {
+    user$.next(null);
+    const [base] = await firstValueFrom(service.baseTrainings$);
+    expect(base.id).toBe('plan-of-coach_default');
+    expect((await firstValueFrom(service.getTrainingById(base.id)))?.id).toBe(base.id);
+    expect(await firstValueFrom(service.getTrainingById('nope'))).toBeUndefined();
+  });
+
+  it('lets coaches manage their own trainings and only admins manage the starter set', async () => {
+    const [own] = await firstValueFrom(service.getTrainings());
+    const [base] = await firstValueFrom(service.baseTrainings$);
+    const check = async () => [
+      await firstValueFrom(service.checkCanManage(own)), await firstValueFrom(service.checkCanManage(base))
+    ];
+    expect(await check()).toEqual([true, false]);
+    expect([service.canManage(own), service.canManage(base)]).toEqual([true, false]);
+    isAdmin.mockResolvedValue(true);
+    user$.next({ uid: 'root' });
+    expect(await check()).toEqual([false, true]);
+    expect([service.canManage(own), service.canManage(base)]).toEqual([false, true]);
   });
 
   it('does not write until subscribed', () => {

@@ -18,13 +18,11 @@ export const routes: Routes = [
     loadComponent: () => import('./pages/training-builder/training-builder.component').then(m => m.TrainingBuilderComponent)
   },
   {
-    path: ROUTE_PATTERNS.TRAININGS,
-    canActivate: [authGuard],
+    path: ROUTE_PATTERNS.TRAININGS,  // Public: guests see the starter set
     loadComponent: () => import('./pages/my-trainings/my-trainings.component').then(m => m.MyTrainingsComponent)
   },
   {
-    path: ROUTE_PATTERNS.TRAINING_DETAIL,
-    canActivate: [authGuard],
+    path: ROUTE_PATTERNS.TRAINING_DETAIL,  // Public: guests see the starter set
     loadComponent: () => import('./pages/training-view/training-view.component').then(m => m.TrainingViewComponent)
   },
   {
