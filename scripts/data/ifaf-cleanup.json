@@ -1,0 +1,40 @@
+{
+  "trainings": [
+    {
+      "id": "training_int_003",
+      "drillId": "drill_054",
+      "set": { "drillId": "ig-DhF6_EQtLbX", "notes": "Кут рашу. Біг по прямій, рука вгору до снепу." }
+    },
+    {
+      "id": "training_adv_002",
+      "drillId": "drill_090",
+      "set": { "drillId": "ig-DhF6_EQtLbX", "notes": "Кут рашу. Біг по прямій, рука вгору до снепу." }
+    },
+    {
+      "id": "training_adv_002",
+      "drillId": "drill_062",
+      "set": { "notes": "Cover 0. Щільне прикриття без контакту." }
+    },
+    {
+      "id": "training_adv_004",
+      "drillId": "drill_069",
+      "set": { "notes": "Trick Plays. Flea Flicker та Double Pass." }
+    },
+    {
+      "id": "training_beg_003",
+      "drillId": "drill_050",
+      "set": { "notes": "Line Runs. Командне кардіо." }
+    }
+  ],
+  "delete": {
+    "plays": ["3QM54vkeDJXgNqVIBofC"],
+    "drills": [
+      "iEcjKqRS4OW58hilt5TW",
+      "drill_044",
+      "drill_054",
+      "drill_071",
+      "drill_083",
+      "drill_090"
+    ]
+  }
+}
