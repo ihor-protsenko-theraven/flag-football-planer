@@ -1,4 +1,6 @@
-import {Component, inject, OnInit, signal} from '@angular/core';
+import { switchMap } from 'rxjs';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import {Component, inject, OnInit, signal, DestroyRef} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {ActivatedRoute, Router, RouterModule} from '@angular/router';
 import {TranslateModule} from '@ngx-translate/core';
@@ -137,6 +139,7 @@ import {Combination} from '../../models/combination.model';
   `
 })
 export class CombinationDetailComponent implements OnInit {
+  private readonly destroyRef = inject(DestroyRef);
   private route = inject(ActivatedRoute);
   private router = inject(Router);
   private combinationService = inject(CombinationService);
@@ -145,17 +148,12 @@ export class CombinationDetailComponent implements OnInit {
   drill = signal<Combination | null>(null);
 
   ngOnInit() {
-    this.route.paramMap.subscribe(params => {
-      const id = params.get('id');
-      if (id) {
-        this.loadCombination(id);
-      }
-    });
-  }
-
-  loadCombination(id: string) {
-    this.combinationService.getCombinationById(id).subscribe(data => {
+    this.route.paramMap.pipe(
+      switchMap(params => this.combinationService.getCombinationById(params.get('id') || '')),
+      takeUntilDestroyed(this.destroyRef)
+    ).subscribe(data => {
       this.drill.set(data);
+      if (!data) this.router.navigate(['/combinations']);
     });
   }
 

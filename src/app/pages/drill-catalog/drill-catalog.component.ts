@@ -1,3 +1,5 @@
+import { HostListener } from '@angular/core';
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import { Component, computed, inject, OnInit, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
@@ -16,7 +18,7 @@ import { SkeletonCardComponent } from '../../components/skeleton-card/skeleton-c
 @Component({
   selector: 'app-drill-catalog',
   standalone: true,
-  imports: [CommonModule, FormsModule, DrillCardComponent, SkeletonCardComponent, TranslateModule],
+  imports: [CommonModule, FormsModule, DrillCardComponent, SkeletonCardComponent, TranslateModule, LoadErrorComponent],
   templateUrl: './drill-catalog.component.html',
   styles: [`
     /* Твої стилі без змін */
@@ -79,7 +81,9 @@ export class DrillCatalogComponent implements OnInit {
   isFiltersOpen = signal(false);
   activeAccordion = signal<string | null>(null);
   isMobile = signal(window.innerWidth < 768);
-  isLoading = signal(true);
+  readonly isLoading = computed(() => this.drillService.state().status === 'loading');
+  readonly hasError = computed(() => this.drillService.state().status === 'error');
+  retry(): void { this.drillService.retry(); }
 
   private currentLang = toSignal(
     this.translate.onLangChange.pipe(
@@ -88,14 +92,9 @@ export class DrillCatalogComponent implements OnInit {
     )
   );
 
-  constructor() {
-    window.addEventListener('resize', () => {
-      this.isMobile.set(window.innerWidth < 768);
-    });
-
-    this.drillService.getDrills().subscribe(() => {
-      setTimeout(() => this.isLoading.set(false), 300);
-    });
+  @HostListener('window:resize')
+  onResize(): void {
+    this.isMobile.set(window.innerWidth < 768);
   }
 
   ngOnInit(): void {

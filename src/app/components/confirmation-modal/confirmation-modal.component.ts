@@ -1,4 +1,5 @@
-import {Component, HostListener, inject, OnInit, signal} from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import {Component, HostListener, inject, OnInit, signal, DestroyRef} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {TranslateModule, TranslateService} from '@ngx-translate/core';
 import {ConfirmationService} from '../../services/confirmation.service';
@@ -80,6 +81,7 @@ import {ConfirmData} from '../../models/confirm-data.interface';
   `]
 })
 export class ConfirmationModalComponent implements OnInit {
+  private readonly destroyRef = inject(DestroyRef);
   private readonly confirmationService = inject(ConfirmationService);
   private readonly translate = inject(TranslateService);
 
@@ -90,7 +92,7 @@ export class ConfirmationModalComponent implements OnInit {
   private lastFocusedElement: HTMLElement | null = null;
 
   ngOnInit(): void {
-    this.confirmationService.isVisible$.subscribe(isVisible => {
+    this.confirmationService.isVisible$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(isVisible => {
       this.isVisible.set(isVisible);
       if (isVisible) {
         this.lastFocusedElement = document.activeElement as HTMLElement;
@@ -100,7 +102,7 @@ export class ConfirmationModalComponent implements OnInit {
       }
     });
 
-    this.confirmationService.confirmData$.subscribe(data => {
+    this.confirmationService.confirmData$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(data => {
       this.confirmData.set(data);
     });
   }

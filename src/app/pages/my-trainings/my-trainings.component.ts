@@ -1,8 +1,11 @@
-import {Component, computed, inject, OnInit, signal} from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
+import { ToastService } from '../../services/toast.service';
+import {Component, computed, DestroyRef, inject, OnInit, signal} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {FormsModule} from '@angular/forms';
 import {Router, RouterModule} from '@angular/router';
-import {filter, switchMap} from 'rxjs';
+import {BehaviorSubject, catchError, filter, of, switchMap} from 'rxjs';
 import {TranslateModule, TranslateService} from '@ngx-translate/core';
 import {SafeHtml} from '@angular/platform-browser';
 
@@ -16,7 +19,7 @@ import {DRILL_LEVELS, DrillLevel} from '../../models/drill.model';
 @Component({
   selector: 'app-my-trainings',
   standalone: true,
-  imports: [CommonModule, RouterModule, TranslateModule, FormsModule, SkeletonCardComponent],
+  imports: [CommonModule, RouterModule, TranslateModule, FormsModule, SkeletonCardComponent, LoadErrorComponent],
   templateUrl: './my-trainings.component.html',
   styles: [`
     .line-clamp-2 {
@@ -28,6 +31,10 @@ import {DRILL_LEVELS, DrillLevel} from '../../models/drill.model';
   `]
 })
 export class MyTrainingsComponent implements OnInit {
+  private readonly destroyRef = inject(DestroyRef);
+  private readonly toast = inject(ToastService);
+  private readonly reload$ = new BehaviorSubject<void>(undefined);
+  readonly hasError = signal(false);
   private readonly trainingService = inject(TrainingService);
   private readonly translate = inject(TranslateService);
   private readonly confirmationService = inject(ConfirmationService);
@@ -58,18 +65,23 @@ export class MyTrainingsComponent implements OnInit {
   });
 
   ngOnInit(): void {
-    this.loadTrainings();
-  }
-
-  loadTrainings(): void {
-    this.isLoading.set(true);
-    this.trainingService.getTrainings().subscribe(trainings => {
-      this.trainings.set(
-        trainings.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime())
-      );
+    this.reload$.pipe(
+      switchMap(() => {
+        this.isLoading.set(true);
+        this.hasError.set(false);
+        return this.trainingService.getTrainings().pipe(catchError(() => {
+          this.hasError.set(true);
+          return of([] as Training[]);
+        }));
+      }),
+      takeUntilDestroyed(this.destroyRef)
+    ).subscribe(trainings => {
+      this.trainings.set(trainings);
       this.isLoading.set(false);
     });
   }
+
+  loadTrainings(): void { this.reload$.next(); }
 
   deleteTraining(event: Event, training: Training): void {
     event.stopPropagation();
@@ -81,11 +93,10 @@ export class MyTrainingsComponent implements OnInit {
       cancelText: this.translate.instant('CONFIRMATION.CANCEL')
     }).pipe(
       filter(Boolean),
-      switchMap(() => this.trainingService.deleteTraining(training.id))
-    ).subscribe(success => {
-      if (success) {
-        this.loadTrainings();
-      }
+      switchMap(() => this.trainingService.deleteTraining(training.id)),
+      takeUntilDestroyed(this.destroyRef)
+    ).subscribe({
+      error: () => this.toast.error(this.translate.instant('MY_TRAININGS.DELETE_FAILED'))
     });
   }
 

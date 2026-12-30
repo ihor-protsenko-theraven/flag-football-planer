@@ -99,7 +99,8 @@
     "CREATE_FIRST_BTN": "Create Your First Training",
     "CONFIRM_DELETE": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
     "NO_SCHEDULE": "Not scheduled",
-    "SCHEDULED_FOR": "Scheduled for"
+    "SCHEDULED_FOR": "Scheduled for",
+    "DELETE_FAILED": "Could not delete the training. Please try again."
   },
   "CONFIRMATION": {
     "CONFIRM": "Confirm",
@@ -137,7 +138,9 @@
     "CATEGORY_LABEL": "Category",
     "ALL_CATEGORIES": "All Categories",
     "LEVEL_LABEL": "Level",
-    "ALL_LEVELS": "All Levels"
+    "ALL_LEVELS": "All Levels",
+    "SAVING": "Saving…",
+    "SAVE_FAILED": "Could not save the training. Your plan is still in the builder."
   },
   "TRAINING_VIEW": {
     "BACK_TO_LIST": "Back to My Trainings",
@@ -154,7 +157,8 @@
     "LOADING": "Loading training...",
     "MAIN_FOCUS": "Main focus",
     "CREATED_ON": "Created on",
-    "SCHEDULED_FOR": "Scheduled for"
+    "SCHEDULED_FOR": "Scheduled for",
+    "EXPORT_FAILED": "Could not create the PDF. Make sure all drills have loaded."
   },
   "ADMIN_EDITOR": {
     "TITLE": "Drill Editor",
@@ -225,6 +229,22 @@
     "SIGN_IN": "Sign In",
     "AUTHENTICATING": "Authenticating...",
     "SUCCESS": "Login Successful",
-    "ERROR": "Invalid credentials"
+    "ERROR": "Invalid credentials",
+    "FORBIDDEN": "This account does not have administrator access."
+  },
+  "COMMON": {
+    "LOAD_ERROR": "Could not load data. Check your connection and access permissions.",
+    "RETRY": "Try again"
+  },
+  "PDF": {
+    "TITLE": "FLAG FOOTBALL TRAINING PLAN",
+    "SESSION": "Training session",
+    "DATE": "Date",
+    "DURATION": "Total duration",
+    "MINUTES": "min",
+    "DRILLS": "DRILLS",
+    "CATEGORY": "Category",
+    "LEVEL": "Level",
+    "NOTES": "Notes"
   }
 }

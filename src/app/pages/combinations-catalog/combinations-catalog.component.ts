@@ -1,4 +1,5 @@
-import {ChangeDetectionStrategy, Component, computed, inject, OnInit, signal} from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import {ChangeDetectionStrategy, Component, computed, inject, OnInit, signal, DestroyRef} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {FormControl, FormGroup, ReactiveFormsModule} from '@angular/forms';
 import {ActivatedRoute, Router} from '@angular/router';
@@ -23,6 +24,7 @@ import {
   changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class CombinationsCatalogComponent implements OnInit {
+  private readonly destroyRef = inject(DestroyRef);
   private combinationService = inject(CombinationService);
   private route = inject(ActivatedRoute);
   private router = inject(Router);
@@ -45,7 +47,7 @@ export class CombinationsCatalogComponent implements OnInit {
 
   constructor() {
     // Fetch data (simulated)
-    this.combinationService.getCombinations().subscribe(data => {
+    this.combinationService.getCombinations().pipe(takeUntilDestroyed(this.destroyRef)).subscribe(data => {
       this.allCombinations.set(data);
       this.isLoading.set(false);
     });
@@ -53,6 +55,7 @@ export class CombinationsCatalogComponent implements OnInit {
     this.filterForm.valueChanges
       .pipe(
         debounceTime(300),
+        takeUntilDestroyed(this.destroyRef),
         distinctUntilChanged((prev, curr) => JSON.stringify(prev) === JSON.stringify(curr))
       )
       .subscribe(() => {

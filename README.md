@@ -1,208 +1,67 @@
 # Flag Football Planner 🏈
 
-A comprehensive web application for planning and managing flag football training sessions. Built with Angular 21 and featuring bilingual support (English/Ukrainian).
+Angular 21 application for building flag-football training plans, with Ukrainian/English UI, a Firestore drill catalog, a drag-and-drop builder, and PDF export.
 
-![Angular](https://img.shields.io/badge/Angular-21-red)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4-38bdf8)
+## Local development
 
-## 🌟 Features
+Use Node.js 24 LTS (also supported: Node 20.19+ or 22.12+) and npm 11.
 
-- **Drill Catalog**: Browse 75+ pre-configured drills with filtering by category and level
-- **Training Builder**: Create custom training sessions with drag-and-drop functionality
-- **Bilingual Support**: Full internationalization with English and Ukrainian languages
-- **Language-Aware Data**: Drill content automatically switches based on selected language
-- **PDF Export**: Generate professional training plans
-- **Responsive Design**: Works seamlessly on desktop, tablet, and mobile devices
-- **Modern UI**: Premium design with smooth animations and intuitive navigation
-
-## 📋 Drill Categories
-
-- **Passing**: Throwing and catching drills
-- **Defense**: Defensive positioning and techniques
-- **Offense**: Offensive plays and strategies
-- **Conditioning**: Fitness and agility training
-- **Warm-up**: Pre-practice routines
-- **Flag Pulling**: Flag removal techniques and drills
-
-## 🚀 Quick Start
-
-### Prerequisites
-
-- Node.js 18+ and npm
-- Git
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/ihor-protsenko-theraven/flag-football-planer.git
-   cd flag-football-planer
-   ```
-
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
-
-3. **Start development server**
-   ```bash
-   npm start
-   ```
-
-4. **Open your browser**
-   Navigate to `http://localhost:4200`
-
-## 🛠️ Development
-
-### Available Scripts
-
-- `npm start` - Start development server
-- `npm run build` - Build for production
-- `npm test` - Run unit tests
-- `npm run watch` - Build and watch for changes
-
-### Project Structure
-
-```
-src/
-├── app/
-│   ├── components/       # Reusable UI components
-│   ├── pages/           # Page components (catalog, builder, etc.)
-│   ├── services/        # Business logic and data services
-│   └── models/          # TypeScript interfaces and types
-├── assets/
-│   ├── data/           # Mock data (drills, trainings)
-│   ├── i18n/           # Translation files (en.json, uk.json)
-│   └── images/         # Image assets
-└── styles.css          # Global styles
+```sh
+npm ci
+npm start -- --host 127.0.0.1 --port 4200
 ```
 
-## 🌐 Internationalization
+Open http://127.0.0.1:4200. No `--legacy-peer-deps` or `--force` is needed. AngularFire has been replaced by the modular Firebase SDK and typed Angular injection tokens in `src/app/core/config/firebase.config.ts`.
 
-The app uses `@ngx-translate` for i18n support:
+## Firebase setup and access
 
-- **English** (`en`): Default language
-- **Ukrainian** (`uk`): Full translation available
+The frontend uses Cloud Firestore collections `drills` and `training-plans`. Combinations currently use local sample data. The JSON files under `src/assets/data` are not an automatic fallback for Firestore errors.
 
-### Adding Translations
+- Configure your development Firebase web app in `src/environments/environment.development.ts`; production uses `environment.ts`. Angular's development configuration replaces the environment file.
+- Localhost still connects to the configured remote Firebase project. No emulator or offline database is implicitly enabled.
+- A `Missing or insufficient permissions` error means the configured project's Firestore rules reject the request. The application now shows an error with a retry button instead of an indefinite skeleton.
+- The admin editor requires an authenticated Firebase user with the **boolean custom claim `admin: true`**. Merely signing in is insufficient. Assign claims only using a trusted Admin SDK environment; preserve existing claims. Sign in again or refresh the ID token after a claim change.
+- The browser guard is only navigation control. The deployed Firestore rules must independently enforce read/write permissions and validate documents.
+- Production rules are not stored in this checkout and have not been changed by the frontend refactor. The training ownership policy is still pending: private per coach, publicly readable/admin writable, or shared among authenticated users. Decide this before deploying rules; existing records may need an explicit ownership migration.
+- Do not open all Firestore writes to fix local access. Export/review current rules and test the chosen policy in the Firebase Emulator Suite before deploying it.
 
-1. Update translation files in `src/assets/i18n/`
-2. Use the `translate` pipe in templates: `{{ 'KEY' | translate }}`
-3. Use `TranslateService` in components for dynamic translations
+Firebase web configuration is public client configuration, not an authorization mechanism. Keep Admin SDK credentials out of the repository; `serviceAccountKey.json` is ignored. The existing `drill-uploader.script..js` writes remote data and is not part of the startup workflow.
 
-## 📦 Deployment
+References: [Firebase setup](https://firebase.google.com/docs/web/setup), [custom claims](https://firebase.google.com/docs/auth/admin/custom-claims), [security rules](https://firebase.google.com/docs/firestore/security/get-started).
 
-### Deploy to GitHub Pages
+## Verification
 
-1. **Ensure repository is public** (required for free GitHub Pages)
-
-2. **Deploy using Angular CLI**
-   ```bash
-   npx ng deploy --base-href=/flag-football-planer/
-   ```
-
-3. **Configure GitHub Pages**
-   - Go to repository Settings → Pages
-   - Source: Deploy from branch
-   - Branch: `gh-pages` / `(root)`
-   - Save
-
-4. **Access your site**
-   Your app will be available at: `https://[username].github.io/flag-football-planer/`
-
-### Manual Deployment
-
-```bash
-# Build for production
-npm run build
-
-# The output will be in dist/flag-football-planer/
-# Deploy these files to your hosting provider
-```
-
-## 🎨 Customization
-
-### Adding Drill Images
-
-Replace placeholder images in `src/assets/images/drills_images_preview/`:
-
-1. Add images named `drill_001.jpg` through `drill_075.jpg`
-2. Recommended size: 400x300px
-3. Format: JPG or PNG
-
-### Updating Mock Data
-
-Edit drill data in:
-- `src/assets/data/mock-drills-en.json` (English)
-- `src/assets/data/mock-drills-ua.json` (Ukrainian)
-
-### Styling
-
-- Global styles: `src/styles.css`
-- TailwindCSS configuration: `tailwind.config.js`
-- Component-specific styles: Inline in component files
-
-## 🧪 Testing
-
-```bash
-# Run unit tests
-npm test
-
-# Run tests with coverage
+```sh
+npm test -- --watch=false
 npm run test:coverage
+npx tsc --noEmit -p tsconfig.app.json
+npm run build
 ```
 
-## 📝 Key Technologies
+The regression suite covers training serialization, pending/failed saves, duplicate submissions, admin guard decisions, shared Firestore listeners and retry, drill ordering, and PDF fonts/localization. Coverage reports are written under `coverage/`; coverage is still partial and is not evidence that remote security rules are correct.
 
-- **Angular 21**: Modern web framework
-- **TypeScript 5.9**: Type-safe development
-- **TailwindCSS 3.4**: Utility-first CSS framework
-- **Angular CDK**: Drag-and-drop functionality
-- **ngx-translate**: Internationalization
-- **pdfmake**: PDF generation
-- **RxJS**: Reactive programming
+CI runs a clean install, tests, and production build. Production assets are generated in `dist/flag-football-planer/browser`. The build fetches Google Fonts, so it needs access to fonts.googleapis.com. Known build warnings: PDFMake is CommonJS; the admin editor stylesheet exceeds its 4 kB warning budget.
 
-## 🔧 Troubleshooting
+## Architecture and behavior
 
-### Translation files not loading
+- `src/app/pages`: lazy-loaded routed components.
+- `src/app/services/drill`: shared live catalog, loading/error/retry state, localized drill views.
+- `src/app/services/training`: Firestore access, serialization, builder state.
+- `src/app/core/auth`: token state and administrator claim check.
+- `src/assets/i18n`: Ukrainian and English translations, including PDF labels.
 
-Ensure `angular.json` has correct asset configuration:
-```json
-"assets": [
-  {
-    "glob": "**/*",
-    "input": "src/assets",
-    "output": "assets"
-  }
-]
+Saving disables repeated submission while pending, omits absent fields from Firestore payloads, recalculates duration, and shows success only after persistence. A failed save retains the plan. Subscriptions are released with their component lifetime, and collection streams are shared rather than duplicated.
+
+PDFMake and its embedded fonts are loaded only when exporting. PDF labels follow the current language; the scheduled date is used when available. Export preserves the training's drill order in memory. Initial production bundle budgets are 900 kB warning / 1 MB error.
+
+Builder drafts are still in-memory; refreshing the page discards them. Persistent drafts and training duplication are separate follow-up features.
+
+## Hosting
+
+`firebase.json` configures Firebase Hosting with an SPA rewrite. The existing `npm run deploy` command requires an installed/authenticated Firebase CLI and publishes to the project in `.firebaserc`; deployment is not part of local verification.
+
+GitHub Pages is also configured via `angular-cli-ghpages`. Use the repository's actual base path when deploying there:
+
+```sh
+npx ng deploy --base-href=/flag-football-planer/
 ```
-
-### Images not displaying
-
-1. Check that images exist in `src/assets/images/drills_images_preview/`
-2. Run `node create-placeholders.js` to generate placeholder images
-3. Verify image paths in mock data files
-
-### GitHub Pages 404 Error
-
-1. Ensure repository is **public**
-2. Check that `gh-pages` branch exists
-3. Verify GitHub Pages is configured to use `gh-pages` branch
-4. Wait 1-2 minutes for deployment to complete
-
-## 📄 License
-
-This project is open source and available under the MIT License.
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📧 Contact
-
-For questions or support, please open an issue on GitHub.
-
----
-
-**Built with ❤️ for flag football coaches and players**

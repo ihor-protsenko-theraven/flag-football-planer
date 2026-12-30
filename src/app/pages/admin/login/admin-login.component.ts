@@ -1,8 +1,10 @@
+import { FIREBASE_AUTH } from '../../../core/config/firebase.config';
+import { AuthService } from '../../../core/auth/auth.service';
 import {Component, inject, signal} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {FormsModule} from '@angular/forms';
 import {ActivatedRoute, Router} from '@angular/router';
-import {Auth, signInWithEmailAndPassword} from '@angular/fire/auth';
+import {signInWithEmailAndPassword, signOut} from 'firebase/auth';
 import {TranslateModule, TranslateService} from '@ngx-translate/core';
 import {ToastService} from '../../../services/toast.service';
 
@@ -63,7 +65,8 @@ import {ToastService} from '../../../services/toast.service';
   `
 })
 export class AdminLoginComponent {
-  private auth = inject(Auth);
+  private auth = inject(FIREBASE_AUTH);
+  private authService = inject(AuthService);
   private router = inject(Router);
   private route = inject(ActivatedRoute);
   private toast = inject(ToastService);
@@ -75,17 +78,24 @@ export class AdminLoginComponent {
 
   async onSubmit(event: Event) {
     event.preventDefault();
-    if (!this.email || !this.password) return;
+    if (this.isLoading() || !this.email || !this.password) return;
 
     this.isLoading.set(true);
     try {
-      await signInWithEmailAndPassword(this.auth, this.email, this.password);
+      const credential = await signInWithEmailAndPassword(this.auth, this.email, this.password);
+      if (!(await this.authService.isAdmin(credential.user))) {
+        await signOut(this.auth);
+        this.toast.error(this.translate.instant('ADMIN_LOGIN.FORBIDDEN'));
+        return;
+      }
 
       this.toast.success(this.translate.instant('ADMIN_LOGIN.SUCCESS'));
 
-      const returnUrl = this.route.snapshot.queryParams['returnUrl'] || '/admin/editor';
+      const requestedUrl: unknown = this.route.snapshot.queryParams['returnUrl'];
+      const returnUrl = typeof requestedUrl === 'string' && requestedUrl.startsWith('/') && !requestedUrl.startsWith('//')
+        ? requestedUrl : '/admin/editor';
       this.router.navigateByUrl(returnUrl);
-    } catch (error: any) {
+    } catch (error: unknown) {
       console.error('Login Error:', error);
 
       this.toast.error(this.translate.instant('ADMIN_LOGIN.ERROR'));

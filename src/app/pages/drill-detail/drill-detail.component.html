@@ -1,6 +1,8 @@
 <div class="min-h-screen bg-slate-50 dark:bg-slate-950 pb-32 md:pb-12">
 
-  @if (drill(); as drillData) {
+  @if (hasError()) {
+    <app-load-error (retry)="retry()" />
+  } @else if (drill(); as drillData) {
   <!-- Desktop Back Button -->
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
     <div class="flex flex-col lg:flex-row md:items-center justify-between gap-6 mb-10">

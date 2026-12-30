@@ -1,4 +1,8 @@
-import { Component, inject, OnInit, signal } from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { BehaviorSubject, combineLatest, catchError, of, switchMap } from 'rxjs';
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
+import { ToastService } from '../../services/toast.service';
+import { Component, inject, DestroyRef, OnInit, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
@@ -14,7 +18,7 @@ import { Drill, DrillCategory, DrillLevel } from '../../models/drill.model';
 @Component({
   selector: 'app-training-view',
   standalone: true,
-  imports: [CommonModule, RouterModule, TranslateModule],
+  imports: [CommonModule, RouterModule, TranslateModule, LoadErrorComponent],
   templateUrl: './training-view.component.html',
   styles: [`
     .stat-card {
@@ -65,6 +69,12 @@ import { Drill, DrillCategory, DrillLevel } from '../../models/drill.model';
   `]
 })
 export class TrainingViewComponent implements OnInit {
+  private readonly destroyRef = inject(DestroyRef);
+  private readonly toast = inject(ToastService);
+  private readonly reload$ = new BehaviorSubject<void>(undefined);
+  readonly hasError = signal(false);
+  readonly isExporting = signal(false);
+  readonly catalogState = inject(DrillService).state;
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly trainingService = inject(TrainingService);
@@ -77,29 +87,25 @@ export class TrainingViewComponent implements OnInit {
   drillsMap = signal<Map<string, Drill>>(new Map());
 
   ngOnInit(): void {
-    const id = this.route.snapshot.paramMap.get('id');
-    if (id) {
-      this.loadTraining(id);
-      this.loadDrills();
-    }
-  }
-
-  private loadTraining(id: string): void {
-    this.trainingService.getTrainingById(id).subscribe(trainingData => {
-      if (trainingData) {
-        this.training.set(trainingData);
-      } else {
-        this.router.navigate(['/trainings']);
-      }
+    combineLatest([this.route.paramMap, this.reload$]).pipe(
+      switchMap(([params]) => {
+        this.hasError.set(false);
+        this.training.set(null);
+        return this.trainingService.getTrainingById(params.get('id') || '').pipe(
+          catchError(() => { this.hasError.set(true); return of(undefined); })
+        );
+      }),
+      takeUntilDestroyed(this.destroyRef)
+    ).subscribe(training => {
+      if (training) this.training.set(training);
+      else if (!this.hasError()) this.router.navigate(['/trainings']);
+    });
+    this.drillService.getDrills().pipe(takeUntilDestroyed(this.destroyRef)).subscribe(drills => {
+      this.drillsMap.set(new Map(drills.map(drill => [drill.id, drill])));
     });
   }
 
-  private loadDrills(): void {
-    this.drillService.getDrills().subscribe(drills => {
-      const map = new Map(drills.map(d => [d.id, d]));
-      this.drillsMap.set(map);
-    });
-  }
+  retry(): void { this.reload$.next(); this.drillService.retry(); }
 
   getDrill(drillId?: string): Drill | undefined {
     if (!drillId) return undefined;
@@ -115,15 +121,26 @@ export class TrainingViewComponent implements OnInit {
     return Math.round(trainingData.totalDuration / trainingData.drills.length);
   }
 
-  exportToPDF(): void {
+  async exportToPDF(): Promise<void> {
     const trainingData = this.training();
-    if (!trainingData) return;
+    if (!trainingData || this.isExporting()) return;
+    if (this.catalogState().status !== 'ready' || trainingData.drills.some(d => !this.getDrill(d.drillId))) {
+      this.toast.error(this.translate.instant('TRAINING_VIEW.EXPORT_FAILED'));
+      return;
+    }
 
     const drills = trainingData.drills
       .map(td => this.getDrill(td.drillId))
       .filter((d): d is Drill => d !== undefined);
 
-    this.pdfExportService.exportTrainingToPDF(trainingData, drills);
+    this.isExporting.set(true);
+    try {
+      await this.pdfExportService.exportTrainingToPDF(trainingData, drills);
+    } catch {
+      this.toast.error(this.translate.instant('TRAINING_VIEW.EXPORT_FAILED'));
+    } finally {
+      this.isExporting.set(false);
+    }
   }
 
   formatDate(date: Date | string): string {

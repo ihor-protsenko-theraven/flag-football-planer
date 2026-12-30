@@ -1,8 +1,10 @@
+import { FIRESTORE } from '../../core/config/firebase.config';
 import {inject, Injectable} from '@angular/core';
 import {
   addDoc,
   collection,
   deleteDoc,
+  getDoc,
   doc,
   DocumentData,
   Firestore,
@@ -11,7 +13,7 @@ import {
   query,
   QuerySnapshot,
   updateDoc
-} from '@angular/fire/firestore';
+} from 'firebase/firestore';
 import {Observable} from 'rxjs';
 import {FirestoreDrill} from '../../models/drill.model';
 
@@ -19,7 +21,7 @@ import {FirestoreDrill} from '../../models/drill.model';
   providedIn: 'root'
 })
 export class DrillAdminService {
-  private firestore = inject(Firestore);
+  private firestore = inject(FIRESTORE);
 
   /**
    * Listen to real-time updates of all drills
@@ -75,40 +77,8 @@ export class DrillAdminService {
     return deleteDoc(drillRef);
   }
 
-  getDrillById(id: string): Promise<FirestoreDrill | undefined> {
-    return new Promise((resolve, reject) => {
-      // 1. Створюємо посилання так само, як ти робив для колекції
-      const docRef = doc(this.firestore, 'drills', id);
-
-      console.log(`📡 Fetching via Snapshot strategy: ${id}`);
-
-      // 2. Відкриваємо підписку (точно так, як у getDrillsStream)
-      const unsubscribe = onSnapshot(docRef,
-        (docSnap) => {
-          // Як тільки прийшли дані:
-          if (docSnap.exists()) {
-            const data = docSnap.data();
-            console.log('✅ Data received:', data);
-
-            resolve({
-              id: docSnap.id,
-              ...data
-            } as FirestoreDrill);
-          } else {
-            console.warn('⚠️ Document does not exist');
-            resolve(undefined);
-          }
-
-          // 3. ВАЖЛИВО: Одразу відписуємось, щоб це працювало як "одноразовий запит"
-          unsubscribe();
-        },
-        (error) => {
-          console.error('❌ Snapshot error:', error);
-          reject(error);
-          // У разі помилки теж варто відписатись, хоча onSnapshot зазвичай сам закривається при фатальній помилці
-          unsubscribe();
-        }
-      );
-    });
+  async getDrillById(id: string): Promise<FirestoreDrill | undefined> {
+    const snapshot = await getDoc(doc(this.firestore, 'drills', id));
+    return snapshot.exists() ? { ...snapshot.data(), id: snapshot.id } as FirestoreDrill : undefined;
   }
 }
