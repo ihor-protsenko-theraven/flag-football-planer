@@ -1,0 +1,1759 @@
+[
+  {
+    "collection": "plays",
+    "id": "5iyN0h6lnjklQa2DNXYa",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "Передній ресівер блокує або біжить коротко",
+      "Задній ресівер вагається, потім прискорюється",
+      "Ефективно проти персонального захисту"
+    ],
+    "after": [
+      "Передній ресівер біжить коротко всередину й забирає захисника",
+      "Задній ресівер вагається, потім прискорюється",
+      "Ефективно проти персонального захисту"
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "5iyN0h6lnjklQa2DNXYa",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "Front receiver blocks or runs short",
+      "Back receiver hesitates then accelerates",
+      "Good against man coverage"
+    ],
+    "after": [
+      "Front receiver runs a short in and takes the defender with them",
+      "Back receiver hesitates then accelerates",
+      "Good against man coverage"
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "BKASeee0tKkYvf8SxV8Q",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "Квотербек читає рух сейфті",
+      "Ресівер Z біжить dig, щоб звільнити простір",
+      "Центр тримає блок 2 секунди, потім виходить"
+    ],
+    "after": [
+      "Квотербек читає рух сейфті",
+      "Ресівер Z біжить dig, щоб звільнити простір",
+      "Центр чекає 2 секунди на місці, потім виходить на короткий маршрут"
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "BKASeee0tKkYvf8SxV8Q",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "QB reads safety movement",
+      "Z receiver runs a dig to clear space",
+      "Center holds block for 2 seconds then releases"
+    ],
+    "after": [
+      "QB reads safety movement",
+      "Z receiver runs a dig to clear space",
+      "Center waits in place for 2 seconds, then releases on a short route"
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "Ifiz5n6ZQt5LIbsn8GIa",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "Квотербек читає еджа або бліцера",
+      "Раннінгбек біжить жорстко в будь-якому випадку",
+      "Ресівер виконує скрін-бар'єр"
+    ],
+    "after": [
+      "Квотербек читає рашера",
+      "Раннінгбек біжить жорстко в будь-якому випадку",
+      "Ресівер відкривається за лінією на швидкий пас і нікого не блокує",
+      "Центр виходить на короткий маршрут убік від бігуна",
+      "Не грайте, коли снеп на 5 ярдах або ближче до залікової: там потрібен пас."
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "Ifiz5n6ZQt5LIbsn8GIa",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "QB reads defensive end/blitzer",
+      "RB runs hard regardless",
+      "WR runs barrier screen"
+    ],
+    "after": [
+      "QB reads the rusher",
+      "RB runs hard regardless",
+      "WR opens up behind the line for a quick pass and blocks nobody",
+      "Center runs a short route away from the runner",
+      "Do not call it when the ball is snapped on or inside the 5: a forward pass is required there."
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "IhNKhaGH1ulxEVTr5jYF",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "Корнер має вгадати таймінг снепу та бліцує без руки.",
+      "Сейфті зміщується, щоб закрити порожнечу",
+      "Рашер грає в прикритті"
+    ],
+    "after": [
+      "Корнер стоїть далі ніж за 7 ярдів від лінії й стартує зі снепом. Без піднятої руки він не має пріоритету руху, тож мусить оминати гравців нападу.",
+      "Сейфті зміщується, щоб закрити порожнечу",
+      "Рашер грає в прикритті"
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "IhNKhaGH1ulxEVTr5jYF",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "Corner must time the snap",
+      "Safety rotates to cover the void",
+      "Rusher plays coverage"
+    ],
+    "after": [
+      "The corner lines up more than 7 yards off the line and goes on the snap. Without a raised hand the corner has no right of way and must avoid offensive players.",
+      "Safety rotates to cover the void",
+      "Rusher plays coverage"
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "Z9OpN0OdCW1TgDYhlW1i",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "Швидке рішення квотербека про передачу",
+      "Раннінгбек читає блок центра",
+      "Ресівери повинні блокувати в глибині поля"
+    ],
+    "after": [
+      "Швидке рішення квотербека про передачу",
+      "Раннінгбек читає захисника в центрі й обирає вільний бік",
+      "Ресівери біжать углиб по краях і відводять корнерів",
+      "Центр виходить ліворуч і звільняє коридор, нікого не блокує",
+      "Не грайте, коли снеп на 5 ярдах або ближче до залікової: там потрібен пас."
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "Z9OpN0OdCW1TgDYhlW1i",
+    "field": "translations.uk.description",
+    "before": "Пряма передача раннінгбеку з атакою в проміжок A.",
+    "after": "Пряма передача раннінгбеку, який біжить одразу праворуч від центру."
+  },
+  {
+    "collection": "plays",
+    "id": "Z9OpN0OdCW1TgDYhlW1i",
+    "field": "translations.en.description",
+    "before": "Direct handoff to the running back attacking the A-gap.",
+    "after": "Direct handoff to the running back, who runs just to the right of the center."
+  },
+  {
+    "collection": "plays",
+    "id": "Z9OpN0OdCW1TgDYhlW1i",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "QB quick handoff decision",
+      "RB reads the Center's block",
+      "Receivers must block downfield"
+    ],
+    "after": [
+      "QB quick handoff decision",
+      "RB reads the middle defender and picks the open side",
+      "Receivers run deep on the outside and take the corners away",
+      "Center releases left to clear the lane and blocks nobody",
+      "Do not call it when the ball is snapped on or inside the 5: a forward pass is required there."
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "qxNVwcditV7QmQOlggKa",
+    "field": "translations.uk.description",
+    "before": "Ресівер починає рух та отримує м'яч на повній швидкості.!!",
+    "after": "Ресівер починає рух та отримує м’яч на повній швидкості."
+  },
+  {
+    "collection": "plays",
+    "id": "qxNVwcditV7QmQOlggKa",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "Таймінг руху критичний",
+      "Снеп м'яча безпосередньо перед тим, як ресівер мине квотербека",
+      "Центр має блокувати край"
+    ],
+    "after": [
+      "Таймінг руху критичний: моушн іде паралельно лінії, не вперед",
+      "Снеп м'яча безпосередньо перед тим, як ресівер мине квотербека",
+      "Центр біжить у протилежний бік і відводить захисника",
+      "X біжить углиб і забирає корнера з боку бігу",
+      "Не грайте, коли снеп на 5 ярдах або ближче до залікової: там потрібен пас."
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "qxNVwcditV7QmQOlggKa",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "Motion timing is critical",
+      "Snap ball just before WR passes QB",
+      "Center must block edge"
+    ],
+    "after": [
+      "Motion timing is critical: move parallel to the line, never forward",
+      "Snap ball just before WR passes QB",
+      "Center runs to the opposite side and takes a defender away",
+      "X runs deep and takes the corner off the run side",
+      "Do not call it when the ball is snapped on or inside the 5: a forward pass is required there."
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "6josVAvVWgN12z8m5ms2",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "Корнери грають з внутрішньої сторони",
+      "Рашер повинен стримувати квотербека",
+      "Сейфті читає очі квотербека"
+    ],
+    "after": [
+      "Корнери грають з внутрішньої сторони",
+      "Рашер стартує далі ніж за 7 ярдів і не дає квотербеку спокійно вийти вбік",
+      "Сейфті читає очі квотербека"
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "6josVAvVWgN12z8m5ms2",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "Corners play inside leverage",
+      "Rusher must contain QB",
+      "Safety reads QB eyes"
+    ],
+    "after": [
+      "Corners play inside leverage",
+      "Rusher starts more than 7 yards off the line and keeps the QB from rolling out freely",
+      "Safety reads QB eyes"
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "ig-DEdbGVLtW4y",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "BL: рашить квотербека.",
+      "Два CB: відходять у крайні короткі зони.",
+      "LB: закриває коротку зону в центрі.",
+      "SS: закриває всю глибину по центру."
+    ],
+    "after": [
+      "BL: стартує далі ніж за 7 ярдів від лінії й рашить квотербека.",
+      "Два CB: відходять у крайні короткі зони.",
+      "LB: закриває коротку зону в центрі.",
+      "SS: закриває всю глибину по центру."
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "ig-DEdbGVLtW4y",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "BL: rushes the QB.",
+      "Two CB: drop into the outside short zones.",
+      "LB: covers the short middle.",
+      "SS: covers the whole deep middle."
+    ],
+    "after": [
+      "BL: starts more than 7 yards off the line and rushes the QB.",
+      "Two CB: drop into the outside short zones.",
+      "LB: covers the short middle.",
+      "SS: covers the whole deep middle."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_007",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Вікна для пасу менші, кидки мають бути різкими (Zip the ball).",
+      "Використовуйте Раб-концепції (Rub routes/Pick plays) для створення простору.",
+      "Уникайте перехоплень — краще неточний пас, ніж втрата м'яча (Turnover)."
+    ],
+    "after": [
+      "Вікна для пасу менші, кидки мають бути різкими (Zip the ball).",
+      "Схрещуйте маршрути, щоб захисники губили гравців. Навмисно перекривати шлях захиснику не можна.",
+      "Уникайте перехоплень — краще неточний пас, ніж втрата м'яча (Turnover)."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_007",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Windows are smaller, throws must be sharper.",
+      "Use rub routes to create separation.",
+      "Avoid interceptions—throwing the ball away is better than a turnover."
+    ],
+    "after": [
+      "Windows are smaller, throws must be sharper.",
+      "Cross routes so defenders lose their player. Deliberately getting in a defender’s way is a foul.",
+      "Avoid interceptions—throwing the ball away is better than a turnover."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_009",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Таймер на 2 хвилини. Напад програє.",
+      "М'яч на власній лінії 20 ярдів. Один тайм-аут.",
+      "Завдання: пройти все поле і занести тачдаун.",
+      "Акцент на виході за бровку (Out of bounds) для зупинки часу."
+    ],
+    "after": [
+      "Таймер на 2 хвилини. Напад програє.",
+      "М’яч на власній лінії 5 ярдів. Один тайм-аут.",
+      "Завдання: пройти все поле і занести тачдаун.",
+      "Акцент на виході за бровку (Out of bounds) для зупинки часу."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_009",
+    "field": "translations.en.instructions",
+    "before": [
+      "Set clock to 2 minutes. Score is tied or offense is down.",
+      "Ball on own 20-yard line. One timeout remaining.",
+      "Offense must drive the field and score.",
+      "Focus on getting out of bounds to stop the clock."
+    ],
+    "after": [
+      "Set clock to 2 minutes. Score is tied or offense is down.",
+      "Ball on own 5-yard line. One timeout remaining.",
+      "Offense must drive the field and score.",
+      "Focus on getting out of bounds to stop the clock."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_013",
+    "field": "translations.uk.description",
+    "before": "Захисна стратегія тиску на квотербека. Вивчення таймінгу бліцу та розподілу проходів (Gap responsibility).",
+    "after": "Захисна стратегія тиску на квотербека. Вивчення таймінгу бліцу та того, хто закриває зону бліцера."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_013",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Призначте бліцера (Рашера) з 7 ярдів.",
+      "За сигналом снепу рашер стартує на QB.",
+      "Інші захисники повинні зміститися, щоб перекрити зони, залишені бліцером (Zone rotation).",
+      "QB намагається зробити пас за менш ніж 3 секунди."
+    ],
+    "after": [
+      "Поставте бліцера далі ніж за 7 ярдів від лінії. До снепу він піднімає руку.",
+      "На снеп бліцер біжить прямо в точку, де квотербек ловить м’яч.",
+      "Інші захисники повинні зміститися, щоб перекрити зони, залишені бліцером (Zone rotation).",
+      "QB намагається зробити пас за менш ніж 3 секунди."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_013",
+    "field": "translations.uk.equipment",
+    "before": [
+      "М'яч",
+      "Конус для позначення лінії рашу (7 ярдів)"
+    ],
+    "after": [
+      "М'яч",
+      "Конус для позначення лінії рашу (далі ніж 7 ярдів)"
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_013",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Рашер: стартуй точно під час снепу, не раніше (уникай Offside).",
+      "Підніми руки при наближенні до QB, щоб перекрити огляд.",
+      "DB: знайте, що пас буде швидким, грайте щільніше (Tight coverage)."
+    ],
+    "after": [
+      "Бліцер: стартуй точно зі снепом. Якщо на снепі ти ближче 7 ярдів, це фол.",
+      "Підніми руки при наближенні до QB, щоб перекрити огляд.",
+      "DB: знайте, що пас буде швидким, грайте щільніше (Tight coverage)."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_013",
+    "field": "translations.en.instructions",
+    "before": [
+      "Assign a blitzer/rusher at 7 yards.",
+      "On the snap, blitzer sprints to the QB.",
+      "Other defenders must rotate to cover the blitzer's zone.",
+      "QB tries to pass within 3 seconds."
+    ],
+    "after": [
+      "Place the blitzer more than 7 yards off the line. The blitzer raises a hand before the snap.",
+      "On the snap the blitzer runs straight to the spot where the QB catches the ball.",
+      "Other defenders must rotate to cover the blitzer's zone.",
+      "QB tries to pass within 3 seconds."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_013",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Blitzer: time the snap perfectly, do not be offsides.",
+      "Raise hands when nearing QB to block vision.",
+      "DBs: Expect a quick pass, play tighter."
+    ],
+    "after": [
+      "Blitzer: go exactly on the snap. Being inside 7 yards at the snap is a foul.",
+      "Raise hands when nearing QB to block vision.",
+      "DBs: Expect a quick pass, play tighter."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_013",
+    "field": "translations.en.equipment",
+    "before": [
+      "Football",
+      "Cone (7-yard rush line)"
+    ],
+    "after": [
+      "Football",
+      "Cone (rush line, more than 7 yards)"
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_013",
+    "field": "translations.en.description",
+    "before": "Advanced defensive strategies for rushing the quarterback. Learn timing, gap assignments, and pressure techniques.",
+    "after": "Pressure on the quarterback: blitz timing and who covers the zone the blitzer leaves."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_014",
+    "field": "translations.uk.instructions",
+    "before": [
+      "QB робить памп-фейк (імітацію довгого пасу), захист відступає.",
+      "Ресивер 1 робить крок назад за лінію скрімміджу.",
+      "Ресивер 2 імітує маршрут, а потім стає перед Ресивером 1 як щит (Shield).",
+      "Пас, ловля, біг у коридор за спиною блокувальника."
+    ],
+    "after": [
+      "QB робить памп-фейк (імітацію довгого пасу), захист відступає.",
+      "Ресивер 1 робить крок назад за лінію скрімміджу.",
+      "Ресивер 2 біжить углиб і забирає свого захисника.",
+      "Пас, ловля, біг у місце, яке звільнив Ресивер 2."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_014",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Продавайте фейк довгого пасу.",
+      "Блокувальник: руки за спиною, працюйте ногами, не штовхайте.",
+      "Ресивер: крикни «Go», коли м'яч у тебе."
+    ],
+    "after": [
+      "Продавайте фейк довгого пасу.",
+      "Партнер не стає на шляху захисника й не біжить поруч із бігуном: це штраф.",
+      "Ресивер: крикни «Go», коли м'яч у тебе."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_014",
+    "field": "translations.uk.description",
+    "before": "Відпрацювання скрін-пасів із використанням блокувальників. Ресивери вчаться ловити м'яч і ховатися за спинами партнерів.",
+    "after": "Відпрацювання скрін-пасів без блоків: партнери відводять захисників маршрутами, а ресивер ловить м’яч у вільному місці."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_014",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Sell the fake deep pass.",
+      "Blocker: hands behind back or on chest, do not push.",
+      "Receiver: yell 'Go' once the ball is caught."
+    ],
+    "after": [
+      "Sell the fake deep pass.",
+      "Teammates do not step into a defender’s path or run beside the ball carrier: that is a foul.",
+      "Receiver: yell 'Go' once the ball is caught."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_014",
+    "field": "translations.en.instructions",
+    "before": [
+      "QB fakes a long pass, defense drops back.",
+      "Receiver 1 steps back behind the line.",
+      "Receiver 2 acts as a shield/blocker in front.",
+      "Pass, catch, and run behind the blocker."
+    ],
+    "after": [
+      "QB fakes a long pass, defense drops back.",
+      "Receiver 1 steps back behind the line.",
+      "Receiver 2 runs deep and takes their defender away.",
+      "Pass, catch, and run into the space Receiver 2 cleared."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_014",
+    "field": "translations.en.description",
+    "before": "Practice screen pass plays with proper blocking and timing. Receivers learn to catch and turn upfield quickly.",
+    "after": "Screen passes without blocking: teammates clear defenders out with routes and the receiver catches in open space."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_017",
+    "field": "translations.uk.description",
+    "before": "Захист безпосередньо біля власної енд-зони. Контроль проходів та агресивне зривання прапорців у тісному просторі.",
+    "after": "Захист біля власної енд-зони, коли напад може лише пасувати. Закриваємо короткі маршрути й одразу зриваємо прапорець."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_017",
+    "field": "translations.uk.instructions",
+    "before": [
+      "М'яч на 5-ярдовій лінії.",
+      "Захист грає персонально (Man) або щільну зону.",
+      "Напад має одну спробу забити.",
+      "Заборонено забігати в енд-зону до перехоплення або тачдауну."
+    ],
+    "after": [
+      "М'яч на 5-ярдовій лінії.",
+      "Захист грає персонально (Man) або щільну зону.",
+      "Напад має одну спробу забити й мусить пасувати за лінію скримеджу.",
+      "Після кожної спроби захист називає, хто кого закривав."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_017",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Не відступайте в енд-зону, зустрічайте на лінії (Hold the line).",
+      "Слідкуйте за низькими пасами та shovel-пасами.",
+      "Руки постійно готові до зривання прапорця."
+    ],
+    "after": [
+      "Не відступайте в енд-зону, зустрічайте на лінії (Hold the line).",
+      "Бігу тут не буде, тож усі закривають ресиверів.",
+      "Руки постійно готові до зривання прапорця."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_017",
+    "field": "translations.en.instructions",
+    "before": [
+      "Ball on the 5-yard line.",
+      "Defense plays Man or tight Zone.",
+      "Offense has one play to score.",
+      "No entering the End Zone until interception or TD."
+    ],
+    "after": [
+      "Ball on the 5-yard line.",
+      "Defense plays Man or tight Zone.",
+      "Offense has one play to score and must throw past the line of scrimmage.",
+      "After each play the defense says out loud who covered whom."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_017",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Do not back up into the end zone, meet them at the line.",
+      "Watch for shovel passes and low throws.",
+      "Hands ready to pull flags."
+    ],
+    "after": [
+      "Do not back up into the end zone, meet them at the line.",
+      "No runs here, so everyone covers a receiver.",
+      "Hands ready to pull flags."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_017",
+    "field": "translations.en.description",
+    "before": "Defensive drill for stopping the offense at the goal line. Practice gap control and aggressive flag pulling in tight spaces.",
+    "after": "Defending at the goal line, where the offense may only pass. Cover the short routes and pull the flag right after the catch."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_019",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Фейк мають продавати всі, особливо лінія (пасивний блок).",
+      "QB: повернись спиною до захисту, щоб сховати м'яч.",
+      "Ефективно проти агресивних лайнбекерів."
+    ],
+    "after": [
+      "Фейк продають QB, RB і маршрути ресиверів. Ніхто не блокує.",
+      "QB: повернись спиною до захисту, щоб сховати м'яч.",
+      "Ефективно проти агресивних лайнбекерів.",
+      "Фейк передачі дозволяє рашити всім захисникам, тож кидайте швидко."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_019",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Everyone must sell the fake, including the line.",
+      "QB: turn your back to the defense to hide the ball.",
+      "Pass is usually intermediate depth behind linebackers."
+    ],
+    "after": [
+      "The QB, the RB and the receivers’ routes sell the fake. Nobody blocks.",
+      "QB: turn your back to the defense to hide the ball.",
+      "Pass is usually intermediate depth behind linebackers.",
+      "A fake handoff lets every defender rush, so throw quickly."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_031",
+    "field": "translations.uk.description",
+    "before": "Захисник відпрацьовує прес-прикриття, використовуючи ноги для ускладнення релізу (Release) ресивера.",
+    "after": "Захисник відпрацьовує щільне прикриття без контакту: ускладнює реліз ресивера позицією та роботою ніг."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_031",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Захисник стає навпроти ресивера (1 ярд).",
+      "Ресивер намагається зробити реліз вліво або вправо.",
+      "Захисник дзеркалить рухи ногами, залишаючись перед ресивером (Wall him off).",
+      "Без рук (у безконтактному флзі)."
+    ],
+    "after": [
+      "Захисник нерухомо стає навпроти ресивера (1 ярд).",
+      "Ресивер намагається зробити реліз вліво або вправо.",
+      "Щойно ресивер зрушив, захисник біжить поруч, не перекриваючи йому шлях.",
+      "Контакт і рух на шляху ресивера: стоп і повтор."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_031",
+    "field": "translations.en.description",
+    "before": "Defender practices press coverage at the line of scrimmage using hands to disrupt the receiver’s release without holding. Focus on footwork and legal contact.",
+    "after": "Defender practices tight, no-contact coverage: position and footwork make the release harder."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_031",
+    "field": "translations.en.instructions",
+    "before": [
+      "Defender lines up 1 yard opposite the receiver.",
+      "Receiver tries to release left or right.",
+      "Defender mirrors feet to stay in front.",
+      "In flag football, focus on 'shadowing' rather than physical jamming (check league rules)."
+    ],
+    "after": [
+      "Defender stands still 1 yard opposite the receiver.",
+      "Receiver tries to release left or right.",
+      "Once the receiver moves, the defender runs alongside without cutting off the path.",
+      "Any contact or step into the receiver’s path: stop and repeat."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_034",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Біжіть «плече в плече» (Rub shoulders).",
+      "Таймінг — все. Не прибігайте в точку одночасно.",
+      "QB читає захисника, який відстав."
+    ],
+    "after": [
+      "Тримайте між маршрутами 2–3 ярди глибини.",
+      "Таймінг — все. Не прибігайте в точку одночасно.",
+      "Стати на шляху захисника навмисно: це shielding, 5 ярдів штрафу.",
+      "QB читає захисника, який відстав."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_034",
+    "field": "translations.uk.description",
+    "before": "Легальне створення перешкод захисникам через перетин маршрутів. Ефективно проти персонального захисту.",
+    "after": "Два маршрути перетинаються на різній глибині, і захисникам важко триматися своїх гравців. Ефективно проти персонального захисту."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_034",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Ресивер 1 біжить короткий Slant.",
+      "Ресивер 2 біжить Out або Flat прямо за спиною (впритул) до Ресивера 1.",
+      "Захисник, що переслідує Ресивера 2, має застрягти в трафіку.",
+      "Уникайте прямого блокування (OPI - Offensive Pass Interference)."
+    ],
+    "after": [
+      "Ресивер 1 біжить Slant на 5 ярдів.",
+      "Ресивер 2 чекає пів секунди й біжить Flat під ним, ближче до лінії.",
+      "Обидва біжать свої маршрути й не змінюють їх, щоб завадити захиснику.",
+      "Захисники самі мають розібратися, хто кого веде. QB кидає вільному."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_034",
+    "field": "translations.en.instructions",
+    "before": [
+      "Receiver 1 runs a short Slant.",
+      "Receiver 2 runs an Out or Flat route right behind Receiver 1.",
+      "The defender chasing Receiver 2 gets caught in traffic.",
+      "Avoid initiating contact (illegal pick)."
+    ],
+    "after": [
+      "Receiver 1 runs a Slant at 5 yards.",
+      "Receiver 2 waits half a second and runs a Flat underneath, closer to the line.",
+      "Both run their own routes and never change them to get in a defender’s way.",
+      "The defenders have to sort out who covers whom. The QB throws to the open one."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_034",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Run shoulder-to-shoulder to leave no gap for defenders.",
+      "Timing is everything; don't arrive at the same spot.",
+      "QB reads the defender who gets rubbed."
+    ],
+    "after": [
+      "Keep 2–3 yards of depth between the routes.",
+      "Timing is everything; don't arrive at the same spot.",
+      "Stepping into a defender’s path on purpose is shielding, a 5-yard penalty.",
+      "QB reads the defender who falls behind."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_034",
+    "field": "translations.en.description",
+    "before": "Two receivers run crossing or rub routes designed to legally pick defenders. Focus on timing and using body to create separation for teammate.",
+    "after": "Two routes cross at different depths, so defenders struggle to stay with their player. Works against man coverage."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_035",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Ситуація: 4-й даун, 5 ярдів до першого дауна (First down).",
+      "Захист змінює шикування.",
+      "QB має вирішити: пас на конверсію або тачдаун.",
+      "Якщо ніхто не відкритий — скрембл за лінію дауна."
+    ],
+    "after": [
+      "Ситуація: 4-й даун, 5 ярдів до першого дауна (First down).",
+      "Захист змінює шикування.",
+      "QB має вирішити: пас на конверсію або тачдаун.",
+      "Ніхто не відкритий: квотербек виграє час за лінією й кидає або віддає назад. Бігти за лінію сам він не може."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_035",
+    "field": "translations.en.description",
+    "before": "QB practices reading the defense pre-snap and making quick go/no-go decisions on 4th down plays. Includes run/pass options.",
+    "after": "QB practices reading the defense pre-snap and making quick decisions on 4th down."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_035",
+    "field": "translations.en.instructions",
+    "before": [
+      "Situation: 4th and 5 yards to gain.",
+      "Defense changes alignment every play.",
+      "QB decides: safe pass for yards or risky TD shot.",
+      "If no one is open, run for the first down."
+    ],
+    "after": [
+      "Situation: 4th and 5 yards to gain.",
+      "Defense changes alignment every play.",
+      "QB decides: safe pass for yards or risky TD shot.",
+      "No one open: the QB buys time behind the line, then throws or pitches back. The QB may not run past the line."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_036",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Ресивер стартує на 2 ярди попереду захисника.",
+      "Захисник біжить у «задній кишені» (Hip pocket) ресивера.",
+      "Коли ресивер піднімає руки для ловлі, захисник просовує руку крізь руки ресивера (Playing through the hands).",
+      "Спроба збити м'яч (PBU) або зірвати прапорець відразу після ловлі."
+    ],
+    "after": [
+      "Ресивер стартує на 2 ярди попереду захисника.",
+      "Захисник біжить у «задній кишені» (Hip pocket) ресивера.",
+      "Коли м’яч у повітрі, захисник б’є по м’ячу, не торкаючись рук ресивера.",
+      "Спроба збити м’яч до ловлі (PBU) або зірвати прапорець відразу після неї. Вибивати спійманий м’яч не можна."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_036",
+    "field": "translations.en.instructions",
+    "before": [
+      "Receiver starts 2 yards ahead of defender.",
+      "Defender runs in the receiver's 'back pocket'.",
+      "When receiver raises hands for catch, defender punches through the hands.",
+      "Try to tip the ball or pull flag immediately."
+    ],
+    "after": [
+      "Receiver starts 2 yards ahead of defender.",
+      "Defender runs in the receiver's 'back pocket'.",
+      "While the ball is in the air, the defender plays the ball without touching the receiver’s arms.",
+      "Tip the ball before the catch or pull the flag right after it. Knocking out a caught ball is a foul."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_040",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Атакуй м'яч у повітрі.",
+      "Ресивер: використовуй тіло як щит.",
+      "Захисник: якщо не можеш зловити, збий м'яч (Bat it down)."
+    ],
+    "after": [
+      "Атакуй м'яч у повітрі.",
+      "Ресивер: стрибай угору за м’ячем, а не в захисника.",
+      "Захисник: якщо не можеш зловити, збий м'яч (Bat it down)."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_040",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Ресивер біжить Fade у кут енд-зони.",
+      "QB кидає високий навісний пас.",
+      "Ресивер і Захисник стрибають за м'ячем.",
+      "Важливо відтіснити суперника корпусом (Box out) перед стрибком."
+    ],
+    "after": [
+      "Ресивер біжить Fade у кут енд-зони.",
+      "QB кидає високий навісний пас.",
+      "Ресивер і Захисник стрибають за м'ячем.",
+      "Виграйте позицію до кидка: у повітрі обоє стрибають за м’ячем і не штовхаються."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_040",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "High point the ball (catch at peak).",
+      "Receiver: Shield defender with body.",
+      "Defender: If you can't catch, bat it down."
+    ],
+    "after": [
+      "High point the ball (catch at peak).",
+      "Receiver: jump up for the ball, not into the defender.",
+      "Defender: If you can't catch, bat it down."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_040",
+    "field": "translations.en.description",
+    "before": "One-on-one fade routes in the end zone. Receiver and defender compete for high-point catches. Emphasizes timing, body position, and ball skills.",
+    "after": "One-on-one fade routes in the end zone. Receiver and defender compete for high-point catches without contact."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_040",
+    "field": "translations.en.instructions",
+    "before": [
+      "Receiver runs to back corner of End Zone.",
+      "QB throws a high lob pass.",
+      "Receiver and Defender jump for the ball.",
+      "Use body to box out the opponent."
+    ],
+    "after": [
+      "Receiver runs to back corner of End Zone.",
+      "QB throws a high lob pass.",
+      "Receiver and Defender jump for the ball.",
+      "Win your position before the throw: both go up for the ball without pushing."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_042",
+    "field": "translations.uk.equipment",
+    "before": [
+      "М'яч",
+      "Пади (опціонально)"
+    ],
+    "after": [
+      "М'яч",
+      "Пояси з прапорцями",
+      "Конуси"
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_042",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Два ряди гравців з м'якими падами або просто руками.",
+      "Раннер пробігає крізь стрій (Gauntlet).",
+      "Гравці намагаються вибити м'яч (Strip the ball) або торкнутися прапорців.",
+      "Раннер повинен закрити м'яч тілом і руками (5 points of contact)."
+    ],
+    "after": [
+      "Два ряди гравців утворюють коридор завширшки 3 ярди.",
+      "Раннер пробігає крізь стрій (Gauntlet).",
+      "Гравці намагаються зірвати прапорці. Вибивати м’яч не можна: це фол.",
+      "Раннер тримає м’яч біля грудей і не прикриває рукою прапорці."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_042",
+    "field": "translations.uk.description",
+    "before": "Гравець з м'ячем пробігає крізь коридор захисників, які намагаються вибити м'яч.",
+    "after": "Гравець з м’ячем пробігає крізь коридор захисників, які намагаються зірвати прапорці."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_042",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "«High and Tight» (Високо і міцно) — м'яч біля грудей.",
+      "Накривайте м'яч другою рукою в трафіку.",
+      "Не зупиняйте ноги."
+    ],
+    "after": [
+      "«High and Tight» (Високо і міцно) — м'яч біля грудей.",
+      "Друга рука підтримує м’яч угорі, а не опускається до прапорців.",
+      "Не зупиняйте ноги."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_042",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "High and Tight (ball against chest).",
+      "Cover ball with off-hand in traffic.",
+      "Keep legs moving."
+    ],
+    "after": [
+      "High and Tight (ball against chest).",
+      "The off-hand supports the ball up high and stays away from the flags.",
+      "Keep legs moving."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_042",
+    "field": "translations.en.equipment",
+    "before": [
+      "Football",
+      "Pads (optional)"
+    ],
+    "after": [
+      "Football",
+      "Flag belts",
+      "Cones"
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_042",
+    "field": "translations.en.instructions",
+    "before": [
+      "Two rows of players with soft pads or hands.",
+      "Runner goes through the tunnel.",
+      "Players try to strip ball (gently) or tap flags.",
+      "Runner must protect the ball."
+    ],
+    "after": [
+      "Two rows of players form a lane 3 yards wide.",
+      "Runner goes through the tunnel.",
+      "Players try to pull flags. Knocking the ball out is a foul.",
+      "Runner keeps the ball at the chest and never covers the flags."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_043",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Не відступайте назад під час бігу вбік (Drifting).",
+      "Обертайте корпус (Torque) для сили кидка.",
+      "Кидай, або біжи (Run or Gun)."
+    ],
+    "after": [
+      "Не відступайте назад під час бігу вбік (Drifting).",
+      "Обертайте корпус (Torque) для сили кидка.",
+      "Немає кому кинути: віддай назад або кинь у безпечне місце. Бігти за лінію квотербек не може."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_043",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Don't drift backwards while running.",
+      "Throw off the plant foot if possible.",
+      "Torque the torso for power."
+    ],
+    "after": [
+      "Don't drift backwards while running.",
+      "Throw off the plant foot if possible.",
+      "Torque the torso for power.",
+      "No one open: pitch back or throw it away. The QB may not run past the line."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_046",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Поставте конус за 5 ярдів від старту.",
+      "Ресивер біжить до конуса, розвертається і ловить пас.",
+      "Перед тим як бігти далі, він повинен торкнутися м'ячем конуса.",
+      "Це імітує фіксацію м'яча (Tuck)."
+    ],
+    "after": [
+      "Поставте конус за 5 ярдів від старту.",
+      "Ресивер біжить до конуса, розвертається і ловить пас.",
+      "Перед тим як бігти, він притискає м’яч до грудей і каже «є».",
+      "Розворот біля конуса й прискорення вгору полем на 10 ярдів."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_046",
+    "field": "translations.uk.description",
+    "before": "Вправа на дисципліну: після ловлі ресивер має торкнутися конуса, перш ніж бігти. Вчить фіксувати м'яч.",
+    "after": "Вправа на дисципліну: після ловлі ресивер спершу притискає м’яч, потім розвертається й біжить."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_046",
+    "field": "translations.en.description",
+    "before": "After catching short passes, receivers must 'tag up' at a cone before exploding upfield. Teaches discipline to secure catch before running.",
+    "after": "After a short catch the receiver tucks the ball first, then turns and explodes upfield."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_046",
+    "field": "translations.en.instructions",
+    "before": [
+      "Place a cone 5 yards from start.",
+      "Receiver runs to cone, turns, catches pass.",
+      "Must touch ball to cone ('tag up') before running.",
+      "Simulates tucking ball away."
+    ],
+    "after": [
+      "Place a cone 5 yards from start.",
+      "Receiver runs to cone, turns, catches pass.",
+      "Before running, tuck the ball to the chest and say \"got it\".",
+      "Turn at the cone and accelerate 10 yards upfield."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_050",
+    "field": "translations.uk.name",
+    "before": "Indian Runs",
+    "after": "Line Runs"
+  },
+  {
+    "collection": "drills",
+    "id": "drill_050",
+    "field": "translations.en.name",
+    "before": "End-of-Practice Conditioning: Indian Runs",
+    "after": "End-of-Practice Conditioning: Line Runs"
+  },
+  {
+    "collection": "drills",
+    "id": "drill_055",
+    "field": "translations.uk.description",
+    "before": "Швидкий пас на ресивера, що рухається по дузі, з блокуванням попереду.",
+    "after": "Швидкий пас на ресивера, що рухається по дузі, поки партнери відводять захисників."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_055",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Пас має бути точним, щоб не сповільнити ресивера.",
+      "Ресивер: кричи «Go!», коли м'яч у руках.",
+      "Блокувальники: дзеркальте захисників, не фоліть."
+    ],
+    "after": [
+      "Пас має бути точним, щоб не сповільнити ресивера.",
+      "Ресивер: кричи «Go!», коли м'яч у руках.",
+      "Партнери не блокують і не біжать поруч із бігуном.",
+      "Коли снеп на 5 ярдах або ближче, пас треба ловити за лінією скримеджу."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_055",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Внутрішній ресивер робить дугу назад (Bubble).",
+      "Зовнішні ресивери блокують захисників.",
+      "QB кидає м'яч миттєво після снепу.",
+      "Ловля і біг за блоками."
+    ],
+    "after": [
+      "Внутрішній ресивер робить дугу назад (Bubble).",
+      "Зовнішні ресивери біжать углиб і забирають своїх захисників.",
+      "QB кидає м'яч миттєво після снепу.",
+      "Ловля і біг у звільнене місце."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_055",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Throw must be accurate to maintain momentum.",
+      "Blockers: Mirror defenders with feet/body, no hands/pushing.",
+      "Receiver: Catch first, then run."
+    ],
+    "after": [
+      "Throw must be accurate to maintain momentum.",
+      "Teammates do not block or run beside the ball carrier.",
+      "Receiver: Catch first, then run.",
+      "When the ball is snapped on or inside the 5, the catch must be past the line of scrimmage."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_055",
+    "field": "translations.en.instructions",
+    "before": [
+      "Inside WR bubbles back. Two outside WRs block.",
+      "QB throws immediately upon snap.",
+      "Blockers create a path/wall.",
+      "Catcher yells 'Go!' or 'Ball!' to alert blockers."
+    ],
+    "after": [
+      "Inside WR bubbles back. Two outside WRs run deep.",
+      "QB throws immediately upon snap.",
+      "The deep routes take their defenders away.",
+      "Catch and run into the open space."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_055",
+    "field": "translations.en.description",
+    "before": "Quick wide receiver screen with two blockers leading. Emphasizes catch-and-run, blocker release angles, and wall formation.",
+    "after": "Quick pass to a receiver on a bubble path while teammates clear the defenders out."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_062",
+    "field": "translations.uk.instructions",
+    "before": [
+      "DB стає прямо перед носом ресивера (Press).",
+      "Завдання: порушити маршрут на старті (Disrupt release) ногами і тілом.",
+      "Якщо ресивер вирвався — спринт за ним пліч-о-пліч (Hip to hip).",
+      "Дивитись на м'яч тільки коли ресивер піднімає руки."
+    ],
+    "after": [
+      "DB нерухомо стає навпроти ресивера за 1 ярд (Press).",
+      "На старті DB не торкається ресивера й не стає на його шляху.",
+      "Ресивер вирвався: спринт за ним пліч-о-пліч (Hip to hip).",
+      "Дивитись на м'яч тільки коли ресивер піднімає руки."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_062",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Не дай йому легкого старту (Free release).",
+      "Якщо він тебе обігнав — не фоли, спробуй наздогнати (Recovery speed).",
+      "Це ризикований захист, будь готовий бігти."
+    ],
+    "after": [
+      "Стій спокійно до першого кроку ресивера.",
+      "Якщо він тебе обігнав — не фоли, спробуй наздогнати (Recovery speed).",
+      "Це ризикований захист, будь готовий бігти."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_062",
+    "field": "translations.uk.description",
+    "before": "Повний прес-захист без підстраховки. DB робить джем на лінії і біжить з ресивером Man-to-Man.",
+    "after": "Щільний персональний захист без підстраховки. DB стоїть близько до ресивера і біжить із ним Man-to-Man, без контакту."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_062",
+    "field": "translations.en.instructions",
+    "before": [
+      "DB aligns 1 yard from WR.",
+      "Disrupt release with feet/body (shadow).",
+      "Sprint hip-to-hip on vertical route.",
+      "Look for ball only when WR looks."
+    ],
+    "after": [
+      "DB aligns 1 yard from WR.",
+      "At the release, do not touch the receiver or step into their path.",
+      "Sprint hip-to-hip on vertical route.",
+      "Look for ball only when WR looks."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_062",
+    "field": "translations.en.description",
+    "before": "Full press-man coverage with no safety help. DBs jam and run with receivers on vertical routes. Simulates high-pressure situations.",
+    "after": "Tight man coverage with no safety help. DBs line up close and run with receivers on vertical routes, without contact."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_062",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Don't give a free release.",
+      "If beaten, sprint to recover (don't foul).",
+      "High risk, high reward defense."
+    ],
+    "after": [
+      "Stay still until the receiver’s first step.",
+      "If beaten, sprint to recover (don't foul).",
+      "High risk, high reward defense."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_069",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Hook & Ladder: Ресивер ловить пас і миттєво робить пітч (відкидку) іншому гравцю, що біжить повз.",
+      "Flea Flicker: RB отримує м'яч, розвертається і відкидає його назад QB для довгого пасу.",
+      "Виконувати на півшвидкості, потім на повній."
+    ],
+    "after": [
+      "Double Pass: QB відкидає м’яч назад ресиверу за лінією, той кидає вглиб.",
+      "Flea Flicker: RB отримує м'яч, розвертається і відкидає його назад QB для довгого пасу.",
+      "Виконувати на півшвидкості, потім на повній."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_069",
+    "field": "translations.uk.description",
+    "before": "Відпрацювання Flea-flicker та Hook-and-ladder. Фокус на обмані захисту.",
+    "after": "Відпрацювання Flea-flicker та Double Pass. Фокус на обмані захисту."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_069",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Техніка має бути ідеальною, ризик втрати м'яча високий.",
+      "Всі гравці повинні «продати» звичайний розіграш спочатку.",
+      "Весело, але вимагає дисципліни."
+    ],
+    "after": [
+      "Техніка має бути ідеальною, ризик втрати м'яча високий.",
+      "Всі гравці повинні «продати» звичайний розіграш спочатку.",
+      "Весело, але вимагає дисципліни.",
+      "Відкидка завжди йде назад і до лінії скримеджу. Після прийому за лінією відкидати вже не можна."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_069",
+    "field": "translations.en.instructions",
+    "before": [
+      "Hook & Ladder: Catch curl, pitch to teammate running by.",
+      "Flea Flicker: Run, toss back to QB, QB throws deep.",
+      "Practice at half speed then full speed."
+    ],
+    "after": [
+      "Double Pass: QB throws backward to a receiver behind the line, who throws deep.",
+      "Flea Flicker: Run, toss back to QB, QB throws deep.",
+      "Practice at half speed then full speed."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_069",
+    "field": "translations.en.description",
+    "before": "Run through flea-flickers, hook-and-ladders, and double passes. Low reps, high focus on timing and deception.",
+    "after": "Run through flea-flickers and double passes. Low reps, high focus on timing and deception."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_069",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "High risk plays require perfect execution.",
+      "Sell the initial play first.",
+      "Have fun but stay disciplined."
+    ],
+    "after": [
+      "High risk plays require perfect execution.",
+      "Sell the initial play first.",
+      "Have fun but stay disciplined.",
+      "The pitch always goes backward and behind the line of scrimmage. After a catch past the line, no more pitches."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_074",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Не панікуй. Очі спочатку на м'яч.",
+      "Використовуй ноги, щоб виграти час.",
+      "Краще неповний пас, ніж Сек (Sack)."
+    ],
+    "after": [
+      "Не панікуй. Очі спочатку на м'яч.",
+      "Використовуй ноги, щоб виграти час.",
+      "Краще неповний пас, ніж Сек (Sack).",
+      "М’яч, що впав на землю, мертвий: зупиніться й повторіть."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_074",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Захисник стає за 7 ярдів.",
+      "На снеп захисник біжить на повній швидкості.",
+      "Центр робить снеп (іноді навмисно поганий).",
+      "QB має підняти м'яч, ухилитися і кинути пас або викинути в аут (Throw away)."
+    ],
+    "after": [
+      "Захисник стає далі ніж за 7 ярдів.",
+      "На снеп захисник біжить на повній швидкості.",
+      "Центр робить снеп (іноді навмисно неточний: високий або вбік).",
+      "QB має зловити м’яч у повітрі, ухилитися і кинути пас або викинути в аут (Throw away)."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_074",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Don't panic. Ball first, then rusher.",
+      "Use feet to buy time.",
+      "Throw it away if nothing is there."
+    ],
+    "after": [
+      "Don't panic. Ball first, then rusher.",
+      "Use feet to buy time.",
+      "Throw it away if nothing is there.",
+      "A ball that hits the ground is dead: stop and repeat."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_074",
+    "field": "translations.en.instructions",
+    "before": [
+      "Defender stands 7 yards back.",
+      "Rush on snap.",
+      "Center varies snaps (some low/bad).",
+      "QB must secure ball, evade, and throw."
+    ],
+    "after": [
+      "Defender stands more than 7 yards back.",
+      "Rush on snap.",
+      "Center varies snaps (some high or wide).",
+      "QB must catch the ball in the air, evade, and throw."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_085",
+    "field": "translations.uk.description",
+    "before": "Перехід від захисту до атаки. Захисник перехоплює м'яч, кричить «Оскі!» (Oskie), інші ставлять стіну блоків.",
+    "after": "Перехід від захисту до атаки. Захисник перехоплює м’яч, кричить «Оскі!» (Oskie), а партнери звільняють йому дорогу."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_085",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Миттєва зміна ролі.",
+      "Блокувальники не штовхають руками.",
+      "Біжи за своєю стіною."
+    ],
+    "after": [
+      "Миттєва зміна ролі.",
+      "Партнери не блокують і не стають на шляху суперників.",
+      "Біжи туди, де вільно. Відкидка назад після перехоплення заборонена."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_085",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Тренер кидає м'яч захиснику.",
+      "Захисник ловить і кричить «Oskie!» або «Go!».",
+      "Партнери стають блокувальниками (Shields) перед ним.",
+      "Всі біжать до енд-зони."
+    ],
+    "after": [
+      "Тренер кидає м'яч захиснику.",
+      "Захисник ловить і кричить «Oskie!» або «Go!».",
+      "Партнери відбігають від нього в боки й зупиняються.",
+      "Захисник сам біжить до енд-зони у вільне місце."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_085",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Instant transition from defense to offense.",
+      "Blockers screen, don't push.",
+      "Returner follows the blocks."
+    ],
+    "after": [
+      "Instant transition from defense to offense.",
+      "Teammates do not block or step into an opponent’s path.",
+      "Run to open space. A backward pass after an interception is a foul."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_085",
+    "field": "translations.en.description",
+    "before": "Defenders catch a thrown ball and immediately yell 'Oskie!' while teammates find someone to block (shield) to set up a return.",
+    "after": "Defenders catch a thrown ball and immediately yell \"Oskie!\" while teammates clear out of the way."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_085",
+    "field": "translations.en.instructions",
+    "before": [
+      "Coach throws ball to defender.",
+      "Defender catches and yells 'Oskie!' or 'Bingo!'.",
+      "Teammates immediately become blockers (shields).",
+      "Returner follows the wall to end zone."
+    ],
+    "after": [
+      "Coach throws ball to defender.",
+      "Defender catches and yells 'Oskie!' or 'Bingo!'.",
+      "Teammates run off to the sides and stop.",
+      "The returner runs to the end zone through open space."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_086",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Не чекайте, поки м'яч опуститься до вас (Go get it).",
+      "Використовуйте тіло, щоб відгородити захисника (Box out).",
+      "Приземляйтеся на обидві ноги."
+    ],
+    "after": [
+      "Не чекайте, поки м'яч опуститься до вас (Go get it).",
+      "Стрибай угору за м’ячем і не відштовхуй захисника.",
+      "Приземляйтеся на обидві ноги."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_086",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Don't wait for ball to come down.",
+      "Use body to shield imaginary defender.",
+      "Land on two feet for stability."
+    ],
+    "after": [
+      "Don't wait for ball to come down.",
+      "Jump up for the ball and do not push the defender off.",
+      "Land on two feet for stability."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_091",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Зовнішній ресивер робить крок назад для ловлі.",
+      "Внутрішній ресивер (Slot) біжить до центру блокувати LB.",
+      "Ловля і біг у прохід («тунель») за спину блокувальника.",
+      "QB кидає м'яч швидко (Laser)."
+    ],
+    "after": [
+      "Зовнішній ресивер робить крок назад для ловлі.",
+      "Внутрішній ресивер (Slot) біжить углиб і забирає центрального захисника.",
+      "Ловля і біг у звільнений коридор.",
+      "QB кидає м'яч швидко (Laser)."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_091",
+    "field": "translations.uk.description",
+    "before": "Ресивер ловить пас у центрі поля, поки інші створюють «тунель» для проходу.",
+    "after": "Ресивер ловить пас у центрі поля, поки інші розводять захисників у боки."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_091",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Блокувальник: не ініціюй контакт до ловлі (OPI risk).",
+      "Ресивер: кричи «Go!», коли зловив.",
+      "Агресивний біг після ловлі (Get vertical)."
+    ],
+    "after": [
+      "Партнери не блокують: вони відводять захисників маршрутами.",
+      "Ресивер: кричи «Go!», коли зловив.",
+      "Агресивний біг після ловлі (Get vertical)."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_091",
+    "field": "translations.en.instructions",
+    "before": [
+      "Outside WR steps back for screen.",
+      "Inside WR blocks middle LB.",
+      "Outside WR catches and runs through the 'tunnel'.",
+      "QB throws fast."
+    ],
+    "after": [
+      "Outside WR steps back for screen.",
+      "Inside WR runs deep and takes the middle defender away.",
+      "Outside WR catches and runs through the open lane.",
+      "QB throws fast."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_091",
+    "field": "translations.en.description",
+    "before": "Receiver catches a screen pass in the middle of the field while other receivers create a tunnel/lane. Timing is critical.",
+    "after": "Receiver catches a quick pass in the middle while teammates pull the defenders apart. Timing is critical."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_091",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "Blocker: No contact before catch.",
+      "Receiver: Yell 'Go' when caught.",
+      "Run aggressively upfield."
+    ],
+    "after": [
+      "Teammates do not block: their routes take defenders away.",
+      "Receiver: Yell 'Go' when caught.",
+      "Run aggressively upfield."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_096",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "RB тримає м'яч як для бігу до останнього.",
+      "Ресивер має продати блок.",
+      "Якщо закрито — RB просто біжить."
+    ],
+    "after": [
+      "RB тримає м'яч як для бігу до останнього.",
+      "Ресивер прискорюється, коли захисник дивиться на бігуна.",
+      "Якщо закрито — RB просто біжить.",
+      "RB кидає до лінії скримеджу: за нею пас уперед заборонений."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_096",
+    "field": "translations.uk.instructions",
+    "before": [
+      "QB робить вкладку RB, який біжить до бровки.",
+      "Ресивер імітує блок, потім біжить глибоко (Go).",
+      "Захист реагує на винос (Bite on run).",
+      "RB зупиняється і кидає пас."
+    ],
+    "after": [
+      "QB робить вкладку RB, який біжить до бровки.",
+      "Ресивер стартує повільно, ніби не бере участі, потім біжить глибоко (Go).",
+      "Захист реагує на винос (Bite on run).",
+      "RB зупиняється і кидає пас."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_096",
+    "field": "translations.en.instructions",
+    "before": [
+      "QB hands off to RB running to sideline.",
+      "WR blocks then releases deep.",
+      "RB stops and throws to WR.",
+      "If covered, RB runs."
+    ],
+    "after": [
+      "QB hands off to RB running to sideline.",
+      "WR starts slowly as if out of the play, then goes deep.",
+      "RB stops and throws to WR.",
+      "If covered, RB runs."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_096",
+    "field": "translations.en.coachingTips",
+    "before": [
+      "RB holds ball like a run initially.",
+      "WR sells the block.",
+      "Safety first: don't force the throw."
+    ],
+    "after": [
+      "RB holds ball like a run initially.",
+      "WR speeds up when the defender looks at the runner.",
+      "Safety first: don't force the throw.",
+      "RB throws from behind the line of scrimmage: a forward pass past it is a foul."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_098",
+    "field": "translations.uk.coachingTips",
+    "before": [
+      "Домовтесь, хто біжить зверху, хто знизу.",
+      "Швидкий пас — Catch and Run.",
+      "Це вбивця персонального захисту (Man beater)."
+    ],
+    "after": [
+      "Домовтесь, хто біжить зверху, хто знизу.",
+      "Швидкий пас — Catch and Run.",
+      "Добре працює проти персонального захисту: захисники мусять оминати одне одного."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_098",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Два ресивери з різних боків біжать назустріч.",
+      "У точці перетину (Mesh point) проходять плече-в-плече, «збиваючи» персональних захисників.",
+      "Продовжують біг на інший бік."
+    ],
+    "after": [
+      "Два ресивери з різних боків біжать назустріч.",
+      "У точці перетину (Mesh point) один біжить на 4 ярдах, інший на 6. Маршрут не змінюють, щоб завадити захиснику.",
+      "Продовжують біг на інший бік."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_098",
+    "field": "translations.uk.description",
+    "before": "Два ресивери біжать неглибокі перехресні маршрути (Drag) впритул один до одного.",
+    "after": "Два ресивери біжать неглибокі перехресні маршрути (Drag) на різній глибині."
+  },
+  {
+    "collection": "drills",
+    "id": "drill_098",
+    "field": "translations.en.name",
+    "before": "Mesh Concept (Rub)",
+    "after": "Mesh Concept"
+  },
+  {
+    "collection": "drills",
+    "id": "drill_098",
+    "field": "translations.en.instructions",
+    "before": [
+      "Two WRs cross shallow (4-5 yards).",
+      "Pass shoulder-to-shoulder (mesh point).",
+      "Defenders get rubbed off in traffic.",
+      "One WR comes free."
+    ],
+    "after": [
+      "Two WRs cross shallow (4-5 yards).",
+      "At the mesh point one runs at 4 yards, the other at 6. Never change the route to get in a defender’s way.",
+      "Defenders have to find a way around each other.",
+      "One WR comes free."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_098",
+    "field": "translations.en.description",
+    "before": "Two receivers run shallow crossing routes close together to rub defenders off. Man-to-man beater.",
+    "after": "Two receivers run shallow crossing routes at different depths. Man-to-man beater."
+  },
+  {
+    "collection": "drills",
+    "id": "ig-DhA3dO8hWqu",
+    "field": "translations.uk.instructions",
+    "before": [
+      "Поставте п’ятьох захисників: один із них рашер на 7 ярдах.",
+      "Тренер непомітно показує захисту число: 0 (персональний), 1, 2 або 3 глибокі захисники.",
+      "На снеп захист розходиться в це покриття.",
+      "Квотербек відходить назад і за дві секунди називає число вголос.",
+      "Додайте ресиверів і пас у вільну зону."
+    ],
+    "after": [
+      "Поставте п’ятьох захисників: один із них рашер, далі ніж за 7 ярдів від лінії.",
+      "Тренер непомітно показує захисту число: 0 (персональний), 1, 2 або 3 глибокі захисники.",
+      "На снеп захист розходиться в це покриття.",
+      "Квотербек відходить назад і за дві секунди називає число вголос.",
+      "Додайте ресиверів і пас у вільну зону."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "ig-DhA3dO8hWqu",
+    "field": "translations.en.instructions",
+    "before": [
+      "Set up five defenders: one of them is the rusher, 7 yards away.",
+      "The coach quietly shows the defense a number: 0 (man), 1, 2 or 3 deep defenders.",
+      "On the snap the defense moves into that coverage.",
+      "The QB drops back and calls out the number within two seconds.",
+      "Add receivers and a throw to the open zone."
+    ],
+    "after": [
+      "Set up five defenders: one of them is the rusher, more than 7 yards off the line.",
+      "The coach quietly shows the defense a number: 0 (man), 1, 2 or 3 deep defenders.",
+      "On the snap the defense moves into that coverage.",
+      "The QB drops back and calls out the number within two seconds.",
+      "Add receivers and a throw to the open zone."
+    ]
+  }
+]

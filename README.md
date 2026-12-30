@@ -41,6 +41,8 @@ Firebase web configuration is public client configuration, not an authorization 
 
 Plays and drills taken from Instagram live in `scripts/data/instagram-plays.json` and `scripts/data/instagram-drills.json`. `node scripts/import-instagram-plays.js` lists the ones missing from Firestore, and `--write` adds them. Existing documents are never overwritten. It needs `serviceAccountKey.json`. Deploy hosting first, so that the diagrams are online. `node scripts/set-play-video.js <playId> <url> --write` replaces the video of one play. `node scripts/set-uk-names.js --write` applies the Ukrainian names from `scripts/data/uk-names.json` (dry run without the flag).
 
+`node scripts/apply-ifaf-fixes.js` lists the corrections that bring plays, drills and base trainings in line with the IFAF 5v5 rules (`scripts/data/ifaf-fixes.json`, `scripts/data/ifaf-cleanup.json`); `--write` applies them and saves the old records to a git-ignored `*.backup.json` file. Records edited since the review and drills still used in other trainings are skipped. Deploy hosting first here too.
+
 References: [Firebase setup](https://firebase.google.com/docs/web/setup), [custom claims](https://firebase.google.com/docs/auth/admin/custom-claims), [security rules](https://firebase.google.com/docs/firestore/security/get-started).
 
 ## Verification
