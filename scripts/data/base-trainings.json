@@ -1,0 +1,802 @@
+[
+  {
+    "id": "training_beg_001",
+    "name": "Новачки: Введення в напад (Тиждень 1)",
+    "before": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Розігрів всіх суглобів. Слідкувати за диханням.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_029",
+        "duration": 8,
+        "notes": "Навчити правильно формувати 'кишеню' для м'яча. Без фамблів.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_001",
+        "duration": 10,
+        "notes": "Тільки техніка рук (трикутник). Ноги на ширині плечей.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_046",
+        "duration": 10,
+        "notes": "Tagging Up. Привчаємо фіксувати м'яч перед бігом.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_092",
+        "duration": 15,
+        "notes": "Ultimate Football. Гра без бігу, тільки пас. Весело для новачків.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Легка розтяжка та обговорення правил.",
+        "order": 5
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Розігрів всіх суглобів. Слідкувати за диханням.",
+        "order": 0
+      },
+      {
+        "drillId": "ig-DhZLSiFm7Ud",
+        "duration": 6,
+        "notes": "Спершу руки, потім пас. Вище грудей ромб, нижче грудей чаша.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_001",
+        "duration": 10,
+        "notes": "Тільки техніка рук (трикутник). Ноги на ширині плечей.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_029",
+        "duration": 8,
+        "notes": "Навчити правильно формувати 'кишеню' для м'яча. Без фамблів.",
+        "order": 3
+      },
+      {
+        "drillId": "ig-DhRc7DYErG8",
+        "duration": 8,
+        "notes": "Після передачі партнери завмирають. Блоків у флаг-футболі немає.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_092",
+        "duration": 15,
+        "notes": "Ultimate Football. Гра без бігу, тільки пас. Весело для новачків.",
+        "order": 5
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Легка розтяжка та обговорення правил.",
+        "order": 6
+      }
+    ]
+  },
+  {
+    "id": "training_beg_002",
+    "name": "Новачки: Основи захисту (Тиждень 1)",
+    "before": [
+      {
+        "drillId": "drill_033",
+        "duration": 8,
+        "notes": "Гра на реакцію. Вчимося швидко стартувати.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_010",
+        "duration": 12,
+        "notes": "Техніка зривання прапорців. Дивитися на стегна, а не на ноги.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_026",
+        "duration": 10,
+        "notes": "Кути переслідування. Не бігти слідом, а на переріз.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_056",
+        "duration": 12,
+        "notes": "Естафета переслідування. Командна робота.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Заминка та розбір помилок.",
+        "order": 4
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Динамічна розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_033",
+        "duration": 8,
+        "notes": "Гра на реакцію. Вчимося швидко стартувати.",
+        "order": 1
+      },
+      {
+        "drillId": "ig-DhahZDFM-bz",
+        "duration": 8,
+        "notes": "Дивитися на стегна, а не на ноги чи м’яч. Спершу кожен крок окремо.",
+        "order": 2
+      },
+      {
+        "drillId": "ig-DhEk_FgkSV9",
+        "duration": 6,
+        "notes": "Ті самі звички на швидкості: загальмувати за 3 ярди до бігуна.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_026",
+        "duration": 10,
+        "notes": "Кути переслідування. Не бігти слідом, а на переріз.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_056",
+        "duration": 12,
+        "notes": "Естафета переслідування. Командна робота.",
+        "order": 5
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Заминка та розбір помилок.",
+        "order": 6
+      }
+    ]
+  },
+  {
+    "id": "training_beg_003",
+    "name": "Новачки: Снеп та Старт (Тиждень 2)",
+    "before": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Динамічна розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_021",
+        "duration": 10,
+        "notes": "Точність снепу. Критично для початку гри.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_038",
+        "duration": 8,
+        "notes": "Вибуховий старт на м'яч (Get-off).",
+        "order": 2
+      },
+      {
+        "drillId": "drill_042",
+        "duration": 10,
+        "notes": "Ball Security Gauntlet. Пробігання через коридор.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_050",
+        "duration": 10,
+        "notes": "Line Runs. Командне кардіо.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Заминка.",
+        "order": 5
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Динамічна розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "ig-Dhjeh4JDWZ3",
+        "duration": 5,
+        "notes": "Кожен запам’ятовує своє місце у формуванні.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_021",
+        "duration": 10,
+        "notes": "Точність снепу. Критично для початку гри.",
+        "order": 2
+      },
+      {
+        "drillId": "ig-Dgz4aiDozQL",
+        "duration": 10,
+        "notes": "На другому тижні досить маршрутів 1, 2, 4 і 9. Однакові перші кроки.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_064",
+        "duration": 6,
+        "notes": "Старт на снеп і ловля на ходу. Без пауз.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_042",
+        "duration": 10,
+        "notes": "Ball Security Gauntlet. Пробігання через коридор.",
+        "order": 5
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Заминка.",
+        "order": 6
+      }
+    ]
+  },
+  {
+    "id": "training_int_001",
+    "name": "Середній: Розвиток маршрутів (Тиждень 3)",
+    "before": [
+      {
+        "drillId": "drill_004",
+        "duration": 10,
+        "notes": "Координаційна драбина. Швидкість ніг як розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_003",
+        "duration": 15,
+        "notes": "Базові маршрути (Slant, Out). Акцент на різких катах.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_011",
+        "duration": 12,
+        "notes": "Перехресні маршрути. Уникати зіткнень, таймінг.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_037",
+        "duration": 10,
+        "notes": "Toe-Tap. Робота біля бокової лінії.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Розтяжка ніг.",
+        "order": 4
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_004",
+        "duration": 10,
+        "notes": "Координаційна драбина. Швидкість ніг як розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_067",
+        "duration": 8,
+        "notes": "Різкий кат на повній швидкості, без дрібних кроків.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_011",
+        "duration": 12,
+        "notes": "Перехресні маршрути. Уникати зіткнень, таймінг.",
+        "order": 2
+      },
+      {
+        "drillId": "ig-Dg-Q3bOoMRx",
+        "duration": 12,
+        "notes": "Перший маршрут має виглядати справжнім. Квотербек чекає на другий рух.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_037",
+        "duration": 10,
+        "notes": "Toe-Tap. Робота біля бокової лінії.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Розтяжка ніг.",
+        "order": 5
+      }
+    ]
+  },
+  {
+    "id": "training_int_002",
+    "name": "Середній: Введення Зонного захисту (Тиждень 3)",
+    "before": [
+      {
+        "drillId": "drill_015",
+        "duration": 7,
+        "notes": "Командна розтяжка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_022",
+        "duration": 10,
+        "notes": "Бекпедал. Тримати низький центр ваги.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_002",
+        "duration": 15,
+        "notes": "Формація зонного захисту. Голосова комунікація обов'язкова.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_080",
+        "duration": 10,
+        "notes": "Робота сейфті. Читання очей QB.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_024",
+        "duration": 8,
+        "notes": "Tip Drill. Збивання м'яча замість ризикованої ловлі.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Заминка.",
+        "order": 5
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Динамічна розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_022",
+        "duration": 10,
+        "notes": "Бекпедал. Тримати низький центр ваги.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_002",
+        "duration": 15,
+        "notes": "Формація зонного захисту. Голосова комунікація обов'язкова.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_080",
+        "duration": 10,
+        "notes": "Робота сейфті. Читання очей QB.",
+        "order": 3
+      },
+      {
+        "drillId": "ig-DhA3dO8hWqu",
+        "duration": 10,
+        "notes": "Захист розходиться в покриття на снеп, квотербек називає його вголос.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Заминка.",
+        "order": 5
+      }
+    ]
+  },
+  {
+    "id": "training_int_003",
+    "name": "Середній: Спеціальні ситуації (Тиждень 4)",
+    "before": [
+      {
+        "drillId": "drill_052",
+        "duration": 8,
+        "notes": "L-Drill. Розминка зміни напрямку.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_007",
+        "duration": 15,
+        "notes": "Red Zone Offense. Тісний простір, швидкі рішення.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_017",
+        "duration": 12,
+        "notes": "Goal Line Defense. Персональна відповідальність.",
+        "order": 2
+      },
+      {
+        "drillId": "ig-DhF6_EQtLbX",
+        "duration": 10,
+        "notes": "Кут рашу. Біг по прямій, рука вгору до снепу.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Легкий біг.",
+        "order": 4
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Динамічна розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "ig-DhF6_EQtLbX",
+        "duration": 10,
+        "notes": "Кут рашу. Біг по прямій, рука вгору до снепу.",
+        "order": 1
+      },
+      {
+        "drillId": "ig-DhfrscVhs1T",
+        "duration": 8,
+        "notes": "Відповідь на раш: підпустити бліцера й зробити один крок убік.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_007",
+        "duration": 15,
+        "notes": "Red Zone Offense. Тісний простір, швидкі рішення.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_017",
+        "duration": 12,
+        "notes": "Goal Line Defense. Персональна відповідальність.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Легкий біг.",
+        "order": 5
+      }
+    ]
+  },
+  {
+    "id": "training_adv_001",
+    "name": "Просунуті: Складні схеми атаки (Тиждень 5+)",
+    "before": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Швидка розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_053",
+        "duration": 15,
+        "notes": "RPO Read. QB має читати крайнього захисника.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_032",
+        "duration": 12,
+        "notes": "Hot Route. Розпізнавання бліцу та адаптація.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_072",
+        "duration": 10,
+        "notes": "Hitch & Go. Подвійні рухи для обману DB.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_039",
+        "duration": 15,
+        "notes": "No-Huddle Tempo. Робота на втому.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Глибока розтяжка.",
+        "order": 5
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Швидка розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "ig-DhA3dO8hWqu",
+        "duration": 10,
+        "notes": "Читання захисту: назвати покриття за дві секунди після снепу.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_053",
+        "duration": 15,
+        "notes": "RPO Read. QB має читати крайнього захисника.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_032",
+        "duration": 12,
+        "notes": "Hot Route. Розпізнавання бліцу та адаптація.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_072",
+        "duration": 10,
+        "notes": "Hitch & Go. Подвійні рухи для обману DB.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Глибока розтяжка.",
+        "order": 5
+      }
+    ]
+  },
+  {
+    "id": "training_adv_002",
+    "name": "Просунуті: Захист проти еліти (Тиждень 5+)",
+    "before": [
+      {
+        "drillId": "drill_061",
+        "duration": 8,
+        "notes": "Пліометрика. Вибухова сила ніг (замість звичайної розминки).",
+        "order": 0
+      },
+      {
+        "drillId": "drill_062",
+        "duration": 12,
+        "notes": "Cover 0. Щільне прикриття без контакту.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_048",
+        "duration": 10,
+        "notes": "Motion Recognition. Комунікація при змінах.",
+        "order": 2
+      },
+      {
+        "drillId": "ig-DhF6_EQtLbX",
+        "duration": 10,
+        "notes": "Кут рашу. Біг по прямій, рука вгору до снепу.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_058",
+        "duration": 10,
+        "notes": "Chaos Flag Pull. Стрес-тест для захисту.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Заминка.",
+        "order": 5
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Динамічна розминка перед роботою на швидкості.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_048",
+        "duration": 10,
+        "notes": "Motion Recognition. Комунікація при змінах.",
+        "order": 1
+      },
+      {
+        "drillId": "ig-DhNpbEHpcEB",
+        "duration": 10,
+        "notes": "Забрати центр, бокова лінія допомагає. Без контакту.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_062",
+        "duration": 12,
+        "notes": "Cover 0. Щільне прикриття без контакту.",
+        "order": 3
+      },
+      {
+        "drillId": "ig-DhF6_EQtLbX",
+        "duration": 10,
+        "notes": "Кут рашу. Біг по прямій, рука вгору до снепу.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_058",
+        "duration": 10,
+        "notes": "Chaos Flag Pull. Стрес-тест для захисту.",
+        "order": 5
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Заминка.",
+        "order": 6
+      }
+    ]
+  },
+  {
+    "id": "training_adv_003",
+    "name": "Просунуті: Ситуаційний футбол (Game Prep)",
+    "before": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Швидка розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_009",
+        "duration": 15,
+        "notes": "Two-Minute Drill. Управління часом, вихід в аут.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_035",
+        "duration": 10,
+        "notes": "4th Down Decision. Грати чи не грати.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_087",
+        "duration": 10,
+        "notes": "Prevent Defense. Захист від довгого пасу.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_100",
+        "duration": 5,
+        "notes": "Hail Mary. Останній розіграш матчу.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Розбір польотів.",
+        "order": 5
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "notes": "Швидка розминка.",
+        "order": 0
+      },
+      {
+        "drillId": "drill_009",
+        "duration": 15,
+        "notes": "Two-Minute Drill. Управління часом, вихід в аут.",
+        "order": 1
+      },
+      {
+        "drillId": "drill_035",
+        "duration": 10,
+        "notes": "4th Down Decision. Грати чи не грати.",
+        "order": 2
+      },
+      {
+        "drillId": "drill_087",
+        "duration": 10,
+        "notes": "Prevent Defense. Захист від довгого пасу.",
+        "order": 3
+      },
+      {
+        "drillId": "drill_024",
+        "duration": 8,
+        "notes": "Tip Drill. Збивати м’яч униз перед Hail Mary.",
+        "order": 4
+      },
+      {
+        "drillId": "drill_100",
+        "duration": 5,
+        "notes": "Hail Mary. Останній розіграш матчу.",
+        "order": 5
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "notes": "Розбір польотів.",
+        "order": 6
+      }
+    ]
+  },
+  {
+    "id": "4jSJU8yBjHwYbp9mhfAz",
+    "name": "Напад захист",
+    "before": [
+      {
+        "drillId": "drill_066",
+        "duration": 10,
+        "order": 0
+      },
+      {
+        "drillId": "drill_067",
+        "duration": 8,
+        "order": 1
+      },
+      {
+        "drillId": "drill_064",
+        "duration": 6,
+        "order": 2
+      },
+      {
+        "drillId": "drill_063",
+        "duration": 10,
+        "order": 3
+      },
+      {
+        "drillId": "drill_064",
+        "duration": 6,
+        "order": 4
+      }
+    ],
+    "after": [
+      {
+        "drillId": "drill_005",
+        "duration": 5,
+        "order": 0
+      },
+      {
+        "drillId": "drill_064",
+        "duration": 6,
+        "order": 1
+      },
+      {
+        "drillId": "drill_067",
+        "duration": 8,
+        "order": 2
+      },
+      {
+        "drillId": "drill_063",
+        "duration": 10,
+        "order": 3
+      },
+      {
+        "drillId": "ig-DhNpbEHpcEB",
+        "duration": 10,
+        "order": 4
+      },
+      {
+        "drillId": "drill_010",
+        "duration": 10,
+        "order": 5
+      },
+      {
+        "drillId": "drill_020",
+        "duration": 5,
+        "order": 6
+      }
+    ]
+  }
+]

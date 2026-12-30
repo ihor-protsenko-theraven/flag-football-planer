@@ -43,6 +43,8 @@ Plays and drills taken from Instagram live in `scripts/data/instagram-plays.json
 
 `node scripts/apply-ifaf-fixes.js` lists the corrections that bring plays, drills and base trainings in line with the IFAF 5v5 rules (`scripts/data/ifaf-fixes.json`, `scripts/data/ifaf-cleanup.json`); `--write` applies them and saves the old records to a git-ignored `*.backup.json` file. Records edited since the review and drills still used in other trainings are skipped. Deploy hosting first here too.
 
+`node scripts/update-base-trainings.js` lists the new drill lists of the base trainings (`scripts/data/base-trainings.json`); `--write` applies them and saves the old records to a git-ignored `*.backup.json` file. Run `apply-ifaf-fixes.js --write` before it. Trainings edited since then are skipped.
+
 References: [Firebase setup](https://firebase.google.com/docs/web/setup), [custom claims](https://firebase.google.com/docs/auth/admin/custom-claims), [security rules](https://firebase.google.com/docs/firestore/security/get-started).
 
 ## Verification
