@@ -1,19 +1,25 @@
-// Brings the catalogue in line with the IFAF 5v5 rules: corrects texts, swaps drills in the
-// base trainings and deletes the records listed in scripts/data/ifaf-cleanup.json.
+// Applies one reviewed set of catalogue corrections: corrects fields, swaps drills in the
+// base trainings and deletes records, as listed in scripts/data/<set>-fixes.json and
+// scripts/data/<set>-cleanup.json. Sets: "ifaf" (IFAF 5v5 rules, the default) and
+// "duplicates" (repeated plays and drills).
 // A text that no longer matches its "before" value was edited by someone and is left alone.
 // A drill that any other training still uses is not deleted.
-//   node scripts/apply-ifaf-fixes.js          (dry run, changes nothing)
-//   node scripts/apply-ifaf-fixes.js --write
+//   node scripts/apply-ifaf-fixes.js [duplicates]          (dry run, changes nothing)
+//   node scripts/apply-ifaf-fixes.js [duplicates] --write
 const { isDeepStrictEqual } = require('util');
 const admin = require('./admin-app');
-const fixes = require('./data/ifaf-fixes.json');
-const cleanup = require('./data/ifaf-cleanup.json');
+
+const SETS = ['ifaf', 'duplicates'];
 
 async function main() {
-  const [flag] = process.argv.slice(2);
-  if (flag && flag !== '--write') {
-    throw new Error('Usage: node scripts/apply-ifaf-fixes.js [--write]');
+  const args = process.argv.slice(2);
+  const set = SETS.includes(args[0]) ? args.shift() : 'ifaf';
+  const [flag] = args;
+  if (args.length > 1 || (flag && flag !== '--write')) {
+    throw new Error(`Usage: node scripts/apply-ifaf-fixes.js [${SETS.join('|')}] [--write]`);
   }
+  const fixes = require(`./data/${set}-fixes.json`);
+  const cleanup = require(`./data/${set}-cleanup.json`);
 
   const db = admin.firestore();
   const updatedAt = new Date().toISOString();
@@ -103,7 +109,7 @@ async function main() {
 
     if (!flag || !writes.length) return;
     // The old records go to a local file before the commit, so the change can be undone.
-    const file = `ifaf-${updatedAt.replace(/[:.]/g, '-')}.backup.json`;
+    const file = `${set}-${updatedAt.replace(/[:.]/g, '-')}.backup.json`;
     require('fs').writeFileSync(file, JSON.stringify(backup, null, 2));
     console.log(`Old records saved to ${file}`);
     writes.forEach((write) => write());
