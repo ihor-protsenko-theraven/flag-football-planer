@@ -28,6 +28,7 @@ export const APP_ROUTES = {
     ADMIN: {
         ROOT: `/${RoutePath.ADMIN}`,
         LOGIN: `/${RoutePath.ADMIN}/${RoutePath.LOGIN}`,
+        PREVIEW: `/${RoutePath.ADMIN}/preview`,
         DASHBOARD: `/${RoutePath.ADMIN}`,
         DRILLS: `/${RoutePath.ADMIN}/drill`,
         DRILL_NEW: `/${RoutePath.ADMIN}/drill/${RoutePath.NEW}`,
@@ -55,6 +56,7 @@ export const ROUTE_PATTERNS = {
     ADMIN: {
         ROOT: RoutePath.ADMIN,
         LOGIN: `${RoutePath.ADMIN}/${RoutePath.LOGIN}`,
+        PREVIEW: 'preview',
         DRILL_NEW: `drill/${RoutePath.NEW}`,
         DRILL_EDIT: `drill/${RoutePath.EDIT}/${RoutePath.ID_PARAM}`,
         PLAYS_NEW: `plays/${RoutePath.NEW}`,

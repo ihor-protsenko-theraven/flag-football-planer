@@ -32,6 +32,9 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
   public isSaving = signal(false);
   public isLoading = signal(false);
 
+  /** Copy of the unsaved form while its preview is open. */
+  public previewItem = signal<T | null>(null);
+
   public interfaceLang = signal<'en' | 'uk'>('en');
   public activeFormTab = signal<'en' | 'uk'>('en');
 
@@ -105,6 +108,10 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
           this.router.navigate([this.listRoute, RoutePath.NEW]);
         }
       });
+  }
+
+  public openPreview(): void {
+    this.previewItem.set({ ...this.editorForm.getRawValue(), id: this.selectedItemId() ?? RoutePath.NEW });
   }
 
   public async save(): Promise<void> {
