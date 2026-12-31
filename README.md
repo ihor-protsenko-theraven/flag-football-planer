@@ -80,7 +80,11 @@ Unsaved builder changes are kept in the browser's `localStorage` and survive a r
 
 ## Hosting
 
-`firebase.json` configures Firebase Hosting with an SPA rewrite. The existing `npm run deploy` command requires an installed/authenticated Firebase CLI and publishes to the project in `.firebaserc`; deployment is not part of local verification.
+`firebase.json` configures Firebase Hosting with an SPA rewrite. Every push to `main`, including a merged pull request, runs the tests and the build in GitHub Actions and then publishes that build to https://flag-football-planner.web.app (`.github/workflows/ci.yml`). If a test or the build fails, nothing is published. Firestore rules are not part of it: release them by hand with `firebase deploy --only firestore:rules`, before merging code that depends on them.
+
+The deploy job needs the repository secret `FIREBASE_SERVICE_ACCOUNT_FLAG_FOOTBALL_PLANNER`, the JSON key of a service account with the roles Firebase Hosting Admin, API Keys Viewer and Service Usage Consumer. To undo a release, use Hosting → Release history → Rollback in the Firebase console.
+
+`npm run deploy` still publishes by hand. It requires an installed/authenticated Firebase CLI and uses the project in `.firebaserc`.
 
 Pages and translations are sent with `Cache-Control: no-cache`, so browsers check for a new version on every visit and a release shows up at once. Everything else keeps the Hosting default of one hour; script and style names change with their content.
 
