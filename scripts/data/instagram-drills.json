@@ -569,5 +569,217 @@
         ]
       }
     }
+  },
+  {
+    "id": "ig-DdAPaCXq40G-1",
+    "category": "warmup",
+    "level": "beginner",
+    "duration": "5",
+    "imageUrl": "assets/images/drills/instagram/DdAPaCXq40G-1.webp",
+    "videoUrl": "https://www.instagram.com/reel/DdAPaCXq40G/",
+    "createdAt": "2026-12-31T16:19:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Balloon Touch 1v1",
+        "description": "A noisy warm-up: two players fight for touches of one balloon. Video and idea: @flag.footballcoach.",
+        "instructions": [
+          "Pairs, one balloon for each pair.",
+          "Throw the balloon up: both players try to touch it.",
+          "A touch is one point. The balloon must not fall.",
+          "The first to 10 points wins.",
+          "Change partners after every game."
+        ],
+        "coachingTips": [
+          "Jump at the highest point, like for a pass in the end zone.",
+          "No pushing: play the balloon, not the opponent.",
+          "In the video from 0:08."
+        ],
+        "equipment": [
+          "Balloons"
+        ]
+      },
+      "uk": {
+        "name": "Кулька 1 на 1",
+        "description": "Галаслива розминка: двоє змагаються за торкання однієї кульки. Відео та ідея: @flag.footballcoach.",
+        "instructions": [
+          "Пари, на кожну пару одна повітряна кулька.",
+          "Підкиньте кульку: обидва намагаються її торкнутися.",
+          "Одне торкання — одне очко. Кулька не повинна впасти.",
+          "Перемагає той, хто першим набрав 10 очок.",
+          "Після кожної гри міняйте партнерів."
+        ],
+        "coachingTips": [
+          "Стрибайте в найвищу точку, як за пасом у заліковій.",
+          "Не штовхатися: грайте на кульку, а не на суперника.",
+          "У відео з 0:08."
+        ],
+        "equipment": [
+          "Повітряні кульки"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DdAPaCXq40G-2",
+    "category": "offense",
+    "level": "beginner",
+    "duration": "8",
+    "imageUrl": "assets/images/drills/instagram/DdAPaCXq40G-2.webp",
+    "videoUrl": "https://www.instagram.com/reel/DdAPaCXq40G/",
+    "createdAt": "2026-12-31T16:18:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Evasion Lines",
+        "description": "Three lines, three moves in a row: hip flip, spin, carioca. No defenders yet. Video and idea: @flag.footballcoach.",
+        "instructions": [
+          "Three lines of players, the same cones in front of each.",
+          "At the first gate: hip flip (1).",
+          "At the single cone: spin (2).",
+          "At the last gate: carioca to the finish (3).",
+          "The next player starts when the one ahead reaches the second cone."
+        ],
+        "coachingTips": [
+          "First at walking pace, then faster.",
+          "Low hips, small steps, eyes forward.",
+          "Hands stay away from the flags.",
+          "In the video from 0:18."
+        ],
+        "equipment": [
+          "Cones",
+          "Flags"
+        ]
+      },
+      "uk": {
+        "name": "Evasion Lines",
+        "description": "Три колони, три рухи поспіль: hip flip, спін, каріока. Поки без захисників. Відео та ідея: @flag.footballcoach.",
+        "instructions": [
+          "Три колони гравців, перед кожною однакові конуси.",
+          "У перших воротах: hip flip, різкий поворот стегон (1).",
+          "Біля одного конуса: спін (2).",
+          "В останніх воротах: каріока, біг перехресним кроком до фінішу (3).",
+          "Наступний стартує, коли попередній добіг до другого конуса."
+        ],
+        "coachingTips": [
+          "Спершу кроком, потім швидше.",
+          "Стегна низько, кроки дрібні, погляд уперед.",
+          "Руки не торкаються прапорців.",
+          "У відео з 0:18."
+        ],
+        "equipment": [
+          "Конуси",
+          "Прапорці"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DdAPaCXq40G-3",
+    "category": "flag_pulling",
+    "level": "intermediate",
+    "duration": "10",
+    "imageUrl": "assets/images/drills/instagram/DdAPaCXq40G-3.webp",
+    "videoUrl": "https://www.instagram.com/reel/DdAPaCXq40G/",
+    "createdAt": "2026-12-31T16:17:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Evasion Flag Pulls",
+        "description": "The next step after Evasion Lines: three hip flips and then two live defenders. Video and idea: @flag.footballcoach.",
+        "instructions": [
+          "Three cones in a line and two defenders behind them, 3 yards apart.",
+          "The runner passes the cones with a hip flip at each one (1, 2, 3).",
+          "Then runs between the defenders (4).",
+          "The defenders pull the flags, one from each side.",
+          "After 3 runs change roles."
+        ],
+        "coachingTips": [
+          "Defenders: feet first, then the hands.",
+          "The runner does not cover the flags with the hands or the ball.",
+          "No contact: the runner goes around, not through.",
+          "In the video from 0:36."
+        ],
+        "equipment": [
+          "Cones",
+          "Flags",
+          "Football"
+        ]
+      },
+      "uk": {
+        "name": "Evasion Flag Pulls",
+        "description": "Наступний крок після Evasion Lines: три повороти стегон, а потім двоє живих захисників. Відео та ідея: @flag.footballcoach.",
+        "instructions": [
+          "Три конуси в лінію, за ними двоє захисників за 3 ярди один від одного.",
+          "Бігун проходить конуси, на кожному робить hip flip (1, 2, 3).",
+          "Потім біжить між захисниками (4).",
+          "Захисники знімають прапорці, кожен зі свого боку.",
+          "Після 3 забігів зміна ролей."
+        ],
+        "coachingTips": [
+          "Захисники: спершу ноги, потім руки.",
+          "Бігун не прикриває прапорці ні руками, ні м’ячем.",
+          "Без контакту: бігун оббігає, а не йде крізь.",
+          "У відео з 0:36."
+        ],
+        "equipment": [
+          "Конуси",
+          "Прапорці",
+          "М’яч"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ig-DcmNzONqlO6-1",
+    "category": "flag_pulling",
+    "level": "beginner",
+    "duration": "10",
+    "imageUrl": "assets/images/drills/instagram/DcmNzONqlO6-1.webp",
+    "videoUrl": "https://www.instagram.com/reel/DcmNzONqlO6/",
+    "createdAt": "2026-12-31T16:16:00.000Z",
+    "translations": {
+      "en": {
+        "name": "1v1 Flag Pull: Around the Cones",
+        "description": "Runner and defender round their cones and meet in the middle: a fair 1v1 at real speed. Video and idea: @flag.footballcoach.",
+        "instructions": [
+          "Four cones in a square, 5 yards a side.",
+          "The runner with a ball and the defender stand at opposite corners.",
+          "On the signal both run up their side, round the cones (1, 2) and turn into the square.",
+          "They meet in the middle: the runner tries to pass, the defender pulls the flag (3).",
+          "Change roles after every run."
+        ],
+        "coachingTips": [
+          "Defender: short steps before the meeting, do not fly past.",
+          "Watch the hips of the runner, not the ball.",
+          "A good test for the first practice: who is fast, who stays in control.",
+          "In the video from 1:31."
+        ],
+        "equipment": [
+          "Cones",
+          "Flags",
+          "Football"
+        ]
+      },
+      "uk": {
+        "name": "1v1 Flag Pull: навколо конусів",
+        "description": "Бігун і захисник оббігають свої конуси й зустрічаються в центрі: чесний 1 на 1 на справжній швидкості. Відео та ідея: @flag.footballcoach.",
+        "instructions": [
+          "Чотири конуси квадратом, сторона 5 ярдів.",
+          "Бігун із м’ячем і захисник стоять біля протилежних кутів.",
+          "За сигналом обидва біжать уздовж свого боку, оббігають конуси (1, 2) і повертають у квадрат.",
+          "Зустріч у центрі: бігун хоче пройти, захисник знімає прапорець (3).",
+          "Після кожного забігу зміна ролей."
+        ],
+        "coachingTips": [
+          "Захисник: перед зустріччю дрібні кроки, не пролітати повз.",
+          "Дивіться на стегна бігуна, а не на м’яч.",
+          "Гарний тест для першого тренування: хто швидкий, а хто контролює себе.",
+          "У відео з 1:31."
+        ],
+        "equipment": [
+          "Конуси",
+          "Прапорці",
+          "М’яч"
+        ]
+      }
+    }
   }
 ]

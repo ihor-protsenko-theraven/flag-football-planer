@@ -2389,5 +2389,730 @@
       }
     },
     "createdAt": "2026-12-30T10:25:00.000Z"
+  },
+  {
+    "id": "ig-Dg0n1QFK3c1",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/Dg0n1QFK3c1.webp",
+    "videoUrl": "https://www.instagram.com/reel/Dg0n1QFK3c1/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "China: Center Bunch Twist",
+        "description": "One yard to go: three receivers clear the space and Y slips into it from the far side of a tight bunch. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Y: one hard step up, a stutter, then flat to the left just past the line (1).",
+          "Z and C: straight up to take their defenders deep.",
+          "X: quick release to the left flat (2).",
+          "QB: throw at once, before the rusher arrives.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Китай: Center Bunch Twist",
+        "description": "Лишився один ярд: троє звільняють простір, а Y прослизає туди з дальнього краю щільного банчу. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Y: різкий крок уперед, заминка, потім уздовж лінії ліворуч (1).",
+          "Z і C: прямо вгору, щоб відвести своїх захисників.",
+          "X: швидкий вихід у флет ліворуч (2).",
+          "QB: пас одразу, доки не добіг бліцер.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:19:00.000Z"
+  },
+  {
+    "id": "ig-DgvLIWnROx_",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DgvLIWnROx_.webp",
+    "videoUrl": "https://www.instagram.com/reel/DgvLIWnROx_/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "USA: Hitch and Go",
+        "description": "All four receivers sell a short stop, the QB pump-fakes, and Y goes deep behind two fooled defenders. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Read: the two defenders on the right.",
+          "QB: a full pump fake to the short route on the right.",
+          "Y: hitch at 6 yards, then go (1).",
+          "Z: in at 5 yards. If nobody jumps it, throw here (2).",
+          "X and C: short hitches on the left and in the middle."
+        ]
+      },
+      "uk": {
+        "name": "США: Hitch and Go",
+        "description": "Усі четверо показують коротку зупинку, квотербек імітує кидок, і Y тікає вглиб за спини двох захисників. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Читання: два захисники праворуч.",
+          "QB: повний замах на короткий маршрут праворуч.",
+          "Y: хітч на 6 ярдах, потім углиб (1).",
+          "Z: у центр на 5 ярдах. Якщо його не атакують, пас сюди (2).",
+          "X і C: короткі хітчі ліворуч і в центрі."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:18:00.000Z"
+  },
+  {
+    "id": "ig-DgiNYDIBdt_",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DgiNYDIBdt_.webp",
+    "videoUrl": "https://www.instagram.com/reel/DgiNYDIBdt_/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Japan: Motion to the Flat",
+        "description": "Y goes in motion, the ball is snapped before his defender gets through, and Y is alone in the left flat. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Works against man coverage: look if a defender follows the motion.",
+          "Snap when Y is next to the center.",
+          "Y: keeps running to the left flat and turns up (1).",
+          "X: slant inside. C and Z: hitches at 6 yards.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Японія: Motion to the Flat",
+        "description": "Y іде в моушн, снеп летить раніше, ніж захисник устигає за ним, і Y лишається сам у флеті ліворуч. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Працює проти персонального захисту: дивіться, чи біжить захисник за моушном.",
+          "Снеп, коли Y порівнявся з центром.",
+          "Y: біжить далі у лівий флет і повертає вгору (1).",
+          "X: слент усередину. C і Z: хітчі на 6 ярдах.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:17:00.000Z"
+  },
+  {
+    "id": "ig-DgXrU29xequ-5",
+    "category": "run_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DgXrU29xequ-5.webp",
+    "videoUrl": "https://www.instagram.com/reel/DgXrU29xequ/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Jet Counter",
+        "description": "It looks like a jet sweep to the left, but X loops behind the QB and takes the ball to the right. In the video from 1:26. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Call it after a jet sweep has already worked.",
+          "Y: motion to the left and a full fake of the handoff.",
+          "X: loops behind the QB and takes a toss or a handoff (1).",
+          "Z: post. C: up and to the right.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Jet Counter",
+        "description": "Виглядає як джет свіп ліворуч, але X оббігає квотербека ззаду і несе м’яч праворуч. У відео з 1:26. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Викликайте після того, як джет свіп уже спрацював.",
+          "Y: моушн ліворуч і чітка імітація передачі.",
+          "X: оббігає квотербека ззаду й отримує м’яч (1).",
+          "Z: пост. C: уперед і праворуч.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:16:00.000Z"
+  },
+  {
+    "id": "ig-DgXrU29xequ-6",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DgXrU29xequ-6.webp",
+    "videoUrl": "https://www.instagram.com/reel/DgXrU29xequ/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Delay Slant",
+        "description": "Three routes pull the defense away, and Z starts late into the space they leave. In the video from 1:33. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Works against an aggressive defense and a blitz.",
+          "Z: counts \"one, two\", then a slant across the middle (1).",
+          "Y: go, pulls the safety deep (2).",
+          "C: bends to the right. X: slant at 5 yards."
+        ]
+      },
+      "uk": {
+        "name": "Delay Slant",
+        "description": "Три маршрути відтягують захист, а Z стартує із затримкою у вільне місце. У відео з 1:33. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Працює проти агресивного захисту та бліцу.",
+          "Z: рахує «раз, два» і біжить слент через центр (1).",
+          "Y: прямо вглиб, відтягує сейфті (2).",
+          "C: дугою праворуч. X: слент на 5 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:15:00.000Z"
+  },
+  {
+    "id": "ig-DfsPjOeKvJd-2",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DfsPjOeKvJd-2.webp",
+    "videoUrl": "https://www.instagram.com/reel/DfsPjOeKvJd/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "High-Low Whip",
+        "description": "The center whips under a post and a deep hook: a short-yardage play with a deep answer. In the video from 0:40. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Read: the middle defender.",
+          "C: 4 yards, a step to the left, then right (1).",
+          "Z: post behind that defender (2).",
+          "Y: hook at 13 yards (3).",
+          "X: hook at 6 yards, then go."
+        ]
+      },
+      "uk": {
+        "name": "High-Low Whip",
+        "description": "Центр робить віп під постом і глибоким хуком: плей на короткий дистанс, який має й глибоку відповідь. У відео з 0:40. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Читання: середній захисник.",
+          "C: 4 ярди, крок ліворуч, потім праворуч (1).",
+          "Z: пост за спину цього захисника (2).",
+          "Y: хук на 13 ярдах (3).",
+          "X: хук на 6 ярдах, потім углиб."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:14:00.000Z"
+  },
+  {
+    "id": "ig-De18AJvxqHu",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/De18AJvxqHu.webp",
+    "videoUrl": "https://www.instagram.com/reel/De18AJvxqHu/",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Option Corner",
+        "description": "It looks like a run to the right, but X takes the ball the other way and throws deep to Z. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Y and QB: sell the run to the right (1).",
+          "X: motion, takes the ball behind the QB and goes left (2).",
+          "Z: up, then deep across the whole field (3).",
+          "C: left at 5 yards, then back to the right.",
+          "X throws from behind the line; if Z is covered, X runs."
+        ]
+      },
+      "uk": {
+        "name": "Option Corner",
+        "description": "Виглядає як біг праворуч, але X забирає м’яч у зворотний бік і кидає вглиб на Z. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Y і QB: показують біг праворуч (1).",
+          "X: моушн, бере м’яч за спиною квотербека і біжить ліворуч (2).",
+          "Z: угору, потім углиб через усе поле (3).",
+          "C: ліворуч на 5 ярдах, потім назад праворуч.",
+          "X кидає з-за лінії; якщо Z закритий, біжить сам."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:13:00.000Z"
+  },
+  {
+    "id": "ig-DeNnBzIKXOp-5",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DeNnBzIKXOp-5.webp",
+    "videoUrl": "https://www.instagram.com/reel/DeNnBzIKXOp/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Canada U15: Motion and Return Rollout",
+        "description": "Z goes in motion to the left, then comes back across the field while the QB rolls right. In the video from 0:32. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Good when the defense does not rush: the QB has time.",
+          "Z: motion left, loops up and crosses to the right at 6 yards (1).",
+          "Y: corner to the right (2).",
+          "C: up, then deep to the left. X: slant and a short stop.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "Канада U15: Motion and Return Rollout",
+        "description": "Z іде в моушн ліворуч, а потім повертається через усе поле, поки квотербек викочується праворуч. У відео з 0:32. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Добре, коли захист не рашить: у квотербека є час.",
+          "Z: моушн ліворуч, дугою вгору і через поле праворуч на 6 ярдах (1).",
+          "Y: корнер праворуч (2).",
+          "C: угору, потім углиб ліворуч. X: слент і коротка зупинка.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:12:00.000Z"
+  },
+  {
+    "id": "ig-DeInvOKKOK1-1",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DeInvOKKOK1-1.webp",
+    "videoUrl": "https://www.instagram.com/reel/DeInvOKKOK1/",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Canada U15: Trips Wheel",
+        "description": "Z pulls the corner inside, and X wheels up the empty sideline. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Read: the right corner.",
+          "Z: post inside (3).",
+          "X: out to the sideline and up (1).",
+          "Y: short to the right flat (2).",
+          "C: 5 yards, then deep to the left."
+        ]
+      },
+      "uk": {
+        "name": "Канада U15: Trips Wheel",
+        "description": "Z забирає корнера всередину, а X вилітає вгору вздовж вільної бічної. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Читання: правий корнер.",
+          "Z: пост усередину (3).",
+          "X: до бічної і вгору (1).",
+          "Y: коротко у флет праворуч (2).",
+          "C: 5 ярдів, потім углиб ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:11:00.000Z"
+  },
+  {
+    "id": "ig-DeInvOKKOK1-2",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DeInvOKKOK1-2.webp",
+    "videoUrl": "https://www.instagram.com/reel/DeInvOKKOK1/",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Canada U15: Bunch Cross",
+        "description": "Two receivers cross deep out of the bunch, and Y runs underneath into the open right side. In the video from 0:10. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Y: under the crossing routes and right at 5 yards (1).",
+          "C: short to the left (2).",
+          "X and Z: cross and go deep.",
+          "After the catch turn upfield at once.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Канада U15: Bunch Cross",
+        "description": "Двоє перехрещуються вглиб із банчу, а Y низом виходить на вільний правий бік. У відео з 0:10. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Y: під перехрещеними маршрутами і праворуч на 5 ярдах (1).",
+          "C: коротко ліворуч (2).",
+          "X і Z: перехрещуються і біжать углиб.",
+          "Після ловлі одразу повертайте вгору.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:10:00.000Z"
+  },
+  {
+    "id": "ig-DeInvOKKOK1-3",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DeInvOKKOK1-3.webp",
+    "videoUrl": "https://www.instagram.com/reel/DeInvOKKOK1/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Canada U15: Whip and Post",
+        "description": "An extra point from the 5: Y whips out, the defender follows, and Z is open behind him. In the video from 0:28. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Read: the defender between Y and Z.",
+          "He goes with Y: throw to Z on the post (1).",
+          "He stays with Z: throw to Y on the whip (2).",
+          "X: the same whip on the left (3).",
+          "C: post to the left."
+        ]
+      },
+      "uk": {
+        "name": "Канада U15: Whip and Post",
+        "description": "Екстрапоінт із 5 ярдів: Y робить віп назовні, захисник іде за ним, а Z відкривається в нього за спиною. У відео з 0:28. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Читання: захисник між Y та Z.",
+          "Пішов за Y: пас на пост Z (1).",
+          "Лишився із Z: пас на віп Y (2).",
+          "X: такий самий віп ліворуч (3).",
+          "C: пост ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:09:00.000Z"
+  },
+  {
+    "id": "ig-DeLOQ6kqlB3-2",
+    "category": "trick_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DeLOQ6kqlB3-2.webp",
+    "videoUrl": "https://www.instagram.com/reel/DeLOQ6kqlB3/",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Mexico U15: Backfield Swing",
+        "description": "The fastest player steps back behind the line, takes the pass there and runs up the empty sideline. In the video from 0:14. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "X: back and to the left, facing the QB (1).",
+          "QB: a backward pass. A dropped one is a dead ball where it lands.",
+          "X: up the sideline at full speed (2).",
+          "Y: seam to the right. C: hitch. Z: right flat.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Мексика U15: Backfield Swing",
+        "description": "Найшвидший гравець відходить за лінію, отримує там пас і біжить угору вздовж вільної бічної. У відео з 0:14. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "X: назад і ліворуч, обличчям до квотербека (1).",
+          "QB: пас назад. Якщо м’яч упав, розіграш закінчено в тому місці.",
+          "X: угору вздовж бічної на повній швидкості (2).",
+          "Y: углиб із відходом праворуч. C: хітч. Z: флет праворуч.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:08:00.000Z"
+  },
+  {
+    "id": "ig-DeDFyrXKiAc-4",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DeDFyrXKiAc-4.webp",
+    "videoUrl": "https://www.instagram.com/reel/DeDFyrXKiAc/",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Canada U15: Trips Deep Bend",
+        "description": "Three receivers go deep from the left and two of them bend across the only safety. In the video from 0:31. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Read: the safety. Throw to the one he leaves.",
+          "Z: deep, bends to the middle (1).",
+          "Y: deep, bends to the right (2).",
+          "C: drag to the left at 5 yards, the safe throw (3).",
+          "X: go along the left sideline."
+        ]
+      },
+      "uk": {
+        "name": "Канада U15: Trips Deep Bend",
+        "description": "Троє біжать углиб зліва, і двоє з них загинають маршрути повз єдиного сейфті. У відео з 0:31. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Читання: сейфті. Пас тому, кого він лишив.",
+          "Z: углиб, загинає в центр (1).",
+          "Y: углиб, загинає праворуч (2).",
+          "C: драг ліворуч на 5 ярдах, безпечний пас (3).",
+          "X: прямо вздовж лівої бічної."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:07:00.000Z"
+  },
+  {
+    "id": "ig-DcrqTmrq3xl-2",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DcrqTmrq3xl-2.webp",
+    "videoUrl": "https://www.instagram.com/reel/DcrqTmrq3xl/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Slant Outs",
+        "description": "Outside receivers slant in, inside ones break out: every side gets a short and a medium throw. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Choose one side before the snap.",
+          "X and Z: slants to 6 yards (1).",
+          "Y and C: outs at 10 yards (2).",
+          "The defender drops back: throw the slant. He steps up: throw the out."
+        ]
+      },
+      "uk": {
+        "name": "Slant Outs",
+        "description": "Крайні біжать сленти всередину, внутрішні — аути: з кожного боку є короткий і середній пас. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Оберіть один бік до снепу.",
+          "X і Z: сленти до 6 ярдів (1).",
+          "Y і C: аути на 10 ярдах (2).",
+          "Захисник відходить: пас на слент. Виходить уперед: пас на аут."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:06:00.000Z"
+  },
+  {
+    "id": "ig-DaHCMi8qBtn",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DaHCMi8qBtn.webp",
+    "videoUrl": "https://www.instagram.com/reel/DaHCMi8qBtn/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "USA: Inside Switch",
+        "description": "C and Y swap sides on deep corners, and the QB picks the throw by how the defenders stand. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Before the snap: is the defender inside or outside the receiver?",
+          "He is inside of X: throw the out at 10 yards (1).",
+          "He gives Z a big cushion: throw the hook (2).",
+          "C and Y: 8 yards up, then corners to the opposite sides (3)."
+        ]
+      },
+      "uk": {
+        "name": "США: Inside Switch",
+        "description": "C та Y міняються боками на глибоких корнерах, а квотербек обирає пас за тим, як стоять захисники. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "До снепу: захисник стоїть усередині чи зовні від ресивера?",
+          "Стоїть усередині від X: пас на аут на 10 ярдах (1).",
+          "Лишає Z багато місця: пас на хук (2).",
+          "C та Y: 8 ярдів угору, потім корнери в протилежні боки (3)."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:05:00.000Z"
+  },
+  {
+    "id": "ig-DZ1BzpaqdrP",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DZ1BzpaqdrP.webp",
+    "videoUrl": "https://www.instagram.com/reel/DZ1BzpaqdrP/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Double Hook and Go vs Cover 1",
+        "description": "Two hook-and-go routes on the outside: one deep safety cannot help both. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Read: the deep safety. Throw to the side he leaves (1).",
+          "X and Z: hook at 7 yards, look at the QB, then go.",
+          "Y: left at 7 yards (2). C: right at 4 yards (3).",
+          "The outside defenders do not bite: throw underneath."
+        ]
+      },
+      "uk": {
+        "name": "Double Hook and Go vs Cover 1",
+        "description": "Два маршрути hook and go по краях: єдиний глибокий сейфті не допоможе обом. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Читання: глибокий сейфті. Пас у той бік, який він лишив (1).",
+          "X і Z: хук на 7 ярдах, погляд на квотербека, потім углиб.",
+          "Y: ліворуч на 7 ярдах (2). C: праворуч на 4 ярдах (3).",
+          "Крайні захисники не купилися: пас під них."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:04:00.000Z"
+  },
+  {
+    "id": "ig-DZljGfvqfQ6",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/instagram/DZljGfvqfQ6.webp",
+    "videoUrl": "https://www.instagram.com/reel/DZljGfvqfQ6/",
+    "personnel": "5v5",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Motion Flood with Whip",
+        "description": "Motion overloads the right side, and the best receiver is left alone on the left with a whip. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "A defender follows Y: man coverage, throw to X (1).",
+          "Nobody follows: zone, read the right side (2, 3).",
+          "X: 5 yards, step inside, then back out (1).",
+          "Z: go (3). Y: out at 7 yards (2). C: out at 3-4 yards.",
+          "A good call on 3rd and 5."
+        ]
+      },
+      "uk": {
+        "name": "Motion Flood with Whip",
+        "description": "Моушн перевантажує правий бік, а найкращий ресивер лишається сам ліворуч і біжить віп. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Захисник біжить за Y: персональний захист, пас на X (1).",
+          "Ніхто не біжить: зона, читайте правий бік (2, 3).",
+          "X: 5 ярдів, крок усередину, потім назовні (1).",
+          "Z: углиб (3). Y: аут на 7 ярдах (2). C: праворуч на 3–4 ярдах.",
+          "Добре підходить для 3-го дауну і 5 ярдів."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:03:00.000Z"
+  },
+  {
+    "id": "ig-DZT8IHFObwg",
+    "category": "run_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DZT8IHFObwg.webp",
+    "videoUrl": "https://www.instagram.com/reel/DZT8IHFObwg/",
+    "personnel": "5v5",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Motion Pitch",
+        "description": "A play for rain and a wet ball: both receivers move in, and Y takes a short pitch on the free edge. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "X and Z: move in and stand still for a second.",
+          "Y: then goes in motion to the right.",
+          "QB: a short backward pitch right after the snap (1).",
+          "X, C, Z: run their routes away from the ball, no blocking.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Motion Pitch",
+        "description": "Плей для дощу й мокрого м’яча: обидва ресивери зміщуються всередину, а Y отримує короткий пітч на вільному краю. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "X і Z: зміщуються всередину й на секунду завмирають.",
+          "Y: лише потім іде в моушн праворуч.",
+          "QB: короткий пітч назад одразу після снепу (1).",
+          "X, C, Z: біжать маршрути геть від м’яча, без блоків.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:02:00.000Z"
+  },
+  {
+    "id": "ig-DY19DeCDSnw",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DY19DeCDSnw.webp",
+    "videoUrl": "https://www.instagram.com/reel/DY19DeCDSnw/",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Red Zone Monster",
+        "description": "Motion shows the coverage before the snap: short outs beat man, deep routes beat zone. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "X: motion from the left toward the center.",
+          "A defender follows X: man, throw the quick outs (1, 2).",
+          "Nobody follows: zone, read the safety.",
+          "C pulls the safety to the left, Z comes in behind him (3)."
+        ]
+      },
+      "uk": {
+        "name": "Red Zone Monster",
+        "description": "Моушн показує захист ще до снепу: короткі аути б’ють персональний захист, глибокі маршрути — зону. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "X: моушн зліва до центру.",
+          "Захисник біжить за X: персональний, пас на швидкі аути (1, 2).",
+          "Ніхто не біжить: зона, читайте сейфті.",
+          "C тягне сейфті ліворуч, Z заходить на його місце (3)."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:01:00.000Z"
+  },
+  {
+    "id": "ig-DYxfsOfK1v8",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/instagram/DYxfsOfK1v8.webp",
+    "videoUrl": "https://www.instagram.com/reel/DYxfsOfK1v8/",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Trips Left vs Cover 1",
+        "description": "Three receivers on the left pull the only safety, and the center is alone on the right. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Read in order from left to right.",
+          "X: go (1). Z: deep, bends to the middle (2).",
+          "The safety takes one of them: throw to the other.",
+          "C: right at 4 yards (3).",
+          "Y: stays behind the line for the easy pass (4)."
+        ]
+      },
+      "uk": {
+        "name": "Trips Left vs Cover 1",
+        "description": "Троє ліворуч забирають єдиного сейфті, а центр лишається сам праворуч. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Читайте по черзі зліва направо.",
+          "X: углиб (1). Z: углиб, загинає в центр (2).",
+          "Сейфті бере одного: пас іншому.",
+          "C: праворуч на 4 ярдах (3).",
+          "Y: лишається за лінією для легкого пасу (4)."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T16:00:00.000Z"
+  },
+  {
+    "id": "ig-DYvT0kAFRRg",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/instagram/DYvT0kAFRRg.webp",
+    "videoUrl": "https://www.instagram.com/reel/DYvT0kAFRRg/",
+    "personnel": "5v5",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Red Zone: Motion and Leak",
+        "description": "Motion drags the defense to the left, and the running back slips out to the right. Video and idea: @flag.footballcoach.",
+        "keyPoints": [
+          "Z: motion from the right to the left, then out at 6 yards (1).",
+          "X: up, then out in the end zone.",
+          "C: deep to the right, takes the defender with him (2).",
+          "Y: waits a moment, then runs to the right flat (3).",
+          "Man: look at Y. Zone: look at C behind the defenders."
+        ]
+      },
+      "uk": {
+        "name": "Red Zone: Motion and Leak",
+        "description": "Моушн тягне захист ліворуч, а бігун прослизає праворуч. Відео та ідея: @flag.footballcoach.",
+        "keyPoints": [
+          "Z: моушн справа наліво, потім аут на 6 ярдах (1).",
+          "X: угору, потім аут у заліковій.",
+          "C: углиб праворуч, забирає захисника із собою (2).",
+          "Y: чекає мить, потім біжить у флет праворуч (3).",
+          "Персональний: дивіться на Y. Зона: на C за спинами захисників."
+        ]
+      }
+    },
+    "createdAt": "2026-12-31T15:59:00.000Z"
   }
 ]
