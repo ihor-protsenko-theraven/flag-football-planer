@@ -1,15 +1,18 @@
+import { FIREBASE_AUTH } from '../../../core/config/firebase.config';
+import { AuthService } from '../../../core/auth/auth.service';
 import {Component, inject, signal} from '@angular/core';
 import {CommonModule} from '@angular/common';
 import {FormsModule} from '@angular/forms';
-import {ActivatedRoute, Router} from '@angular/router';
-import {Auth, signInWithEmailAndPassword} from '@angular/fire/auth';
+import {ActivatedRoute, Router, RouterLink} from '@angular/router';
+import {signInWithEmailAndPassword, signOut} from 'firebase/auth';
 import {TranslateModule, TranslateService} from '@ngx-translate/core';
 import {ToastService} from '../../../services/toast.service';
+import { APP_ROUTES } from '../../../core/constants/routes';
 
 @Component({
   selector: 'app-admin-login',
   standalone: true,
-  imports: [CommonModule, FormsModule, TranslateModule],
+  imports: [CommonModule, FormsModule, RouterLink, TranslateModule],
   template: `
     <div class="min-h-screen bg-slate-50 dark:bg-slate-950 flex flex-col justify-center py-12 sm:px-6 lg:px-8">
       <div class="sm:mx-auto sm:w-full sm:max-w-md">
@@ -57,13 +60,19 @@ import {ToastService} from '../../../services/toast.service';
               </button>
             </div>
           </form>
+          <a [routerLink]="APP_ROUTES.LOGIN" queryParamsHandling="preserve"
+             class="block mt-6 text-center text-sm font-bold text-green-700 dark:text-green-400 hover:underline">
+            {{ 'LOGIN.GOOGLE' | translate }}
+          </a>
         </div>
       </div>
     </div>
   `
 })
 export class AdminLoginComponent {
-  private auth = inject(Auth);
+  protected readonly APP_ROUTES = APP_ROUTES;
+  private auth = inject(FIREBASE_AUTH);
+  private authService = inject(AuthService);
   private router = inject(Router);
   private route = inject(ActivatedRoute);
   private toast = inject(ToastService);
@@ -75,17 +84,24 @@ export class AdminLoginComponent {
 
   async onSubmit(event: Event) {
     event.preventDefault();
-    if (!this.email || !this.password) return;
+    if (this.isLoading() || !this.email || !this.password) return;
 
     this.isLoading.set(true);
     try {
-      await signInWithEmailAndPassword(this.auth, this.email, this.password);
+      const credential = await signInWithEmailAndPassword(this.auth, this.email, this.password);
+      if (!(await this.authService.isAdmin(credential.user))) {
+        await signOut(this.auth);
+        this.toast.error(this.translate.instant('ADMIN_LOGIN.FORBIDDEN'));
+        return;
+      }
 
       this.toast.success(this.translate.instant('ADMIN_LOGIN.SUCCESS'));
 
-      const returnUrl = this.route.snapshot.queryParams['returnUrl'] || '/admin/editor';
+      const requestedUrl: unknown = this.route.snapshot.queryParams['returnUrl'];
+      const returnUrl = typeof requestedUrl === 'string' && requestedUrl.startsWith('/') && !requestedUrl.startsWith('//')
+        ? requestedUrl : APP_ROUTES.ADMIN.DASHBOARD;
       this.router.navigateByUrl(returnUrl);
-    } catch (error: any) {
+    } catch (error: unknown) {
       console.error('Login Error:', error);
 
       this.toast.error(this.translate.instant('ADMIN_LOGIN.ERROR'));

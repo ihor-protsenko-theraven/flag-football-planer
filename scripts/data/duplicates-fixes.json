@@ -1,0 +1,45 @@
+[
+  {
+    "collection": "plays",
+    "id": "ig-Dhg5xMgDbMx",
+    "field": "translations.en.keyPoints",
+    "before": [
+      "RB: takes the hand-off and runs straight ahead.",
+      "X and Z: run deep on the outside and take defenders away.",
+      "C: short step to the left, out of the lane.",
+      "Call it when the defense backs off to stop the pass."
+    ],
+    "after": [
+      "RB: takes the hand-off and runs straight ahead.",
+      "X and Z: run deep on the outside and take defenders away.",
+      "C: short step to the left, out of the lane.",
+      "Call it when the defense backs off to stop the pass.",
+      "Do not call it when the ball is snapped on or inside the 5: a forward pass is required there."
+    ]
+  },
+  {
+    "collection": "plays",
+    "id": "ig-Dhg5xMgDbMx",
+    "field": "translations.uk.keyPoints",
+    "before": [
+      "RB: бере м’яч у руки й біжить прямо.",
+      "X і Z: біжать углиб по краях і відводять захисників.",
+      "C: короткий вихід ліворуч, звільняє коридор.",
+      "Викликайте, коли захист відійшов углиб проти пасу."
+    ],
+    "after": [
+      "RB: бере м’яч у руки й біжить прямо.",
+      "X і Z: біжать углиб по краях і відводять захисників.",
+      "C: короткий вихід ліворуч, звільняє коридор.",
+      "Викликайте, коли захист відійшов углиб проти пасу.",
+      "Не грайте, коли снеп на 5 ярдах або ближче до залікової: там потрібен пас."
+    ]
+  },
+  {
+    "collection": "drills",
+    "id": "drill_093",
+    "field": "imageUrl",
+    "before": "assets/images/drills_images_preview/drill_093.jpg",
+    "after": "assets/images/drills_images_preview/drill_027.jpg"
+  }
+]

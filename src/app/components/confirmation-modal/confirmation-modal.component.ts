@@ -1,6 +1,7 @@
-import {Component, HostListener, inject, OnInit, signal} from '@angular/core';
+import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import {Component, HostListener, inject, OnInit, signal, DestroyRef} from '@angular/core';
 import {CommonModule} from '@angular/common';
-import {TranslateModule, TranslateService} from '@ngx-translate/core';
+import {TranslateModule} from '@ngx-translate/core';
 import {ConfirmationService} from '../../services/confirmation.service';
 import {ConfirmData} from '../../models/confirm-data.interface';
 
@@ -51,13 +52,13 @@ import {ConfirmData} from '../../models/confirm-data.interface';
               (click)="onCancel()"
               class="px-5 py-2.5 rounded-xl font-medium text-slate-600 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 hover:text-slate-900 dark:hover:text-slate-200 transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-slate-400/50"
             >
-              {{ confirmData()?.cancelText || ('CONFIRMATION.CANCEL' | translate) }}
+              {{ confirmData()?.cancelText || ('COMMON.CANCEL' | translate) }}
             </button>
             <button
               (click)="onConfirm()"
               [class]="getConfirmButtonClass()"
             >
-              {{ confirmData()?.confirmText || ('CONFIRMATION.CONFIRM' | translate) }}
+              {{ confirmData()?.confirmText || ('COMMON.CONFIRM' | translate) }}
             </button>
           </div>
         </div>
@@ -80,8 +81,8 @@ import {ConfirmData} from '../../models/confirm-data.interface';
   `]
 })
 export class ConfirmationModalComponent implements OnInit {
+  private readonly destroyRef = inject(DestroyRef);
   private readonly confirmationService = inject(ConfirmationService);
-  private readonly translate = inject(TranslateService);
 
   isVisible = signal(false);
   confirmData = signal<ConfirmData | null>(null);
@@ -90,7 +91,7 @@ export class ConfirmationModalComponent implements OnInit {
   private lastFocusedElement: HTMLElement | null = null;
 
   ngOnInit(): void {
-    this.confirmationService.isVisible$.subscribe(isVisible => {
+    this.confirmationService.isVisible$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(isVisible => {
       this.isVisible.set(isVisible);
       if (isVisible) {
         this.lastFocusedElement = document.activeElement as HTMLElement;
@@ -100,7 +101,7 @@ export class ConfirmationModalComponent implements OnInit {
       }
     });
 
-    this.confirmationService.confirmData$.subscribe(data => {
+    this.confirmationService.confirmData$.pipe(takeUntilDestroyed(this.destroyRef)).subscribe(data => {
       this.confirmData.set(data);
     });
   }

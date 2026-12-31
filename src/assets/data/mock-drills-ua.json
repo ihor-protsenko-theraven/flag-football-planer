@@ -6,7 +6,7 @@
     "duration": 8,
     "category": "passing",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_001.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_001.webp",
     "instructions": [
       "Розділіть гравців на пари.",
       "Гравці стають обличчям один до одного на відстані 5-10 ярдів.",
@@ -30,7 +30,7 @@
     "duration": 12,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_002.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_002.webp",
     "instructions": [
       "Розмітьте 4 зони квадратами (Flat/Hook).",
       "Призначте захисника в кожну зону.",
@@ -55,7 +55,7 @@
     "duration": 15,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_003.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_003.webp",
     "instructions": [
       "Встановіть конуси для позначення точок кату (break points).",
       "Гравці по черзі біжать заданий маршрут (наприклад, Slant).",
@@ -79,7 +79,7 @@
     "duration": 10,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_004.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_004.webp",
     "instructions": [
       "Розкладіть драбину на рівній поверхні.",
       "Виконуйте дріли: «одна нога в клітинку», «Icky Shuffle», «бічні кроки».",
@@ -103,7 +103,7 @@
     "duration": 5,
     "category": "warmup",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_005.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_005.webp",
     "instructions": [
       "Вишикуйте команду в лінії на енд-зоні.",
       "Позначте дистанцію 20 ярдів.",
@@ -126,7 +126,7 @@
     "duration": 15,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_006.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_006.webp",
     "instructions": [
       "Один ресивер проти одного дефенсів-бека (DB).",
       "Ресивер має право вибрати будь-який маршрут.",
@@ -150,7 +150,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_007.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_007.webp",
     "instructions": [
       "Встановіть м'яч на лінії 10 ярдів до енд-зони.",
       "Напад має 4 дауни, щоб занести тачдаун.",
@@ -175,7 +175,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_008.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_008.webp",
     "instructions": [
       "Гравці шикуються на старті.",
       "За свитком — спринт на 40 ярдів на максимум.",
@@ -199,7 +199,7 @@
     "duration": 10,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_009.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_009.webp",
     "instructions": [
       "Таймер на 2 хвилини. Напад програє.",
       "М'яч на власній лінії 20 ярдів. Один тайм-аут.",
@@ -224,7 +224,7 @@
     "duration": 10,
     "category": "flag_pulling",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_010.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_010.webp",
     "instructions": [
       "Раннер біжить на 50% швидкості повз захисника.",
       "Захисник скорочує дистанцію, робить «Брейк-даун» (дрібні кроки).",
@@ -248,7 +248,7 @@
     "duration": 12,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_011.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_011.webp",
     "instructions": [
       "Два ресивери з протилежних сторін біжать назустріч (Drag або Shallow Cross).",
       "Один біжить глибше (на 7 ярдів), інший мілкіше (на 5 ярдів).",
@@ -272,7 +272,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_012.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_012.webp",
     "instructions": [
       "Розставте конуси змійкою або літерою «M».",
       "Гравець оббігає конуси, «топить стегна» (Sinking hips) на поворотах.",
@@ -295,7 +295,7 @@
     "duration": 15,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_013.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_013.webp",
     "instructions": [
       "Призначте бліцера (Рашера) з 7 ярдів.",
       "За сигналом снепу рашер стартує на QB.",
@@ -319,7 +319,7 @@
     "duration": 10,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_014.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_014.webp",
     "instructions": [
       "QB робить памп-фейк (імітацію довгого пасу), захист відступає.",
       "Ресивер 1 робить крок назад за лінію скрімміджу.",
@@ -343,7 +343,7 @@
     "duration": 7,
     "category": "warmup",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_015.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_015.webp",
     "instructions": [
       "Усі гравці утворюють коло або лінії.",
       "Капітан показує вправу, рахує до 10.",
@@ -366,7 +366,7 @@
     "duration": 15,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_016.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_016.webp",
     "instructions": [
       "Встановіть захисника (або конус) на шляху ресивера.",
       "Ресивер біжить вертикально.",
@@ -391,7 +391,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_017.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_017.webp",
     "instructions": [
       "М'яч на 5-ярдовій лінії.",
       "Захист грає персонально (Man) або щільну зону.",
@@ -416,7 +416,7 @@
     "duration": 6,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_018.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_018.webp",
     "instructions": [
       "3 конуси в лінію на відстані 5 ярдів один від одного.",
       "Старт біля центрального конуса.",
@@ -441,7 +441,7 @@
     "duration": 12,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_019.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_019.webp",
     "instructions": [
       "QB і RB відпрацьовують механіку вкладки.",
       "QB простягає м'яч у «кишеню» RB, але забирає його в останню мить.",
@@ -465,7 +465,7 @@
     "duration": 5,
     "category": "warmup",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_020.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_020.webp",
     "instructions": [
       "Команда біжить підтюпцем (Jogging) навколо поля.",
       "Перехід на крок.",
@@ -488,7 +488,7 @@
     "duration": 8,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_021.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_021.webp",
     "instructions": [
       "Центри стають у лінію, QB за ними на 5 ярдів.",
       "Широка стійка, голова піднята (дивіться на захист).",
@@ -512,7 +512,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_022.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_022.webp",
     "instructions": [
       "DB починає в низькій стійці.",
       "За командою тренера — швидкий бекпедал.",
@@ -535,7 +535,7 @@
     "duration": 12,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_023.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_023.webp",
     "instructions": [
       "Ресивер біжить уздовж лінії 20-30 ярдів.",
       "5-6 кидаючих стоять обабіч лінії.",
@@ -558,7 +558,7 @@
     "duration": 8,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_024.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_024.webp",
     "instructions": [
       "Група захисників у енд-зоні.",
       "Тренер кидає високий м'яч («свічку»).",
@@ -581,7 +581,7 @@
     "duration": 15,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_025.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_025.webp",
     "instructions": [
       "Розіграш починається як зазвичай.",
       "Тренер кричить «Scramble!».",
@@ -605,7 +605,7 @@
     "duration": 10,
     "category": "defense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_026.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_026.webp",
     "instructions": [
       "Конус на бровці (старт раннера) і в центрі (старт захисника).",
       "Раннер стартує по прямій уздовж бровки.",
@@ -630,7 +630,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_027.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_027.webp",
     "instructions": [
       "Коридор шириною 5 ярдів.",
       "Гравець атаки рухається зигзагами.",
@@ -654,7 +654,7 @@
     "duration": 12,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_028.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_028.webp",
     "instructions": [
       "Ресивер біжить короткий маршрут (наприклад, Hitch на 5 ярдів).",
       "Активно показує зупинку (знижує стегна, озирається).",
@@ -678,7 +678,7 @@
     "duration": 6,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_029.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_029.webp",
     "instructions": [
       "QB і RB стають у позицію.",
       "RB біжить повз QB, формуючи «кишеню» для м'яча (лікоть вгору, долоня вгору).",
@@ -701,7 +701,7 @@
     "duration": 15,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_030.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_030.webp",
     "instructions": [
       "Два захисники відповідають за свої зони.",
       "Два ресивери роблять Кросс (Mesh concept).",
@@ -725,7 +725,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_031.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_031.webp",
     "instructions": [
       "Захисник стає навпроти ресивера (1 ярд).",
       "Ресивер намагається зробити реліз вліво або вправо.",
@@ -748,7 +748,7 @@
     "duration": 12,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_032.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_032.webp",
     "instructions": [
       "Тренер дає сигнал про бліц.",
       "Під час снепу захисник біжить на QB.",
@@ -772,7 +772,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_033.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_033.webp",
     "instructions": [
       "Гравці біжать на місці (High knees).",
       "Тренер піднімає кольоровий конус.",
@@ -795,7 +795,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_034.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_034.webp",
     "instructions": [
       "Ресивер 1 біжить короткий Slant.",
       "Ресивер 2 біжить Out або Flat прямо за спиною (впритул) до Ресивера 1.",
@@ -819,7 +819,7 @@
     "duration": 10,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_035.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_035.webp",
     "instructions": [
       "Ситуація: 4-й даун, 5 ярдів до першого дауна (First down).",
       "Захист змінює шикування.",
@@ -843,7 +843,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_036.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_036.webp",
     "instructions": [
       "Ресивер стартує на 2 ярди попереду захисника.",
       "Захисник біжить у «задній кишені» (Hip pocket) ресивера.",
@@ -867,7 +867,7 @@
     "duration": 10,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_037.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_037.webp",
     "instructions": [
       "Ресивер біжить Out-маршрут до бровки.",
       "QB кидає м'яч так, щоб ресивер тягнувся за ним.",
@@ -891,7 +891,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_038.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_038.webp",
     "instructions": [
       "Гравці стають у стійку.",
       "Тренер тримає м'яч. Рух м'яча = старт.",
@@ -914,7 +914,7 @@
     "duration": 15,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_039.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_039.webp",
     "instructions": [
       "Команда виконує розіграш.",
       "Всі миттєво біжать назад на лінію скрімміджу.",
@@ -938,7 +938,7 @@
     "duration": 10,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_040.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_040.webp",
     "instructions": [
       "Ресивер біжить Fade у кут енд-зони.",
       "QB кидає високий навісний пас.",
@@ -962,7 +962,7 @@
     "duration": 12,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_041.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_041.webp",
     "instructions": [
       "Раннер намагається оббігти захисника по широкій дузі.",
       "Захисник рухається паралельно, тримаючи зовнішнє плече вільним.",
@@ -987,7 +987,7 @@
     "duration": 8,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_042.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_042.webp",
     "instructions": [
       "Два ряди гравців з м'якими падами або просто руками.",
       "Раннер пробігає крізь стрій (Gauntlet).",
@@ -1011,7 +1011,7 @@
     "duration": 12,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_043.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_043.webp",
     "instructions": [
       "QB робить дроп-бек.",
       "Тренер вказує напрямок ролл-ауту.",
@@ -1035,7 +1035,7 @@
     "duration": 10,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_044.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_044.webp",
     "instructions": [
       "Два рашери стоять поруч.",
       "Рашер 1 атакує під кутом в центр (Crasher).",
@@ -1058,7 +1058,7 @@
     "duration": 10,
     "category": "passing",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_045.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_045.webp",
     "instructions": [
       "Ресивер біжить прямо по лінії.",
       "QB кидає м'яч високо вперед.",
@@ -1081,7 +1081,7 @@
     "duration": 8,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_046.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_046.webp",
     "instructions": [
       "Поставте конус за 5 ярдів від старту.",
       "Ресивер біжить до конуса, розвертається і ловить пас.",
@@ -1105,7 +1105,7 @@
     "duration": 6,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_047.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_047.webp",
     "instructions": [
       "Використовуйте Reaction Ball.",
       "Гравець стоїть у захисній стійці.",
@@ -1128,7 +1128,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_048.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_048.webp",
     "instructions": [
       "Напад вишиковується, один гравець робить Моушен (перебігає на інший бік).",
       "Захисники повинні комунікувати («Motion!», «Adjust!»).",
@@ -1151,7 +1151,7 @@
     "duration": 12,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_049.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_049.webp",
     "instructions": [
       "Ресивер біжить по бровці, захисник трохи попереду (Over top).",
       "QB кидає м'яч не на хід, а трохи назад і до бровки.",
@@ -1174,7 +1174,7 @@
     "duration": 10,
     "category": "conditioning",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_050.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_050.webp",
     "instructions": [
       "Вся команда біжить колоною по периметру поля.",
       "За свитком останній гравець робить спринт і стає першим.",
@@ -1197,7 +1197,7 @@
     "duration": 10,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_051.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_051.webp",
     "instructions": [
       "QB тримає м'яч двома руками.",
       "Рухається через драбину, не дивлячись під ноги.",
@@ -1222,7 +1222,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_052.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_052.webp",
     "instructions": [
       "Встановіть 3 конуси буквою L (5 ярдів дистанція).",
       "Спринт 1->2, торкання лінії.",
@@ -1246,7 +1246,7 @@
     "duration": 15,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_053.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_053.webp",
     "instructions": [
       "Формація Shotgun. Ресивер біжить Slant.",
       "Визначте захисника для читання (Key defender).",
@@ -1270,7 +1270,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_054.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_054.webp",
     "instructions": [
       "Swim: Удар по руці, інша рука робить «гребок» зверху.",
       "Rip: Аперкот знизу вгору під руку блокувальника.",
@@ -1292,7 +1292,7 @@
     "duration": 10,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_055.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_055.webp",
     "instructions": [
       "Внутрішній ресивер робить дугу назад (Bubble).",
       "Зовнішні ресивери блокують захисників.",
@@ -1316,7 +1316,7 @@
     "duration": 12,
     "category": "defense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_056.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_056.webp",
     "instructions": [
       "Раннер має фору 5 ярдів.",
       "3-4 захисники стартують з різних точок.",
@@ -1341,7 +1341,7 @@
     "duration": 10,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_057.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_057.webp",
     "instructions": [
       "Ресивер спринтує 12 ярдів.",
       "«Топить стегна», зупиняється і повертається під кутом 45°.",
@@ -1365,7 +1365,7 @@
     "duration": 8,
     "category": "flag_pulling",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_058.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_058.webp",
     "instructions": [
       "Квадрат 10х10 ярдів.",
       "3 раннери з м'ячами, 2 захисники.",
@@ -1390,7 +1390,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_059.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_059.webp",
     "instructions": [
       "Ресивер починає Моушен паралельно лінії.",
       "QB отримує снеп і миттєво віддає м'яч.",
@@ -1414,7 +1414,7 @@
     "duration": 8,
     "category": "passing",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_060.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_060.webp",
     "instructions": [
       "Тренер навмисно кидає «рвані» м'ячі (Wobbly balls).",
       "Ресивер повинен адаптуватися і зловити м'яч.",
@@ -1436,7 +1436,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_061.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_061.webp",
     "instructions": [
       "Гравець стоїть перед тумбою.",
       "Стрибок на тумбу двома ногами.",
@@ -1460,7 +1460,7 @@
     "duration": 12,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_062.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_062.webp",
     "instructions": [
       "DB стає прямо перед носом ресивера (Press).",
       "Завдання: порушити маршрут на старті (Disrupt release) ногами і тілом.",
@@ -1484,7 +1484,7 @@
     "duration": 10,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_063.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_063.webp",
     "instructions": [
       "Ресивер ловить пас на 5 ярдів.",
       "Розвертається і біжить слалом між конусами.",
@@ -1509,7 +1509,7 @@
     "duration": 6,
     "category": "passing",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_064.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_064.webp",
     "instructions": [
       "Лінія ресиверів біля QB.",
       "Ресивер ляскає QB по м'ячу («Pat»), біжить прямо.",
@@ -1532,7 +1532,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_065.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_065.webp",
     "instructions": [
       "QB віддає м'яч RB, який біжить вправо.",
       "Ресивер з правого флангу біжить вліво (назустріч RB).",
@@ -1556,7 +1556,7 @@
     "duration": 10,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_066.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_066.webp",
     "instructions": [
       "Помічники тримають тент на висоті очей.",
       "Захисник стоїть за тентом, не бачачи QB.",
@@ -1581,7 +1581,7 @@
     "duration": 8,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_067.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_067.webp",
     "instructions": [
       "Ресивер біжить 10 ярдів.",
       "Втикає зовнішню ногу в землю під кутом.",
@@ -1605,7 +1605,7 @@
     "duration": 7,
     "category": "conditioning",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_068.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_068.webp",
     "instructions": [
       "Розставте 4 різнокольорові конуси квадратом.",
       "Гравець стоїть у центрі.",
@@ -1628,7 +1628,7 @@
     "duration": 15,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_069.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_069.webp",
     "instructions": [
       "Hook & Ladder: Ресивер ловить пас і миттєво робить пітч (відкидку) іншому гравцю, що біжить повз.",
       "Flea Flicker: RB отримує м'яч, розвертається і відкидає його назад QB для довгого пасу.",
@@ -1651,7 +1651,7 @@
     "duration": 8,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_070.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_070.webp",
     "instructions": [
       "Ресивер біжить назустріч QB.",
       "QB кидає м'яч на рівні гомілок.",
@@ -1674,7 +1674,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_071.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_071.webp",
     "instructions": [
       "Один захисник (Spy) стоїть за лінією скрімміджу.",
       "QB рухається в кишені вліво-вправо.",
@@ -1699,7 +1699,7 @@
     "duration": 10,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_072.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_072.webp",
     "instructions": [
       "Ресивер біжить 6 ярдів, різко зупиняється і повертається до QB.",
       "QB робить памп-фейк (імітацію кидка).",
@@ -1723,7 +1723,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_073.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_073.webp",
     "instructions": [
       "Прикріпіть біговий парашут до пояса.",
       "Спринт 20-30 ярдів з опором.",
@@ -1747,7 +1747,7 @@
     "duration": 10,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_074.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_074.webp",
     "instructions": [
       "Захисник стає за 7 ярдів.",
       "На снеп захисник біжить на повній швидкості.",
@@ -1771,7 +1771,7 @@
     "duration": 5,
     "category": "offense",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_075.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_075.webp",
     "instructions": [
       "Два ресивери ззаду для страховки.",
       "QB отримує снеп і негайно стає на одне коліно.",
@@ -1794,7 +1794,7 @@
     "duration": 15,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_076.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_076.webp",
     "instructions": [
       "Два сейфті на глибині 10-12 ярдів.",
       "Корнербеки на лінії, грають зону Flat.",
@@ -1819,7 +1819,7 @@
     "duration": 8,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_077.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_077.webp",
     "instructions": [
       "QB стає у стійку, RB позаду.",
       "QB робить вигляд, що замахується для пасу.",
@@ -1843,7 +1843,7 @@
     "duration": 10,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_078.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_078.webp",
     "instructions": [
       "Гравець біжить до захисника.",
       "Сповільнюється і виконує оберт на 360 градусів.",
@@ -1868,7 +1868,7 @@
     "duration": 12,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_079.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_079.webp",
     "instructions": [
       "Напад на лінії. Тренер показує захисту картку (наприклад, Бліц).",
       "QB бачить загрозу і кричить кодове слово («Blue! Blue!»).",
@@ -1893,7 +1893,7 @@
     "duration": 10,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_080.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_080.webp",
     "instructions": [
       "Сейфті у центрі поля, QB на лінії.",
       "Сейфті робить бекпедал.",
@@ -1917,7 +1917,7 @@
     "duration": 12,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_081.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_081.webp",
     "instructions": [
       "Внутрішній ресивер біжить Corner.",
       "Зовнішній ресивер біжить Post.",
@@ -1941,7 +1941,7 @@
     "duration": 8,
     "category": "offense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_082.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_082.webp",
     "instructions": [
       "Вузький коридор з конусів.",
       "Захисники по боках намагаються дотягнутися до прапорців.",
@@ -1966,7 +1966,7 @@
     "duration": 10,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_083.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_083.webp",
     "instructions": [
       "Квадрат 5х5 ярдів.",
       "Захисник намагається торкнутися цілі за спиною атакуючого.",
@@ -1989,7 +1989,7 @@
     "duration": 5,
     "category": "offense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_084.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_084.webp",
     "instructions": [
       "QB у Шотгані дає сигнал ногою або кивком.",
       "Центр дивиться на м'яч або ногу QB.",
@@ -2012,7 +2012,7 @@
     "duration": 10,
     "category": "defense",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_085.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_085.webp",
     "instructions": [
       "Тренер кидає м'яч захиснику.",
       "Захисник ловить і кричить «Oskie!» або «Go!».",
@@ -2036,7 +2036,7 @@
     "duration": 8,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_086.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_086.webp",
     "instructions": [
       "Ресивер біжить маршрут Fade або Post.",
       "Тренер кидає м'яч трохи вище, ніж зручно (Jump ball).",
@@ -2060,7 +2060,7 @@
     "duration": 10,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_087.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_087.webp",
     "instructions": [
       "3 сейфті стають дуже глибоко (20+ ярдів).",
       "LB прикривають середину, але ігнорують короткі маршрути.",
@@ -2084,7 +2084,7 @@
     "duration": 12,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_088.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_088.webp",
     "instructions": [
       "RB стартує паралельно лінії (Flat), потім різко повертає вгору (Up).",
       "QB робить дроп-бек і чекає моменту повороту.",
@@ -2108,7 +2108,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_089.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_089.webp",
     "instructions": [
       "Старт на чотирьох (коліна не торкаються землі).",
       "Повзти 10 ярдів.",
@@ -2131,7 +2131,7 @@
     "duration": 10,
     "category": "defense",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_090.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_090.webp",
     "instructions": [
       "Поставте блокувальника.",
       "Рашер робить фейк назовні.",
@@ -2155,7 +2155,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_091.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_091.webp",
     "instructions": [
       "Зовнішній ресивер робить крок назад для ловлі.",
       "Внутрішній ресивер (Slot) біжить до центру блокувати LB.",
@@ -2180,7 +2180,7 @@
     "duration": 15,
     "category": "warmup",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_092.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_092.webp",
     "instructions": [
       "Поле 40х20 ярдів.",
       "Гравець з м'ячем стоїть на місці (pivot foot only).",
@@ -2205,7 +2205,7 @@
     "duration": 8,
     "category": "defense",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_093.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_093.webp",
     "instructions": [
       "Коридор 5 ярдів.",
       "Атака рухається вліво-вправо шаффлом.",
@@ -2228,7 +2228,7 @@
     "duration": 15,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_094.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_094.webp",
     "instructions": [
       "Ресивер 1: Глибокий маршрут (Go/Fade).",
       "Ресивер 2: Середній маршрут (Out 10 ярдів).",
@@ -2252,7 +2252,7 @@
     "duration": 8,
     "category": "conditioning",
     "level": "beginner",
-    "imageUrl": "assets/images/drills_images_preview/drill_095.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_095.webp",
     "instructions": [
       "Виконуйте «2 ноги в клітинку».",
       "Потім «Icky Shuffle» (два всередину, один назовні).",
@@ -2275,7 +2275,7 @@
     "duration": 12,
     "category": "offense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_096.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_096.webp",
     "instructions": [
       "QB робить вкладку RB, який біжить до бровки.",
       "Ресивер імітує блок, потім біжить глибоко (Go).",
@@ -2299,7 +2299,7 @@
     "duration": 12,
     "category": "passing",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_097.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_097.webp",
     "instructions": [
       "Поставте захисників у зони.",
       "Ресивер біжить, знаходить порожнє місце і зупиняється (Sits down), розвертаючись до QB.",
@@ -2324,7 +2324,7 @@
     "duration": 10,
     "category": "passing",
     "level": "advanced",
-    "imageUrl": "assets/images/drills_images_preview/drill_098.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_098.webp",
     "instructions": [
       "Два ресивери з різних боків біжать назустріч.",
       "У точці перетину (Mesh point) проходять плече-в-плече, «збиваючи» персональних захисників.",
@@ -2347,7 +2347,7 @@
     "duration": 8,
     "category": "flag_pulling",
     "level": "all",
-    "imageUrl": "assets/images/drills_images_preview/drill_099.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_099.webp",
     "instructions": [
       "М'яч на 5 ярдах.",
       "Раннер атакує енд-зону.",
@@ -2372,7 +2372,7 @@
     "duration": 5,
     "category": "defense",
     "level": "intermediate",
-    "imageUrl": "assets/images/drills_images_preview/drill_100.jpg",
+    "imageUrl": "assets/images/drills_images_preview/drill_100.webp",
     "instructions": [
       "QB кидає високий пас у енд-зону.",
       "Ресивери стрибають групою (Jump ball).",

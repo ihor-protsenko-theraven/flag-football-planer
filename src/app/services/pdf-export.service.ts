@@ -1,22 +1,33 @@
+import { TranslateService } from '@ngx-translate/core';
 import { inject, Injectable } from '@angular/core';
-import pdfMake from 'pdfmake/build/pdfmake';
-import * as pdfFonts from 'pdfmake/build/vfs_fonts';
+
+
 import { TDocumentDefinitions, Content, StyleDictionary } from 'pdfmake/interfaces';
 
 import { Training } from '../models/training.model';
 import { Drill } from '../models/drill.model';
 import { PDF_THEME_CONFIG } from '../core/config/pdf-theme.config';
 
-// Initialize pdfMake with fonts
-(pdfMake as any).vfs = (pdfFonts as any).pdfMake?.vfs || (pdfFonts as any).default?.pdfMake?.vfs;
 
 @Injectable({
     providedIn: 'root'
 })
 export class PdfExportService {
+    private readonly translate = inject(TranslateService);
     private readonly config = inject(PDF_THEME_CONFIG);
 
-    exportTrainingToPDF(training: Training, drills: Drill[]): void {
+    async exportTrainingToPDF(training: Training, drills: Drill[]): Promise<void> {
+        const [{ default: pdfMake }, { default: fonts }] = await Promise.all([
+            import('pdfmake/build/pdfmake'), import('pdfmake/build/vfs_fonts')
+        ]);
+
+        // pdfmake 0.2 exports a filename-to-base64 map; its published types use an older shape.
+        const vfs: Record<string, string> = {};
+        for (const [name, content] of Object.entries(fonts)) {
+            if (typeof content === 'string') vfs[name] = content;
+        }
+        if (!Object.keys(vfs).length) throw new Error('PDF fonts could not be loaded');
+
         const drillMap = new Map(drills.map(d => [d.id, d]));
 
         const documentDefinition: TDocumentDefinitions = {
@@ -25,7 +36,7 @@ export class PdfExportService {
             content: [
                 // Header
                 {
-                    text: 'FLAG FOOTBALL TRAINING PLAN',
+                    text: this.translate.instant('PDF.TITLE'),
                     style: 'header',
                     alignment: 'center',
                     margin: this.config.margins.header
@@ -49,22 +60,22 @@ export class PdfExportService {
                         {
                             width: '*',
                             stack: [
-                                { text: 'Training Session', style: 'label' },
+                                { text: this.translate.instant('PDF.SESSION'), style: 'label' },
                                 { text: training.name, style: 'value' }
                             ]
                         },
                         {
                             width: '*',
                             stack: [
-                                { text: 'Date', style: 'label' },
-                                { text: this.formatDate(training.createdAt), style: 'value' }
+                                { text: this.translate.instant('PDF.DATE'), style: 'label' },
+                                { text: this.formatDate(training.scheduledDate ?? training.createdAt), style: 'value' }
                             ]
                         },
                         {
                             width: '*',
                             stack: [
-                                { text: 'Total Duration', style: 'label' },
-                                { text: `${training.totalDuration} minutes`, style: 'value', color: this.config.accentColor, bold: true }
+                                { text: this.translate.instant('PDF.DURATION'), style: 'label' },
+                                { text: `${training.totalDuration} ${this.translate.instant('PDF.MINUTES')}`, style: 'value', color: this.config.accentColor, bold: true }
                             ]
                         }
                     ],
@@ -73,7 +84,7 @@ export class PdfExportService {
 
                 // Drills Section
                 {
-                    text: 'DRILLS',
+                    text: this.translate.instant('PDF.DRILLS'),
                     style: 'sectionHeader',
                     margin: this.config.margins.sectionTitle
                 },
@@ -87,7 +98,7 @@ export class PdfExportService {
             }
         };
 
-        pdfMake.createPdf(documentDefinition).download(`${training.name.replace(/\s+/g, '_')}_Training_Plan.pdf`);
+        pdfMake.createPdf(documentDefinition, undefined, undefined, vfs).download(`${training.name.replace(/\s+/g, '_')}_Training_Plan.pdf`);
     }
 
     private getStyles(): StyleDictionary {
@@ -149,7 +160,7 @@ export class PdfExportService {
     private generateDrillsContent(training: Training, drillMap: Map<string, Drill>): Content[] {
         const content: Content[] = [];
 
-        training.drills
+        [...training.drills]
             .sort((a, b) => a.order - b.order)
             .forEach((trainingDrill, index) => {
                 const drill = drillMap.get(trainingDrill.drillId);
@@ -173,10 +184,10 @@ export class PdfExportService {
                                         { text: drill.name, style: 'drillName' },
                                         {
                                             text: [
-                                                { text: 'Category: ', bold: true },
-                                                { text: this.capitalize(drill.category) },
-                                                { text: ' | Level: ', bold: true },
-                                                { text: this.capitalize(drill.level) }
+                                                { text: this.translate.instant('PDF.CATEGORY') + ': ', bold: true },
+                                                { text: this.translate.instant('DRILL.CATEGORIES.' + drill.category.toUpperCase()) },
+                                                { text: ' | ' + this.translate.instant('PDF.LEVEL') + ': ', bold: true },
+                                                { text: this.translate.instant('DRILL.LEVELS.' + drill.level.toUpperCase()) }
                                             ],
                                             style: 'drillMeta'
                                         }
@@ -184,7 +195,7 @@ export class PdfExportService {
                                 },
                                 {
                                     width: 80,
-                                    text: `${trainingDrill.duration} min`,
+                                    text: `${trainingDrill.duration} ${this.translate.instant('PDF.MINUTES')}`,
                                     style: 'duration',
                                     alignment: 'right'
                                 }
@@ -199,7 +210,7 @@ export class PdfExportService {
 
                         // Notes (if any)
                         ...(trainingDrill.notes ? [{
-                            text: `📝 Notes: ${trainingDrill.notes}`,
+                            text: `${this.translate.instant('PDF.NOTES')}: ${trainingDrill.notes}`,
                             style: 'drillNotes'
                         }] : [])
                     ],
@@ -228,14 +239,11 @@ export class PdfExportService {
     }
 
     private formatDate(date: Date): string {
-        return new Intl.DateTimeFormat('en-US', {
+        return new Intl.DateTimeFormat(this.translate.currentLang === 'uk' ? 'uk-UA' : 'en-US', {
             year: 'numeric',
             month: 'long',
             day: 'numeric'
         }).format(new Date(date));
     }
 
-    private capitalize(str: string): string {
-        return str.charAt(0).toUpperCase() + str.slice(1);
-    }
 }

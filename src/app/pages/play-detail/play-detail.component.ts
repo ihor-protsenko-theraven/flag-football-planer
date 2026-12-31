@@ -1,0 +1,86 @@
+import { Component, effect, inject, input, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { ActivatedRoute, Router, RouterModule } from '@angular/router';
+import { TranslateModule } from '@ngx-translate/core';
+import { BehaviorSubject, catchError, combineLatest, of, Subject, switchMap, takeUntil } from 'rxjs';
+
+import { FirestorePlays } from '../../models/plays.model';
+import { LoadErrorComponent } from '../../components/load-error/load-error.component';
+import { VideoPlayerModalComponent } from '../../components/video-player-modal/video-player-modal.component';
+import { PlaysService } from '../../services/plays/plays.service';
+import { PlaysUiService } from '../../services/plays/plays-ui.service';
+import { LocalizedPlayPipe } from '../../core/pipes/localized-play.pipe';
+import { resolveImageUrl } from '../../core/utils/image-url';
+import { APP_ROUTES } from '../../core/constants/routes';
+
+@Component({
+  selector: 'app-combination-detail',
+  standalone: true,
+  imports: [CommonModule, RouterModule, TranslateModule, VideoPlayerModalComponent, LocalizedPlayPipe, LoadErrorComponent],
+  templateUrl: './play-detail.component.html',
+})
+export class PlayDetailComponent implements OnInit, OnDestroy {
+  private route = inject(ActivatedRoute);
+  private router = inject(Router);
+  private playsService = inject(PlaysService);
+  uiService = inject(PlaysUiService);
+
+  private destroy$ = new Subject<void>();
+  /** Unsaved play from the admin editor; when set, nothing is loaded. */
+  readonly previewPlay = input<FirestorePlays>();
+  play = signal<FirestorePlays | null>(null);
+
+  loader = signal(true);
+  readonly hasError = signal(false);
+  private readonly reload$ = new BehaviorSubject<void>(undefined);
+
+  private readonly PLACEHOLDER_IMAGE = 'assets/images/logo.png';
+
+  get getImageUrl(): string {
+    return resolveImageUrl(this.play()?.imageUrl, this.PLACEHOLDER_IMAGE);
+  }
+
+  @ViewChild(VideoPlayerModalComponent) videoPlayer!: VideoPlayerModalComponent;
+
+  openVideo(url: string) {
+    this.videoPlayer.open(url);
+  }
+
+  constructor() {
+    effect(() => {
+      const preview = this.previewPlay();
+      if (preview) this.play.set(preview);
+    });
+  }
+
+  ngOnInit() {
+    if (this.previewPlay()) return;
+    combineLatest([this.route.paramMap, this.reload$]).pipe(
+      switchMap(([params]) => {
+        this.loader.set(true);
+        this.hasError.set(false);
+        this.play.set(null);
+        return this.playsService.getById(params.get('id') || '').pipe(
+          catchError(() => { this.hasError.set(true); return of(undefined); })
+        );
+      }),
+      takeUntil(this.destroy$)
+    ).subscribe(play => {
+      this.play.set(play || null);
+      this.loader.set(false);
+      if (!play && !this.hasError()) this.goBack();
+    });
+  }
+
+  retry(): void { this.reload$.next(); }
+
+  ngOnDestroy(): void {
+    this.destroy$.next();
+    this.destroy$.complete();
+  }
+
+  goBack() {
+    this.router.navigate([APP_ROUTES.PLAYS]);
+  }
+}
+

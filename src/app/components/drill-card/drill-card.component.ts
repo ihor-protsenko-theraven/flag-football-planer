@@ -1,10 +1,11 @@
-import { Component, EventEmitter, inject, Input, Output, signal } from '@angular/core';
+import { Component, EventEmitter, inject, Input, Output, signal, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { TranslateModule } from '@ngx-translate/core';
 import { SafeHtml } from '@angular/platform-browser';
 import { Drill, FirestoreDrill } from '../../models/drill.model';
 import { DrillUiService } from '../../services/drill/drill-ui.service';
 import { LocalizedDrillPipe } from '../../core/pipes/localized-drill.pipe';
+import { resolveImageUrl } from '../../core/utils/image-url';
 
 @Component({
   selector: 'app-drill-card',
@@ -22,7 +23,7 @@ import { LocalizedDrillPipe } from '../../core/pipes/localized-drill.pipe';
         }
 
         <img
-          [src]="getImageUrl()"
+          [src]="getImageUrl"
           [alt]="(drill | localizedDrill)?.name || 'Drill image'"
           loading="lazy"
           (load)="onImageLoad()"
@@ -84,7 +85,8 @@ import { LocalizedDrillPipe } from '../../core/pipes/localized-drill.pipe';
       </div>
     </div>
   `,
-  styles: []
+  styles: [],
+  changeDetection: ChangeDetectionStrategy.OnPush
 })
 export class DrillCardComponent {
   @Input({ required: true }) drill!: Drill | FirestoreDrill;
@@ -96,10 +98,10 @@ export class DrillCardComponent {
 
   protected readonly drillUi = inject(DrillUiService);
 
-  private readonly PLACEHOLDER_IMAGE = 'assets/images/drills_images_preview/drill_placeholder.jpg';
+  private readonly PLACEHOLDER_IMAGE = 'assets/images/logo.png';
 
-  getImageUrl(): string {
-    return this.drill.imageUrl || this.PLACEHOLDER_IMAGE;
+  get getImageUrl(): string {
+    return resolveImageUrl(this.drill.imageUrl, this.PLACEHOLDER_IMAGE);
   }
 
   onImageLoad(): void {

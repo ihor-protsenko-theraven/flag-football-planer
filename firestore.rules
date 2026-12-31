@@ -1,0 +1,78 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    // Custom claim, assigned only through the Admin SDK (scripts/set-admin.js).
+    function isAdmin() {
+      return isSignedIn() && request.auth.token.get('admin', false) == true;
+    }
+
+    function isOptionalString(data, field, maxLength) {
+      return data.get(field, null) == null
+        || (data[field] is string && data[field].size() <= maxLength);
+    }
+
+    function isValidPlan(data, planId) {
+      return data.keys().hasOnly([
+          'id', 'name', 'description', 'level', 'drills', 'totalDuration',
+          'scheduledDate', 'scheduledTime', 'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.id == planId
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 200
+        && isOptionalString(data, 'description', 5000)
+        && data.level in ['beginner', 'intermediate', 'advanced']
+        && data.drills is list && data.drills.size() > 0 && data.drills.size() <= 200
+        && data.totalDuration is number && data.totalDuration > 0
+        && isOptionalString(data, 'scheduledDate', 40)
+        && isOptionalString(data, 'scheduledTime', 10)
+        && data.createdAt is string && data.createdAt.size() <= 40
+        && isOptionalString(data, 'updatedAt', 40);
+    }
+
+    // Public catalogues: anyone reads, only admins write.
+    match /drills/{drillId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /plays/{playId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // A coach's plans are private: admins get no access to them either.
+    // Plans of the built-in authors are the shared starter set: anyone reads
+    // them, only admins change them. Queries must filter by createdBy.
+    match /training-plans/{planId} {
+      function isOwner() {
+        return isSignedIn() && resource.data.createdBy == request.auth.uid;
+      }
+
+      // Keep in sync with BASE_AUTHORS in src/app/models/training.model.ts.
+      function isBaseAuthor(author) {
+        return author in ['coach_default', 'coach_mid', 'coach_pro'];
+      }
+
+      function canManage() {
+        return isOwner() || (isAdmin() && isBaseAuthor(resource.data.createdBy));
+      }
+
+      allow read: if isBaseAuthor(resource.data.createdBy) || isOwner();
+      allow delete: if canManage();
+      allow create: if isSignedIn()
+        && (request.resource.data.createdBy == request.auth.uid
+          || (isAdmin() && isBaseAuthor(request.resource.data.createdBy)))
+        && isValidPlan(request.resource.data, planId);
+      allow update: if canManage()
+        && request.resource.data.createdBy == resource.data.createdBy
+        && request.resource.data.createdAt == resource.data.createdAt
+        && isValidPlan(request.resource.data, planId);
+    }
+
+    // Everything else is denied: no other match grants access.
+  }
+}

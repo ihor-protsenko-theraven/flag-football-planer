@@ -1,45 +1,76 @@
 {
+  "COMMON": {
+    "VIEW_DETAILS": "View Details",
+    "ALL_CATEGORIES": "All Categories",
+    "ALL_LEVELS": "All Levels",
+    "ALL_COMPLEXITIES": "All Complexities",
+    "SEARCH_PLACEHOLDER": "Search...",
+    "SEARCH_LABEL": "Search",
+    "FILTERS": "Filters",
+    "CLEAR_ALL": "Clear All",
+    "CLEAR_FILTERS": "Clear Filters",
+    "APPLY_FILTERS": "Apply Filters",
+    "CATEGORY": "Category",
+    "LEVEL": "Level",
+    "COMPLEXITY": "Complexity",
+    "DURATION": "Duration",
+    "MINUTES": "minutes",
+    "MIN": "min",
+    "SAVE": "Save",
+    "CANCEL": "Cancel",
+    "DELETE": "Delete",
+    "CONFIRM": "Confirm",
+    "CONFIRM_DISCARD": "Discard",
+    "DISCARD_CHANGES": "You have unsaved changes. Are you sure you want to discard them?",
+    "BACK": "Back",
+    "BACK_TO_CATALOG": "Back to Catalog",
+    "BACK_TO_LIST": "Back to List",
+    "DESCRIPTION": "Description",
+    "INSTRUCTIONS": "Instructions",
+    "EQUIPMENT": "Equipment",
+    "NOTES": "Notes",
+    "LOADING": "Loading...",
+    "NAME": "Name",
+    "NO_RESULTS": "No results found",
+    "RETRY": "Try again",
+    "EDIT": "Edit",
+    "COPY": "Copy",
+    "LOAD_ERROR": "Could not load data. Check your connection and access permissions."
+  },
   "NAV": {
     "TITLE": "Flag Planner",
     "PRO_EDITION": "Pro Edition",
     "DRILL_CATALOG": "Drill Catalog",
     "TRAINING_BUILDER": "Training Builder",
-    "MY_TRAININGS": "My Trainings",
-    "THEME": "Theme Display"
+    "MY_TRAININGS": "Trainings",
+    "PLAYS": "Plays Catalog",
+    "THEME": "Theme Display",
+    "SIGN_IN": "Sign in",
+    "SIGN_OUT": "Sign out"
   },
   "CATALOG": {
     "TITLE": "Drill Catalog",
     "SUBTITLE": "Browse and discover drills for your training sessions",
-    "SEARCH_LABEL": "Search",
     "SEARCH_PLACEHOLDER": "Search drills...",
-    "FILTERS": "Filters",
-    "CATEGORY_LABEL": "Category",
-    "ALL_CATEGORIES": "All Categories",
-    "LEVEL_LABEL": "Level",
-    "ALL_LEVELS": "All Levels",
     "ACTIVE_FILTERS": "Active filters:",
-    "CLEAR_ALL": "Clear all",
     "SHOWING_RESULTS": "Showing {{count}} drills",
     "RESULTS_TITLE": "Results found",
     "NO_RESULTS_TITLE": "No drills found",
-    "NO_RESULTS_DESC": "Try adjusting your filters to see more results",
-    "APPLY_FILTERS": "Apply Filters",
-    "CLEAR_FILTERS_BTN": "Clear Filters"
+    "NO_RESULTS_DESC": "Try adjusting your filters to see more results"
   },
   "COMBINATIONS": {
-    "TITLE": "Playbook",
+    "TITLE": "Plays",
+    "SUBTITLE": "Master the art of flag football with our curated collection of elite tactical plays and combinations.",
     "BACK_TO_PLAYBOOK": "Back to Playbook",
     "KEY_POINTS": "Key Execution Points",
-    "FILTERS": "Filters",
-    "CLEAR_ALL": "Clear All",
-    "CLEAR_FILTERS": "Clear Filters",
-    "CATEGORY": "Category",
-    "COMPLEXITY_LABEL": "Complexity",
     "SHOWING_PLAYS": "Showing {{count}} of {{total}} plays",
     "NO_PLAYS_TITLE": "No plays found",
     "NO_PLAYS_DESC": "Try adjusting your filters or search terms",
     "LOAD_MORE": "Load More Plays",
     "SEARCH_PLACEHOLDER": "Search plays...",
+    "EMPTY_TITLE": "No plays found",
+    "EMPTY_DESC": "We couldn't find any plays matching your current filters. Try adjusting your search or clearing filters.",
+    "RESET_FILTERS": "Reset All Filters",
     "CATEGORIES": {
       "PASS_PLAY": "Pass Play",
       "RUN_PLAY": "Run Play",
@@ -68,14 +99,6 @@
     }
   },
   "DRILL_DETAIL": {
-    "BACK_TO_CATALOG": "Back to Catalog",
-    "DURATION": "Duration",
-    "MINUTES": "minutes",
-    "CATEGORY": "Category",
-    "LEVEL": "Level",
-    "DESCRIPTION": "Description",
-    "INSTRUCTIONS": "Instructions",
-    "EQUIPMENT": "Equipment Needed",
     "TIPS": "Coaching Tips",
     "ADD_TO_TRAINING": "Add to Training",
     "WATCH_VIDEO": "Watch Video",
@@ -86,24 +109,27 @@
     "DRILL_ALREADY_EXISTS": "Drill is already in training"
   },
   "MY_TRAININGS": {
+    "BASE_TITLE": "Starter Trainings",
+    "BASE_SUBTITLE": "Ready-made plans for every coach. Use any of them as a base and adapt it to your team",
+    "USE_AS_BASE": "Use as a base",
+    "NO_BASE_TITLE": "No starter trainings yet",
+    "NO_BASE_DESC": "They will appear here once an administrator adds them",
+    "OPEN_BASE": "Browse starter trainings",
+    "CONFIRM_DELETE_BASE": "Delete \"{{name}}\" from the starter set? It will disappear for every coach. This action cannot be undone.",
     "TITLE": "My Trainings",
     "SUBTITLE": "Manage your saved training sessions",
     "SEARCH_PLACEHOLDER": "Search by training name...",
     "FILTER_LEVEL": "Filter by Level",
-    "ALL_LEVELS": "All Levels",
     "NEW_TRAINING_BTN": "New Training",
-    "VIEW_DETAILS": "View Details",
-    "DELETE": "Delete",
     "NO_TRAININGS_TITLE": "No training sessions yet",
     "NO_TRAININGS_DESC": "Start building your first training session to organize drills and create effective practice plans",
     "CREATE_FIRST_BTN": "Create Your First Training",
     "CONFIRM_DELETE": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
     "NO_SCHEDULE": "Not scheduled",
-    "SCHEDULED_FOR": "Scheduled for"
+    "SCHEDULED_FOR": "Scheduled for",
+    "DELETE_FAILED": "Could not delete the training. Please try again."
   },
   "CONFIRMATION": {
-    "CONFIRM": "Confirm",
-    "CANCEL": "Cancel",
     "TITLE": "Confirm Action"
   },
   "TRAINING_BUILDER": {
@@ -116,16 +142,12 @@
     "NO_DRILLS": "No drills found",
     "TRAINING_NAME_LABEL": "Training Name",
     "TRAINING_NAME_PLACEHOLDER": "e.g., Morning Practice - Week 1",
-    "DESCRIPTION_LABEL": "Training Description",
     "DESCRIPTION_PLACEHOLDER": "Add a brief description of goals and the plan for this session...",
     "SCHEDULE_DATE_LABEL": "Training Date",
     "SCHEDULE_TIME_LABEL": "Training Time",
-    "DURATION": "Duration",
     "REC_DURATION": "Recommended duration",
-    "MIN": "min",
     "DRILLS": "Drills",
     "SESSION_PLAN": "Session Plan",
-    "CLEAR_ALL": "Clear All",
     "COACH_NOTES": "Coach Notes",
     "NOTES_PLACEHOLDER": "Add specific instructions...",
     "START_BUILDING_TITLE": "Start Building",
@@ -134,97 +156,181 @@
     "CONFIRM_RESET": "Are you sure you want to reset? All unsaved changes will be lost.",
     "SAVE_ERROR": "Please enter a training name and add at least one drill",
     "SAVE_SUCCESS": "Training saved successfully!",
-    "CATEGORY_LABEL": "Category",
-    "ALL_CATEGORIES": "All Categories",
-    "LEVEL_LABEL": "Level",
-    "ALL_LEVELS": "All Levels"
+    "EDIT_TITLE": "Edit Training",
+    "COPY_TITLE": "Copy Training",
+    "COPY_NAME": "{{name}} (copy)",
+    "SAVING": "Saving...",
+    "SAVE_FAILED": "The training was not saved. Your changes are still here, please try again.",
+    "SAVE_TIMEOUT": "The server has not confirmed the save. Your changes are still here: check the connection and try again.",
+    "DRAFT_RESTORED": "Your unsaved draft has been restored.",
+    "DRAFT_STALE": "Your unsaved changes have been restored, but this training has been changed since. Saving will overwrite the newer version; press Cancel to discard your changes.",
+    "DRILL_UNAVAILABLE": "This drill is no longer in the catalog",
+    "NOT_FOUND": "This training was not found. It may have been deleted, or you do not have access to it.",
+    "LOAD_FAILED": "Could not load the training. Check the connection and try again."
   },
   "TRAINING_VIEW": {
-    "BACK_TO_LIST": "Back to My Trainings",
     "EXPORT_PDF": "Export to PDF",
     "TOTAL_DURATION": "Total Duration",
     "TOTAL_DRILLS": "Total Drills",
     "AVG_DURATION": "Avg Duration",
-    "MINUTES": "minutes",
     "EXERCISES": "exercises",
     "MIN_DRILL": "min/drill",
     "PLAN_TITLE": "Training Plan",
-    "MIN_SHORT": "min",
-    "COACH_NOTES": "Coach Notes",
-    "LOADING": "Loading training...",
     "MAIN_FOCUS": "Main focus",
     "CREATED_ON": "Created on",
-    "SCHEDULED_FOR": "Scheduled for"
+    "SCHEDULED_FOR": "Scheduled for",
+    "EXPORT_FAILED": "Could not create the PDF. Make sure all drills have loaded.",
+    "COACH_NOTES": "Coach Notes"
   },
-  "ADMIN_EDITOR": {
-    "TITLE": "Drill Editor",
-    "SUBTITLE": "Manage your Firestore drill library",
-    "ADD_NEW": "Add New Drill",
-    "NO_NAME": "No Name",
-    "SELECT_TO_EDIT": "Select a drill to edit",
-    "SELECT_DESC": "Or create a new one from the top button",
-    "FIELDS": {
-      "DURATION": "Duration (Min)",
-      "CATEGORY": "Category",
-      "LEVEL": "Level",
-      "IMAGE_URL": "Image URL",
-      "VIDEO_URL": "Video URL",
-      "EQUIPMENT": "Equipment",
-      "DRILL_NAME": "Drill Name",
-      "DESCRIPTION": "Description",
-      "INSTRUCTIONS": "Instructions (Step-by-Step)",
-      "COACHING_TIPS": "Coaching Tips"
+  "EDITOR": {
+    "PREVIEW": {
+      "OPEN": "Preview",
+      "TITLE": "Preview",
+      "HINT": "This is how the entry will look on the site. Unsaved changes are included.",
+      "CLOSE": "Close preview",
+      "VIEW": "View",
+      "PAGE": "Page",
+      "CARD": "Catalog card",
+      "DEVICE": "Device",
+      "DESKTOP": "Desktop",
+      "PHONE": "Phone",
+      "LANGUAGE": "Language",
+      "UK": "УКР",
+      "EN": "ENG"
     },
-    "BUTTONS": {
-      "ADD_ITEM": "+ Add Item",
-      "ADD_STEP": "+ Add Step",
-      "ADD_TIP": "+ Add Tip",
-      "CANCEL": "Cancel",
-      "SAVE": "Save Drill",
-      "SAVING": "Saving...",
-      "DELETE": "Delete"
+    "COMMON": {
+      "TITLE": "Editor",
+      "SUBTITLE": "Manage your library",
+      "ADD_NEW": "Add New",
+      "NO_NAME": "No Name",
+      "SELECT_TO_EDIT": "Select an item to edit",
+      "SELECT_DESC": "Or create a new one from the top button",
+      "FIELDS": {
+        "IMAGE_URL": "Image URL",
+        "VIDEO_URL": "Video URL"
+      },
+      "BUTTONS": {
+        "ADD_ITEM": "+ Add Item",
+        "SAVING": "Saving..."
+      },
+      "MESSAGES": {
+        "CREATE_SUCCESS": "Created Successfully",
+        "UPDATE_SUCCESS": "Updated Successfully",
+        "DELETE_SUCCESS": "Deleted",
+        "SAVE_ERROR": "Failed to save",
+        "FETCH_ERROR": "Could not load data",
+        "DELETE_ERROR": "Failed to delete",
+        "NOT_FOUND": "Item not found",
+        "DELETE_CONFIRM": "Are you sure you want to delete \"{{name}}\"?",
+        "DELETE_CAUTION": "Caution: This will permanently remove \"{{name}}\" from your library. Continue?",
+        "VALIDATION_ERROR": "Please fix the errors in the form",
+        "DATA_RELOADED": "Data refreshed from server"
+      },
+      "TABS": {
+        "ENGLISH": "🇬🇧 English",
+        "UKRAINIAN": "🇺🇦 Ukrainian"
+      },
+      "SECTIONS": {
+        "META": "Metadata & Settings",
+        "DANGER_ZONE": "Danger Zone",
+        "DANGER_DESC": "Permanently remove this item from the library"
+      },
+      "PLACEHOLDERS": {
+        "NAME": "Name...",
+        "DESCRIPTION": "Short description..."
+      }
     },
-    "MESSAGES": {
-      "CREATE_SUCCESS": "Drill Created Successfully",
-      "UPDATE_SUCCESS": "Drill Updated Successfully",
-      "DELETE_SUCCESS": "Drill Deleted",
-      "SAVE_ERROR": "Failed to save drill",
-      "FETCH_ERROR": "Could not load drills",
-      "DELETE_CONFIRM": "Are you sure you want to delete \"{{name}}\"?",
-      "DELETE_CAUTION": "Caution: This will permanently remove \"{{name}}\" from your library. Continue?",
-      "VALIDATION_ERROR": "Please fix the errors in the form",
-      "DATA_RELOADED": "Data refreshed from server"
+    "DRILL": {
+      "TITLE": "Drill Editor",
+      "SUBTITLE": "Manage your Firestore drill library",
+      "FIELDS": {
+        "DURATION": "Duration (Min)",
+        "DRILL_NAME": "Drill Name",
+        "INSTRUCTIONS": "Instructions (Step-by-Step)",
+        "COACHING_TIPS": "Coaching Tips"
+      },
+      "BUTTONS": {
+        "ADD_STEP": "+ Add Step",
+        "ADD_TIP": "+ Add Tip"
+      },
+      "SECTIONS": {
+        "EQUIPMENT_NEEDED": "Equipment Needed",
+        "NO_EQUIPMENT": "No equipment added",
+        "INSTRUCTIONS_STEP": "Step-by-step Instructions",
+        "NO_INSTRUCTIONS": "No instructions",
+        "TIPS_EDGE": "Coaching Tips"
+      },
+      "PLACEHOLDERS": {
+        "EQUIPMENT": "e.g., Ball, Cones",
+        "INSTRUCTION": "e.g., Set up markers every 5 yards",
+        "TIP": "Focus: Keep hips low during the turn..."
+      }
     },
-    "TABS": {
-      "ENGLISH": "🇬🇧 English",
-      "UKRAINIAN": "🇺🇦 Ukrainian"
-    },
-    "SECTIONS": {
-      "META": "Metadata & Settings",
-      "EQUIPMENT_NEEDED": "Equipment Needed",
-      "NO_EQUIPMENT": "No equipment added",
-      "INSTRUCTIONS_STEP": "Step-by-step Instructions",
-      "NO_INSTRUCTIONS": "No instructions",
-      "TIPS_EDGE": "Coaching Tips",
-      "DANGER_ZONE": "Danger Zone",
-      "DANGER_DESC": "Permanently remove this drill from the library"
-    },
-    "PLACEHOLDERS": {
-      "EQUIPMENT": "e.g., Ball, Cones",
-      "NAME": "Drill Name...",
-      "DESCRIPTION": "Short description of the drill goal...",
-      "INSTRUCTION": "e.g., Set up markers every 5 yards",
-      "TIP": "Focus: Keep hips low during the turn..."
+    "PLAY": {
+      "TITLE": "Play Editor",
+      "SUBTITLE": "Manage your Firestore plays library",
+      "FIELDS": {
+        "PERSONNEL": "Personnel",
+        "FORMATION": "Formation"
+      },
+      "BUTTONS": {
+        "ADD_TIP": "+ Add Key Point"
+      },
+      "SECTIONS": {
+        "KEY_POINTS": "Key Execution Points",
+        "NO_KEY_POINTS": "No key points added"
+      },
+      "PLACEHOLDERS": {
+        "KEY_POINT": "Key point..."
+      }
     }
+  },
+  "LOGIN": {
+    "TITLE": "Sign in",
+    "SUBTITLE": "Sign in to build trainings and see your saved plans",
+    "GOOGLE": "Sign in with Google",
+    "ERROR": "Could not sign in. Please try again",
+    "POPUP_BLOCKED": "Your browser blocked the sign-in window. Allow pop-ups for this site"
   },
   "ADMIN_LOGIN": {
     "TITLE": "Admin Portal",
-    "SUBTITLE": "Secure access to Drill Editor",
+    "SUBTITLE": "Secure access to Editor",
     "EMAIL": "Email Address",
     "PASSWORD": "Password",
     "SIGN_IN": "Sign In",
     "AUTHENTICATING": "Authenticating...",
     "SUCCESS": "Login Successful",
-    "ERROR": "Invalid credentials"
+    "ERROR": "Invalid credentials",
+    "FORBIDDEN": "This account does not have administrator access."
+  },
+  "ADMIN_DASHBOARD": {
+    "TITLE": "Admin Dashboard",
+    "SUBTITLE": "Welcome back, Administrator. What would you like to manage today?",
+    "BACK_TO_DASHBOARD": "Back to Dashboard",
+    "DRILLS": {
+      "TITLE": "Drills Manager",
+      "DESCRIPTION": "Create, edit, and organize training exercises. Keep your drills up to date for better practice sessions."
+    },
+    "PLAYS": {
+      "TITLE": "Plays Manager",
+      "DESCRIPTION": "Design and manage tactical combinations. Build your playbook with advanced plays and strategies."
+    },
+    "STATS": {
+      "TOTAL_DRILLS": "Total Drills",
+      "TOTAL_PLAYS": "Total Plays",
+      "TEAM_MEMBERS": "Team Members",
+      "TRAININGS": "My Trainings"
+    }
+  },
+  "PDF": {
+    "TITLE": "FLAG FOOTBALL TRAINING PLAN",
+    "SESSION": "Training session",
+    "DATE": "Date",
+    "DURATION": "Total duration",
+    "MINUTES": "min",
+    "DRILLS": "DRILLS",
+    "CATEGORY": "Category",
+    "LEVEL": "Level",
+    "NOTES": "Notes"
   }
 }

@@ -4,15 +4,15 @@
     <div class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
       <div class="space-y-2">
         <h1 class="text-3xl md:text-5xl font-display font-extrabold text-slate-900 dark:text-white tracking-tight">
-          {{ 'MY_TRAININGS.TITLE' | translate }}
+          {{ (tab() === 'base' ? 'MY_TRAININGS.BASE_TITLE' : 'MY_TRAININGS.TITLE') | translate }}
         </h1>
         <p class="text-slate-500 dark:text-slate-400 font-medium text-lg max-w-2xl">
-          {{ 'MY_TRAININGS.SUBTITLE' | translate }}
+          {{ (tab() === 'base' ? 'MY_TRAININGS.BASE_SUBTITLE' : 'MY_TRAININGS.SUBTITLE') | translate }}
         </p>
       </div>
 
       <div class="flex-shrink-0">
-        <button routerLink="/builder"
+        <button [routerLink]="APP_ROUTES.BUILDER"
           class="group flex items-center gap-2.5 bg-green-600 hover:bg-green-500 text-white font-bold py-3.5 px-6 rounded-2xl shadow-lg shadow-green-500/20 hover:shadow-green-500/30 active:scale-95 transition-all duration-200">
           <svg class="w-5 h-5 transition-transform group-hover:rotate-90" fill="none" stroke="currentColor"
             viewBox="0 0 24 24">
@@ -23,12 +23,28 @@
       </div>
     </div>
 
+    <nav class="mb-6 inline-flex gap-1 p-1 rounded-2xl bg-slate-200/60 dark:bg-slate-800">
+        <a [routerLink]="isGuest() ? APP_ROUTES.LOGIN : APP_ROUTES.TRAININGS"
+          [queryParams]="isGuest() ? { returnUrl: APP_ROUTES.TRAININGS } : {}"
+          class="px-5 py-2.5 rounded-xl text-sm font-bold transition-colors"
+          [class]="tab() === 'mine' ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
+          [attr.aria-current]="tab() === 'mine' ? 'page' : null">
+          {{ 'MY_TRAININGS.TITLE' | translate }}
+        </a>
+        <a [routerLink]="APP_ROUTES.TRAININGS" [queryParams]="{ tab: 'base' }"
+          class="px-5 py-2.5 rounded-xl text-sm font-bold transition-colors"
+          [class]="tab() === 'base' ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
+          [attr.aria-current]="tab() === 'base' ? 'page' : null">
+          {{ 'MY_TRAININGS.BASE_TITLE' | translate }}
+        </a>
+    </nav>
+
     <div
       class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-800 p-5 mb-10 sticky top-4 z-30 backdrop-blur-xl bg-opacity-90 dark:bg-opacity-90">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
 
         <div class="md:col-span-8">
-          <label class="sr-only">{{ 'CATALOG.SEARCH_LABEL' | translate }}</label>
+          <label class="sr-only">{{ 'COMMON.SEARCH_LABEL' | translate }}</label>
           <div class="relative group">
             <div
               class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none text-slate-400 group-focus-within:text-green-500 transition-colors">
@@ -38,8 +54,16 @@
               </svg>
             </div>
             <input type="text" [ngModel]="searchQuery()" (ngModelChange)="searchQuery.set($event)"
-              [placeholder]="'MY_TRAININGS.SEARCH_PLACEHOLDER' | translate"
-              class="block w-full pl-11 pr-4 py-3.5 bg-slate-50 dark:bg-slate-950 border border-transparent focus:border-green-500 focus:bg-white dark:focus:bg-slate-900 rounded-2xl text-slate-900 dark:text-white placeholder-slate-400 focus:ring-4 focus:ring-green-500/10 transition-all duration-200 ease-in-out font-medium" />
+              [placeholder]="'COMMON.SEARCH_PLACEHOLDER' | translate"
+              class="block w-full pl-11 pr-10 py-3.5 bg-slate-50 dark:bg-slate-950 border border-transparent focus:border-green-500 focus:bg-white dark:focus:bg-slate-900 rounded-2xl text-slate-900 dark:text-white placeholder-slate-400 focus:ring-4 focus:ring-green-500/10 transition-all duration-200 ease-in-out font-medium" />
+            @if (searchQuery()) {
+            <button (click)="searchQuery.set('')"
+              class="absolute right-3 top-1/2 -translate-y-1/2 p-2 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition-colors">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+            }
           </div>
         </div>
 
@@ -55,7 +79,7 @@
             </div>
             <select [ngModel]="selectedLevel()" (ngModelChange)="selectedLevel.set($event)"
               class="block w-full pl-11 pr-10 py-3.5 bg-slate-50 dark:bg-slate-950 border border-transparent focus:border-green-500 focus:bg-white dark:focus:bg-slate-900 rounded-2xl text-slate-900 dark:text-white font-medium focus:ring-4 focus:ring-green-500/10 transition-all duration-200 cursor-pointer appearance-none">
-              <option [ngValue]="null" class="dark:bg-slate-900">{{ 'MY_TRAININGS.ALL_LEVELS' | translate }}</option>
+              <option [ngValue]="null" class="dark:bg-slate-900">{{ 'COMMON.ALL_LEVELS' | translate }}</option>
               @for (level of levels; track level.value) {
               <option [value]="level.value" class="dark:bg-slate-900">{{ level.translationKey | translate }}</option>
               }
@@ -70,9 +94,20 @@
       </div>
     </div>
 
-    @if (isLoading()) {
+    @if (areFiltersActive()) {
+    <div class="flex justify-end mb-4 animate-fade-in">
+      <button (click)="clearFilters()"
+        class="text-xs font-bold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 uppercase tracking-widest px-4 py-2 transition-colors">
+        {{ 'COMMON.CLEAR_ALL' | translate }}
+      </button>
+    </div>
+    }
+
+    @if (hasError()) {
+      <app-load-error (retry)="loadTrainings()" />
+    } @else if (isLoading()) {
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-      @for (item of [1, 2, 3, 4, 5, 6]; track item) {
+      @for (item of SKELETON_ITEMS; track item) {
       <app-skeleton-card></app-skeleton-card>
       }
     </div>
@@ -94,27 +129,51 @@
               </span>
             </span>
 
-            <button (click)="deleteTraining($event, training)"
-              class="relative z-10 -mr-2 -mt-2 p-2.5 text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-900/20 rounded-xl transition-colors duration-200 group/delete"
-              title="{{ 'MY_TRAININGS.DELETE' | translate }}">
-              <svg class="w-5 h-5 transition-transform group-active/delete:scale-90" fill="none" stroke="currentColor"
-                viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                  d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
-              </svg>
-            </button>
+            <div class="relative z-10 -mr-2 -mt-2 flex items-center">
+              @if (canManage(training)) {
+              <a [routerLink]="APP_ROUTES.TRAINING_EDIT(training.id)"
+                class="p-2.5 text-slate-400 hover:text-green-600 hover:bg-green-50 dark:hover:bg-green-900/20 rounded-xl transition-colors duration-200"
+                [title]="'COMMON.EDIT' | translate" [attr.aria-label]="'COMMON.EDIT' | translate">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                </svg>
+              </a>
+              }
+              <a [routerLink]="APP_ROUTES.TRAINING_COPY(training.id)"
+                class="p-2.5 text-slate-400 hover:text-green-600 hover:bg-green-50 dark:hover:bg-green-900/20 rounded-xl transition-colors duration-200"
+                [title]="copyKey() | translate" [attr.aria-label]="copyKey() | translate">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+              </a>
+              @if (canManage(training)) {
+              <button (click)="deleteTraining($event, training)"
+                class="p-2.5 text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-900/20 rounded-xl transition-colors duration-200 group/delete"
+                title="{{ 'COMMON.DELETE' | translate }}">
+                <svg class="w-5 h-5 transition-transform group-active/delete:scale-90" fill="none" stroke="currentColor"
+                  viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                    d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                </svg>
+              </button>
+              }
+            </div>
           </div>
 
           <div class="mb-6 flex-1">
             <h3
               class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-3 leading-tight group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors">
-              <a [routerLink]="['/trainings', training.id]" class="after:absolute after:inset-0 focus:outline-none">
+              <a [routerLink]="[APP_ROUTES.TRAININGS, training.id]"
+                class="after:absolute after:inset-0 focus:outline-none">
                 {{ training.name }}
               </a>
             </h3>
             <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2 mb-3">
               {{ training.description || 'No description provided' }}
             </p>
+              @if (tab() === 'mine') {
             <!-- Scheduled Date/Time -->
             <div class="flex items-center gap-2 text-xs">
               <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -126,6 +185,7 @@
                 {{ formatScheduledDateTime(training) }}
               </span>
             </div>
+              }
           </div>
 
           <div class="mt-auto pt-5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
@@ -140,10 +200,12 @@
                 </div>
                 <div class="flex flex-col">
                   <span class="text-[10px] font-bold text-slate-400 uppercase leading-none mb-0.5">{{
-                    'TRAINING_BUILDER.DURATION' | translate }}</span>
+                    'COMMON.DURATION' | translate
+                    }}</span>
                   <span class="text-sm font-bold text-slate-900 dark:text-white">
                     {{ training.totalDuration }} <span class="text-[10px] font-normal text-slate-400">{{
-                      'TRAINING_BUILDER.MIN' | translate }}</span>
+                      'COMMON.MIN' | translate
+                      }}</span>
                   </span>
                 </div>
               </div>
@@ -158,7 +220,8 @@
                 </div>
                 <div class="flex flex-col">
                   <span class="text-[10px] font-bold text-slate-400 uppercase leading-none mb-0.5">{{
-                    'TRAINING_BUILDER.DRILLS' | translate }}</span>
+                    'TRAINING_BUILDER.DRILLS' | translate
+                    }}</span>
                   <span class="text-sm font-bold text-slate-900 dark:text-white">{{ training.drills.length }}</span>
                 </div>
               </div>
@@ -187,12 +250,13 @@
         </div>
       </div>
       <h3 class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-2">
-        {{ 'MY_TRAININGS.NO_TRAININGS_TITLE' | translate }}
+        {{ (tab() === 'base' ? 'MY_TRAININGS.NO_BASE_TITLE' : 'MY_TRAININGS.NO_TRAININGS_TITLE') | translate }}
       </h3>
       <p class="text-slate-500 dark:text-slate-400 mb-8 max-w-sm text-center">
-        {{ 'MY_TRAININGS.NO_TRAININGS_DESC' | translate }}
+        {{ (tab() === 'base' ? 'MY_TRAININGS.NO_BASE_DESC' : 'MY_TRAININGS.NO_TRAININGS_DESC') | translate }}
       </p>
-      <button routerLink="/builder"
+      @if (tab() === 'mine') {
+      <button [routerLink]="APP_ROUTES.BUILDER"
         class="group flex items-center gap-2 px-8 py-4 bg-slate-900 dark:bg-white text-white dark:text-slate-900 rounded-2xl hover:bg-slate-800 dark:hover:bg-slate-100 font-bold transition-all shadow-xl shadow-slate-900/10 active:scale-95">
         <svg class="w-5 h-5 transition-transform group-hover:rotate-90" fill="none" stroke="currentColor"
           viewBox="0 0 24 24">
@@ -200,6 +264,11 @@
         </svg>
         {{ 'MY_TRAININGS.CREATE_FIRST_BTN' | translate }}
       </button>
+      <a [routerLink]="APP_ROUTES.TRAININGS" [queryParams]="{ tab: 'base' }"
+        class="mt-5 text-sm font-bold text-green-700 dark:text-green-400 hover:underline">
+        {{ 'MY_TRAININGS.OPEN_BASE' | translate }}
+      </a>
+      }
     </div>
     }
     }

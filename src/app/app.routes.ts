@@ -1,37 +1,64 @@
 import { Routes } from '@angular/router';
-import { DrillCatalogComponent } from './pages/drill-catalog/drill-catalog.component';
-import { DrillDetailComponent } from './pages/drill-detail/drill-detail.component';
-import { TrainingBuilderComponent } from './pages/training-builder/training-builder.component';
-import { MyTrainingsComponent } from './pages/my-trainings/my-trainings.component';
-import { TrainingViewComponent } from './pages/training-view/training-view.component';
-import { AdminLoginComponent } from './pages/admin/login/admin-login.component';
-import { adminGuard } from './core/guards/admin.guard';
+import { ROUTE_PATTERNS } from './core/constants/routes';
+import { authGuard } from './core/guards/auth.guard';
 
 export const routes: Routes = [
-    { path: '', redirectTo: '/catalog', pathMatch: 'full' },
-    { path: 'catalog', component: DrillCatalogComponent },
-    { path: 'catalog/:id', component: DrillDetailComponent },
-    { path: 'builder', component: TrainingBuilderComponent },
-    { path: 'trainings', component: MyTrainingsComponent },
-    { path: 'trainings/:id', component: TrainingViewComponent },
-    {
-        path: 'combinations',
-        loadComponent: () => import('./pages/combinations-catalog/combinations-catalog.component').then(m => m.CombinationsCatalogComponent)
-    },
-    {
-        path: 'combinations/:id',
-        loadComponent: () => import('./pages/combination-detail/combination-detail.component').then(m => m.CombinationDetailComponent)
-    },
+  { path: '', redirectTo: `/${ROUTE_PATTERNS.CATALOG}`, pathMatch: 'full' },
+  {
+    path: ROUTE_PATTERNS.CATALOG,
+    loadComponent: () => import('./pages/drill-catalog/drill-catalog.component').then(m => m.DrillCatalogComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.CATALOG_DETAIL,
+    loadComponent: () => import('./pages/drill-detail/drill-detail.component').then(m => m.DrillDetailComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.BUILDER,
+    canActivate: [authGuard],
+    loadComponent: () => import('./pages/training-builder/training-builder.component').then(m => m.TrainingBuilderComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.TRAININGS,  // Public: guests see the starter set
+    loadComponent: () => import('./pages/my-trainings/my-trainings.component').then(m => m.MyTrainingsComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.TRAINING_DETAIL,  // Public: guests see the starter set
+    loadComponent: () => import('./pages/training-view/training-view.component').then(m => m.TrainingViewComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.TRAINING_EDIT,
+    canActivate: [authGuard],
+    data: { mode: 'edit' },
+    loadComponent: () => import('./pages/training-builder/training-builder.component').then(m => m.TrainingBuilderComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.TRAINING_COPY,
+    canActivate: [authGuard],
+    data: { mode: 'copy' },
+    loadComponent: () => import('./pages/training-builder/training-builder.component').then(m => m.TrainingBuilderComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.PLAYS,
+    loadComponent: () => import('./pages/plays-catalog/plays-catalog.component').then(m => m.PlaysCatalogComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.PLAY_DETAIL,
+    loadComponent: () => import('./pages/play-detail/play-detail.component').then(m => m.PlayDetailComponent)
+  },
 
-    // Admin Routes
-    { path: 'admin/login', component: AdminLoginComponent },
-    {
-        path: 'admin/editor',
-        loadComponent: () => import('./pages/admin/editor/drill-editor.component').then(m => m.DrillEditorComponent),
-        canActivate: [adminGuard]
-    },
+  {
+    path: ROUTE_PATTERNS.LOGIN,
+    loadComponent: () => import('./pages/login/login.component').then(m => m.LoginComponent)
+  },
 
-    { path: '**', redirectTo: '/catalog' }
+  // Admin Routes
+  { path: ROUTE_PATTERNS.ADMIN.LOGIN, loadComponent: () => import('./pages/admin/login/admin-login.component').then(m => m.AdminLoginComponent) },
+  {
+    path: ROUTE_PATTERNS.ADMIN.ROOT,
+    loadChildren: () => import('./pages/admin/admin.routes').then(m => m.ADMIN_ROUTES)
+  },
+
+  { path: '**', redirectTo: `/${ROUTE_PATTERNS.CATALOG}` }
 ];
 
 
