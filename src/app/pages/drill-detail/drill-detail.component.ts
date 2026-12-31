@@ -1,6 +1,6 @@
 import { BehaviorSubject, catchError, combineLatest, of } from 'rxjs';
 import { LoadErrorComponent } from '../../components/load-error/load-error.component';
-import { Component, computed, inject, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
+import { Component, computed, effect, inject, input, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { SafeHtml } from '@angular/platform-browser';
@@ -58,6 +58,9 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
   private readonly reload$ = new BehaviorSubject<void>(undefined);
   private destroy$ = new Subject<void>();
 
+  /** Unsaved drill from the admin editor; when set, nothing is loaded or changed. */
+  readonly previewDrill = input<FirestoreDrill>();
+
   drill = signal<FirestoreDrill | null>(null);
 
   private readonly PLACEHOLDER_IMAGE = 'assets/images/logo.png';
@@ -66,7 +69,15 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
     return resolveImageUrl(this.drill()?.imageUrl, this.PLACEHOLDER_IMAGE);
   }
 
+  constructor() {
+    effect(() => {
+      const preview = this.previewDrill();
+      if (preview) this.drill.set(preview);
+    });
+  }
+
   ngOnInit(): void {
+    if (this.previewDrill()) return;
     window.scrollTo({ top: 0, behavior: 'smooth' });
 
     combineLatest([this.route.paramMap, this.reload$]).pipe(
@@ -139,7 +150,7 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
 
   addToTraining(): void {
     const currentDrill = this.drill();
-    if (!currentDrill) {
+    if (!currentDrill || this.previewDrill()) {
       return;
     }
 

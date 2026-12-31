@@ -1,4 +1,4 @@
-import { Component, inject, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
+import { Component, effect, inject, input, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { TranslateModule } from '@ngx-translate/core';
@@ -26,6 +26,8 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
   uiService = inject(PlaysUiService);
 
   private destroy$ = new Subject<void>();
+  /** Unsaved play from the admin editor; when set, nothing is loaded. */
+  readonly previewPlay = input<FirestorePlays>();
   play = signal<FirestorePlays | null>(null);
 
   loader = signal(true);
@@ -44,7 +46,15 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
     this.videoPlayer.open(url);
   }
 
+  constructor() {
+    effect(() => {
+      const preview = this.previewPlay();
+      if (preview) this.play.set(preview);
+    });
+  }
+
   ngOnInit() {
+    if (this.previewPlay()) return;
     combineLatest([this.route.paramMap, this.reload$]).pipe(
       switchMap(([params]) => {
         this.loader.set(true);

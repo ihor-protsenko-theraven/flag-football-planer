@@ -23,6 +23,7 @@ import { BaseEditorComponent } from '../../../core/components/base-editor.compon
 import { APP_ROUTES } from '../../../core/constants/routes';
 import { TranslationTabsComponent } from '../../../core/components/translation-tabs/translation-tabs.component';
 import { CommonTranslationFieldsComponent } from '../../../core/components/common-translation-fields.component';
+import { PreviewModalComponent } from '../preview/preview-modal.component';
 
 @Component({
   selector: 'app-play-editor',
@@ -34,7 +35,8 @@ import { CommonTranslationFieldsComponent } from '../../../core/components/commo
     TranslateModule,
     RouterLink,
     TranslationTabsComponent,
-    CommonTranslationFieldsComponent
+    CommonTranslationFieldsComponent,
+    PreviewModalComponent
   ],
   templateUrl: './play-editor.component.html',
   styleUrls: [

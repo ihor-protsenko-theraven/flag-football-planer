@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { adminGuard } from '../../core/guards/admin.guard';
+import { stayInPreview } from './preview/stay-in-preview.guard';
 import { ROUTE_PATTERNS } from '../../core/constants/routes';
 
 export const ADMIN_ROUTES: Routes = [
@@ -10,6 +11,11 @@ export const ADMIN_ROUTES: Routes = [
             {
                 path: '',
                 loadComponent: () => import('./dashboard/admin-dashboard.component').then(m => m.AdminDashboardComponent)
+            },
+            {
+                path: ROUTE_PATTERNS.ADMIN.PREVIEW,
+                canDeactivate: [stayInPreview],
+                loadComponent: () => import('./preview/preview-frame.component').then(m => m.PreviewFrameComponent)
             },
             {
                 path: ROUTE_PATTERNS.ADMIN.DRILL_NEW,

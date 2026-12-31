@@ -183,6 +183,21 @@
     "COACH_NOTES": "Coach Notes"
   },
   "EDITOR": {
+    "PREVIEW": {
+      "OPEN": "Preview",
+      "TITLE": "Preview",
+      "HINT": "This is how the entry will look on the site. Unsaved changes are included.",
+      "CLOSE": "Close preview",
+      "VIEW": "View",
+      "PAGE": "Page",
+      "CARD": "Catalog card",
+      "DEVICE": "Device",
+      "DESKTOP": "Desktop",
+      "PHONE": "Phone",
+      "LANGUAGE": "Language",
+      "UK": "УКР",
+      "EN": "ENG"
+    },
     "COMMON": {
       "TITLE": "Editor",
       "SUBTITLE": "Manage your library",
