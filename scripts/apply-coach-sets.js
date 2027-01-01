@@ -2,8 +2,11 @@
 // fills in who each old drill suits, and links the old plays to drills.
 // New documents are only created, never overwritten. In old documents only empty fields are filled,
 // so edits made in the admin panel are kept.
+// The corrections from the audit of the base trainings apply only to records that still look
+// as they did during the audit; null removes a field.
 //   node scripts/apply-coach-sets.js          (dry run, changes nothing)
 //   node scripts/apply-coach-sets.js --write
+const { isDeepStrictEqual } = require('util');
 const admin = require('./admin-app');
 
 const created = {
@@ -13,6 +16,7 @@ const created = {
 };
 const audience = require('./data/drill-audience.json');
 const playDrills = require('./data/play-drills.json');
+const auditFixes = require('./data/audit-fixes.json');
 
 async function main() {
   const [flag] = process.argv.slice(2);
@@ -33,9 +37,11 @@ async function main() {
 
     const backup = {};
     const writes = [];
+    // One update per document: a drill can get both an audience and a correction.
+    const updates = new Map();
     const update = (doc, changes) => {
       backup[doc.ref.path] = doc.data();
-      writes.push(() => transaction.update(doc.ref, { ...changes, updatedAt }));
+      updates.set(doc.ref.path, { ref: doc.ref, changes: { ...updates.get(doc.ref.path)?.changes, ...changes } });
     };
 
     // A training or a play must not point at a drill that is neither in Firestore nor added here.
@@ -86,6 +92,25 @@ async function main() {
       linked += 1;
     }
     console.log(`Old plays to link to drills: ${linked}.`);
+
+    for (const { path, name, before, after } of auditFixes) {
+      const [collection, id] = path.split('/');
+      const doc = docs[collection].get(id);
+      const matches = (fields) =>
+        doc && Object.entries(fields).every(([field, value]) => isDeepStrictEqual(doc.get(field) ?? null, value));
+      if (matches(after)) continue;
+      if (!matches(before)) {
+        console.log(`SKIPPED correction of ${path} (${name}): ${doc ? 'changed since the audit' : 'not found'}`);
+        continue;
+      }
+      requireDrills(path, after.drills?.map(({ drillId }) => drillId) ?? []);
+      console.log(`  correct ${path} (${name}): ${Object.keys(after).join(', ')}`);
+      update(doc, Object.fromEntries(Object.entries(after)
+        .map(([field, value]) => [field, value ?? admin.firestore.FieldValue.delete()])));
+    }
+    for (const { ref, changes } of updates.values()) {
+      writes.push(() => transaction.update(ref, { ...changes, updatedAt }));
+    }
 
     if (!flag || !writes.length) return;
     if (Object.keys(backup).length) {
