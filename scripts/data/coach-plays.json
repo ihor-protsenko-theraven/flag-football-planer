@@ -1,0 +1,272 @@
+[
+  {
+    "id": "def-cover-0-man",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/defense/def-cover-0-man.webp",
+    "personnel": "5v5",
+    "formation": "0 deep",
+    "relatedDrillIds": [
+      "drill_062",
+      "drill_031",
+      "drill_113"
+    ],
+    "createdAt": "2027-01-01T19:00:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Cover 0 Man",
+        "description": "Four defenders take the four receivers man to man, and the fifth rushes. Nobody is left deep.",
+        "keyPoints": [
+          "R: starts more than 7 yards away and goes at the snap. He must arrive before a deep route opens.",
+          "D: take your receiver and stay between him and the end zone.",
+          "The defender on the center lines up over him and waits for a late release.",
+          "Use it when you need a stop on a short 3rd or 4th down.",
+          "Weak spot: one lost step means a touchdown, so do not call it against a faster team."
+        ]
+      },
+      "uk": {
+        "name": "Cover 0 Man",
+        "description": "Четверо захисників беруть чотирьох ресиверів персонально, п’ятий рашить. Глибоко не лишається нікого.",
+        "keyPoints": [
+          "R: стартує далі ніж за 7 ярдів і йде на снепі. Він має встигнути, поки не відкрився глибокий маршрут.",
+          "D: бери свого ресивера і будь між ним та енд-зоною.",
+          "Захисник центра стоїть навпроти нього й чекає на пізній вихід.",
+          "Коли грати: треба зупинити напад на короткій 3-й або 4-й спробі.",
+          "Слабке місце: один програний крок це тачдаун, тож не грайте так проти швидшої команди."
+        ]
+      }
+    }
+  },
+  {
+    "id": "def-cover-3-drop",
+    "category": "defense_scheme",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/defense/def-cover-3-drop.webp",
+    "personnel": "5v5",
+    "formation": "3 deep",
+    "relatedDrillIds": [
+      "drill_117",
+      "drill_002",
+      "drill_080"
+    ],
+    "createdAt": "2027-01-01T19:01:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Cover 3: No Rush",
+        "description": "All five drop into zones: three deep and two short. The QB has seven seconds, but nowhere to throw.",
+        "keyPoints": [
+          "CB and S: split the deep field into thirds and keep every receiver in front of you.",
+          "LB: two short zones, left and right of the center.",
+          "No rush: one of the short defenders counts the seconds out loud.",
+          "Use it on a long 3rd or 4th down and against a QB who likes to throw deep.",
+          "Weak spot: the short sidelines. Give up the catch there and pull the flag at once."
+        ]
+      },
+      "uk": {
+        "name": "Cover 3 без рашу",
+        "description": "Усі п’ятеро відходять у зони: троє глибоко, двоє коротко. У QB сім секунд, але кидати нікуди.",
+        "keyPoints": [
+          "CB і S: ділять глибину поля на третини й тримають усіх ресиверів перед собою.",
+          "LB: дві короткі зони, ліворуч і праворуч від центра.",
+          "Рашу немає: один із коротких захисників уголос рахує секунди.",
+          "Коли грати: довга 3-тя чи 4-та спроба або QB, який любить кидати глибоко.",
+          "Слабке місце: короткі бокові. Віддайте там ловлю й одразу зніміть прапорець."
+        ]
+      }
+    }
+  },
+  {
+    "id": "def-bracket",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/defense/def-bracket.webp",
+    "personnel": "5v5",
+    "formation": "1 deep",
+    "relatedDrillIds": [
+      "drill_006",
+      "drill_036",
+      "drill_030"
+    ],
+    "createdAt": "2027-01-01T19:02:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Bracket the Best Receiver",
+        "description": "Man to man without a rush, and two defenders on their star: one underneath, one over the top.",
+        "keyPoints": [
+          "CB: cover the star from the inside and take away every short throw to him.",
+          "S: stand deep on the side of the star and take everything over the top.",
+          "Other D: man to man with your own receiver, no help behind you.",
+          "Count out loud: without a rush the QB has the full seven seconds.",
+          "Use it when one receiver catches most of their passes. Point at him before the snap."
+        ]
+      },
+      "uk": {
+        "name": "Двоє на найкращого ресивера",
+        "description": "Персональний захист без рашу, а їхню зірку закривають двоє: один знизу, другий зверху.",
+        "keyPoints": [
+          "CB: закривай зірку з внутрішнього боку й забирай усі короткі паси на неї.",
+          "S: стій глибоко з боку зірки й забирай усе, що летить за спину.",
+          "Інші D: персонально зі своїм ресивером, допомоги за спиною немає.",
+          "Рахуйте вголос: без рашу QB має повні сім секунд.",
+          "Коли грати: один ресивер ловить більшість їхніх пасів. Покажіть на нього ще до снепу."
+        ]
+      }
+    }
+  },
+  {
+    "id": "def-goal-line-four",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/defense/def-goal-line-four.webp",
+    "personnel": "5v5",
+    "formation": "Goal line",
+    "relatedDrillIds": [
+      "drill_017",
+      "drill_111",
+      "drill_099"
+    ],
+    "createdAt": "2027-01-01T19:03:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Goal Line: Four Across",
+        "description": "They must pass from the 5, so four defenders build a wall on the goal line and one rushes.",
+        "keyPoints": [
+          "D: four zones side by side, heels just inside the end zone. Look at the QB, not at the receivers.",
+          "Pass the receivers on to your neighbour and do not run across the zone after them.",
+          "R: even here he starts more than 7 yards from the line, so he comes from deep in the end zone.",
+          "Pull the flag at once: a catch before the line is not a touchdown yet.",
+          "Weak spot: the back corners. The outside two drop when a receiver runs behind them."
+        ]
+      },
+      "uk": {
+        "name": "Goal Line: четверо в ряд",
+        "description": "Із 5 ярдів вони мусять пасувати, тож четверо будують стіну на голлайні, а один рашить.",
+        "keyPoints": [
+          "D: чотири зони поруч, п’яти одразу за лінією енд-зони. Дивіться на QB, а не на ресиверів.",
+          "Передавайте ресиверів сусідові й не біжіть за ними через усю зону.",
+          "R: навіть тут стартує далі ніж за 7 ярдів від лінії, тобто з глибини енд-зони.",
+          "Знімайте прапорець одразу: ловля перед лінією ще не тачдаун.",
+          "Слабке місце: задні кути. Двоє крайніх відходять, коли ресивер забігає їм за спину."
+        ]
+      }
+    }
+  },
+  {
+    "id": "def-show-2-play-1",
+    "category": "defense_scheme",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/defense/def-show-2-play-1.webp",
+    "personnel": "5v5",
+    "formation": "2 deep, then 1",
+    "relatedDrillIds": [
+      "drill_118",
+      "drill_080",
+      "drill_117"
+    ],
+    "createdAt": "2027-01-01T19:04:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Show Cover 2, Play Cover 1",
+        "description": "Two safeties stand deep, and at the snap one of them drops into the short middle right in the path of the pass.",
+        "keyPoints": [
+          "Before the snap: two deep safeties and a calm picture of Cover 2.",
+          "Left S: at the snap run to the deep middle. You are the only one deep.",
+          "Right S: come down into the short middle and look at the eyes of the QB.",
+          "CB and R: two corners play man outside, R rushes from more than 7 yards.",
+          "Use it after two or three honest Cover 2 snaps, when the QB already trusts the picture.",
+          "Weak spot: two receivers in the middle against one defender, so the rush must be quick."
+        ]
+      },
+      "uk": {
+        "name": "Показати Cover 2, зіграти Cover 1",
+        "description": "Двоє сейфті стоять глибоко, а на снепі один спускається в короткий центр, просто на шлях пасу.",
+        "keyPoints": [
+          "До снепу: двоє глибоких сейфті й спокійна картина Cover 2.",
+          "Лівий S: на снепі біжи в глибокий центр. Ти єдиний глибоко.",
+          "Правий S: спускайся в короткий центр і дивись в очі QB.",
+          "CB і R: двоє корнерів грають персонально по краях, R рашить із відстані понад 7 ярдів.",
+          "Коли грати: після двох-трьох чесних Cover 2, коли QB уже вірить картині.",
+          "Слабке місце: двоє ресиверів у центрі на одного захисника, тож раш має бути швидким."
+        ]
+      }
+    }
+  },
+  {
+    "id": "def-one-rush-one-drop",
+    "category": "defense_scheme",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/defense/def-one-rush-one-drop.webp",
+    "personnel": "5v5",
+    "formation": "Two at 7 yards",
+    "relatedDrillIds": [
+      "drill_113",
+      "drill_118",
+      "ig-DhF6_EQtLbX"
+    ],
+    "createdAt": "2027-01-01T19:05:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Two Show, One Rushes",
+        "description": "Two defenders stand ready to blitz, one goes, and the other drops into the quick pass.",
+        "keyPoints": [
+          "Both R: line up more than 7 yards away in the same stance.",
+          "Only the one who really rushes raises his hand.",
+          "The other waits for the snap and drops into the short middle, where the QB throws against a blitz.",
+          "Two CB: man to man outside. S: deep middle.",
+          "Use it against a QB who throws quickly when he sees two rushers.",
+          "Weak spot: a back or a center who leaves late for the flat."
+        ]
+      },
+      "uk": {
+        "name": "Двоє показують, один рашить",
+        "description": "Двоє стоять готові до бліцу, один іде, а другий відходить під швидкий пас.",
+        "keyPoints": [
+          "Обидва R: стають далі ніж за 7 ярдів в однаковій стійці.",
+          "Руку піднімає лише той, хто справді рашить.",
+          "Другий чекає снепу й відходить у короткий центр, куди QB кидає проти бліцу.",
+          "Двоє CB: персонально по краях. S: глибокий центр.",
+          "Коли грати: проти QB, який швидко кидає, щойно бачить двох рашерів.",
+          "Слабке місце: гравець із бекфілду або центр, який пізно виходить у флет."
+        ]
+      }
+    }
+  },
+  {
+    "id": "def-last-play-four-deep",
+    "category": "defense_scheme",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/defense/def-last-play-four-deep.webp",
+    "personnel": "5v5",
+    "formation": "4 deep",
+    "relatedDrillIds": [
+      "drill_087",
+      "drill_024",
+      "drill_100"
+    ],
+    "createdAt": "2027-01-01T19:06:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Last Play: Four Deep",
+        "description": "A few seconds left and you are ahead. Four defenders split the deep field, one stays short, nobody rushes.",
+        "keyPoints": [
+          "D: four deep zones from sideline to sideline. Nobody gets behind you.",
+          "The fifth defender stays in the short middle and pulls the flag after a catch in front of him.",
+          "Give up the short catch: it does not win the game.",
+          "On a long ball knock it down to the ground; do not try to catch it in a crowd.",
+          "Do not use it while they still have time for two or three short passes."
+        ]
+      },
+      "uk": {
+        "name": "Останній розіграш: четверо глибоко",
+        "description": "Лишилося кілька секунд, і ви попереду. Четверо ділять глибину, один лишається коротко, ніхто не рашить.",
+        "keyPoints": [
+          "D: чотири глибокі зони від бокової до бокової. Ніхто не опиняється за вашою спиною.",
+          "П’ятий лишається в короткому центрі й знімає прапорець після ловлі перед ним.",
+          "Віддайте коротку ловлю: вона не виграє гру.",
+          "Довгий м’яч збивайте на землю, не намагайтеся ловити його в натовпі.",
+          "Не грайте так, поки в них є час на два-три короткі паси."
+        ]
+      }
+    }
+  }
+]

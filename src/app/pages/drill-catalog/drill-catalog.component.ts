@@ -11,11 +11,17 @@ import { map, startWith } from 'rxjs/operators';
 import { DrillService } from '../../services/drill/drill.service';
 import { DrillUiService } from '../../services/drill/drill-ui.service';
 import {
+  AGE_GROUPS,
+  AgeGroup,
   Drill,
   DRILL_CATEGORIES,
   DRILL_LEVELS,
+  DRILL_PLACES,
   DrillCategory,
   DrillLevel,
+  DrillPlace,
+  GROUP_SIZES,
+  GroupSize,
   FirestoreDrill
 } from '../../models/drill.model';
 import { DrillCardComponent } from '../../components/drill-card/drill-card.component';
@@ -81,11 +87,17 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
 
   readonly categories = DRILL_CATEGORIES;
   readonly levels = DRILL_LEVELS;
+  readonly ages = AGE_GROUPS;
+  readonly groupSizes = GROUP_SIZES;
+  readonly places = DRILL_PLACES;
 
   // Filter Signals
   searchQuery = signal<string>('');
   selectedCategory = signal<DrillCategory | 'all'>('all');
   selectedLevel = signal<DrillLevel | 'all'>('all');
+  selectedAge = signal<AgeGroup | undefined>(undefined);
+  selectedGroupSize = signal<GroupSize | undefined>(undefined);
+  selectedPlace = signal<DrillPlace | undefined>(undefined);
 
   readonly isLoading = computed(() => this.drillService.state().status === 'loading');
   readonly hasError = computed(() => this.drillService.state().status === 'error');
@@ -110,6 +122,10 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
       if (params['q']) this.searchQuery.set(params['q']);
       if (params['cat']) this.selectedCategory.set(params['cat'] as DrillCategory);
       if (params['lvl']) this.selectedLevel.set(params['lvl'] as DrillLevel);
+      // A hand-edited link with an unknown value must not hide every drill.
+      this.selectedAge.set(AGE_GROUPS.find(age => age === params['age']));
+      this.selectedGroupSize.set(GROUP_SIZES.find(size => size.value === params['size'])?.value);
+      this.selectedPlace.set(DRILL_PLACES.find(place => place.value === params['place'])?.value);
     });
   }
 
@@ -125,20 +141,23 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
     const cat = this.selectedCategory() === 'all' ? undefined : (this.selectedCategory() as DrillCategory);
     const lvl = this.selectedLevel() === 'all' ? undefined : (this.selectedLevel() as DrillLevel);
 
-    return this.drillService.filterAndSearchDrills(term, cat, lvl);
+    return this.drillService.filterAndSearchDrills(term, cat, lvl, {
+      age: this.selectedAge(),
+      groupSize: this.selectedGroupSize(),
+      place: this.selectedPlace()
+    });
   });
 
-  areFiltersActive = computed(() => {
-    return this.searchQuery().trim() !== '' ||
-      this.selectedCategory() !== 'all' ||
-      this.selectedLevel() !== 'all';
-  });
+  areFiltersActive = computed(() => this.activeFiltersCount() > 0);
 
   activeFiltersCount = computed(() => {
     let count = 0;
     if (this.searchQuery().trim()) count++;
     if (this.selectedCategory() !== 'all') count++;
     if (this.selectedLevel() !== 'all') count++;
+    if (this.selectedAge()) count++;
+    if (this.selectedGroupSize()) count++;
+    if (this.selectedPlace()) count++;
     return count;
   });
 
@@ -147,6 +166,9 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
     if (this.searchQuery().trim()) queryParams.q = this.searchQuery();
     if (this.selectedCategory() !== 'all') queryParams.cat = this.selectedCategory();
     if (this.selectedLevel() !== 'all') queryParams.lvl = this.selectedLevel();
+    if (this.selectedAge()) queryParams.age = this.selectedAge();
+    if (this.selectedGroupSize()) queryParams.size = this.selectedGroupSize();
+    if (this.selectedPlace()) queryParams.place = this.selectedPlace();
 
     this.router.navigate([], {
       relativeTo: this.route,
@@ -170,6 +192,21 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
     this.updateUrl();
   }
 
+  setAge(val: AgeGroup | undefined): void {
+    this.selectedAge.set(val);
+    this.updateUrl();
+  }
+
+  setGroupSize(val: GroupSize | undefined): void {
+    this.selectedGroupSize.set(val);
+    this.updateUrl();
+  }
+
+  setPlace(val: DrillPlace | undefined): void {
+    this.selectedPlace.set(val);
+    this.updateUrl();
+  }
+
   toggleFilters(): void {
     this.isMobileFiltersOpen.update(v => !v);
   }
@@ -178,6 +215,9 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
     this.searchQuery.set('');
     this.selectedCategory.set('all');
     this.selectedLevel.set('all');
+    this.selectedAge.set(undefined);
+    this.selectedGroupSize.set(undefined);
+    this.selectedPlace.set(undefined);
     this.updateUrl();
   }
 

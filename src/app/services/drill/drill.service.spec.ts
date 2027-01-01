@@ -1,6 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { provideTranslateService } from '@ngx-translate/core';
 import { FIRESTORE } from '../../core/config/firestore.config';
+import { DrillAudience, suitsAudience } from '../../models/drill.model';
 import { DrillService } from './drill.service';
 
 const sdk = vi.hoisted(() => ({
@@ -49,5 +50,20 @@ describe('DrillService loading', () => {
     sdk.success({ docs: [] });
     expect(service.state().status).toBe('ready');
     expect(sdk.listen).toHaveBeenCalledTimes(2);
+  });
+});
+
+describe('suitsAudience', () => {
+  const drill = { ages: ['10-12'], groupSizes: ['class'], places: [] } as DrillAudience;
+
+  it('checks every chosen value', () => {
+    expect(suitsAudience(drill, {})).toBe(true);
+    expect(suitsAudience(drill, { age: '10-12', groupSize: 'class' })).toBe(true);
+    expect(suitsAudience(drill, { age: '10-12', groupSize: 'small' })).toBe(false);
+    expect(suitsAudience(drill, { age: '16+' })).toBe(false);
+  });
+  it('treats an empty or missing list as no limit', () => {
+    expect(suitsAudience(drill, { place: 'gym' })).toBe(true);
+    expect(suitsAudience({}, { age: '6-9', groupSize: 'team', place: 'field' })).toBe(true);
   });
 });

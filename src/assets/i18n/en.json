@@ -56,7 +56,10 @@
     "SHOWING_RESULTS": "Showing {{count}} drills",
     "RESULTS_TITLE": "Results found",
     "NO_RESULTS_TITLE": "No drills found",
-    "NO_RESULTS_DESC": "Try adjusting your filters to see more results"
+    "NO_RESULTS_DESC": "Try adjusting your filters to see more results",
+    "ANY_AGE": "Any age",
+    "ANY_GROUP": "Any group",
+    "ANY_PLACE": "Gym or field"
   },
   "COMBINATIONS": {
     "TITLE": "Plays",
@@ -81,7 +84,8 @@
       "BASIC": "Basic",
       "INTERMEDIATE": "Intermediate",
       "PRO": "Pro"
-    }
+    },
+    "RELATED_DRILLS": "Drills to prepare"
   },
   "DRILL": {
     "CATEGORIES": {
@@ -96,6 +100,19 @@
       "BEGINNER": "Beginner",
       "INTERMEDIATE": "Intermediate",
       "ADVANCED": "Advanced"
+    },
+    "AGE": "Age",
+    "YEARS": "Ages {{range}}",
+    "GROUP_SIZE": "Group size",
+    "PLACE": "Place",
+    "GROUP_SIZES": {
+      "SMALL": "Up to 8 people",
+      "TEAM": "9–15 people",
+      "CLASS": "16 or more"
+    },
+    "PLACES": {
+      "GYM": "Gym",
+      "FIELD": "Field"
     }
   },
   "DRILL_DETAIL": {
@@ -106,7 +123,8 @@
     "NO_VIDEO": "No video available",
     "RELATED_DRILLS": "Related Drills",
     "DRILL_ADDED": "Drill added to training!",
-    "DRILL_ALREADY_EXISTS": "Drill is already in training"
+    "DRILL_ALREADY_EXISTS": "Drill is already in training",
+    "SUITS": "Who it suits"
   },
   "MY_TRAININGS": {
     "BASE_TITLE": "Starter Trainings",
@@ -127,7 +145,14 @@
     "CONFIRM_DELETE": "Are you sure you want to delete \"{{name}}\"? This action cannot be undone.",
     "NO_SCHEDULE": "Not scheduled",
     "SCHEDULED_FOR": "Scheduled for",
-    "DELETE_FAILED": "Could not delete the training. Please try again."
+    "DELETE_FAILED": "Could not delete the training. Please try again.",
+    "SETS": {
+      "LABEL": "Sets",
+      "ALL": "All",
+      "SCHOOL": "PE teachers",
+      "STARTER": "New coaches",
+      "ADVANCED": "Experienced coaches"
+    }
   },
   "CONFIRMATION": {
     "TITLE": "Confirm Action"
@@ -282,7 +307,8 @@
       },
       "PLACEHOLDERS": {
         "KEY_POINT": "Key point..."
-      }
+      },
+      "ADD_RELATED_DRILL": "Add a drill..."
     }
   },
   "LOGIN": {

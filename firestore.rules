@@ -54,7 +54,7 @@ service cloud.firestore {
 
       // Keep in sync with BASE_AUTHORS in src/app/models/training.model.ts.
       function isBaseAuthor(author) {
-        return author in ['coach_default', 'coach_mid', 'coach_pro'];
+        return author in ['coach_default', 'coach_mid', 'coach_pro', 'coach_school'];
       }
 
       function canManage() {

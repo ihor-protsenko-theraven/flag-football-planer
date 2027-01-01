@@ -12,7 +12,15 @@ import { RouterLink } from '@angular/router';
 
 import { DrillAdminService } from '../../../services/drill/drill-admin.service';
 import { DrillUiService } from '../../../services/drill/drill-ui.service';
-import { DRILL_CATEGORIES, DRILL_LEVELS, DrillCategory, FirestoreDrill } from '../../../models/drill.model';
+import {
+  AGE_GROUPS,
+  DRILL_CATEGORIES,
+  DRILL_LEVELS,
+  DRILL_PLACES,
+  DrillCategory,
+  FirestoreDrill,
+  GROUP_SIZES
+} from '../../../models/drill.model';
 import { BaseEditorComponent } from '../../../core/components/base-editor.component';
 import { APP_ROUTES } from '../../../core/constants/routes';
 import { TranslationTabsComponent } from '../../../core/components/translation-tabs/translation-tabs.component';
@@ -44,6 +52,12 @@ export class DrillEditorComponent extends BaseEditorComponent<FirestoreDrill> {
 
   readonly categories = DRILL_CATEGORIES;
   readonly levels = DRILL_LEVELS;
+  /** Multiple-choice fields: form control, caption and options. */
+  readonly audienceFields = [
+    { control: 'ages', label: 'DRILL.AGE', options: AGE_GROUPS.map(age => ({ value: age as string, key: 'DRILL.YEARS', params: { range: age } })) },
+    { control: 'groupSizes', label: 'DRILL.GROUP_SIZE', options: GROUP_SIZES.map(size => ({ value: size.value as string, key: size.translationKey, params: {} })) },
+    { control: 'places', label: 'DRILL.PLACE', options: DRILL_PLACES.map(place => ({ value: place.value as string, key: place.translationKey, params: {} })) }
+  ];
 
   protected override get service() { return this.drillAdmin; }
   protected override get translationKeyPrefix() { return 'EDITOR.DRILL'; }
@@ -85,6 +99,9 @@ export class DrillEditorComponent extends BaseEditorComponent<FirestoreDrill> {
       duration: [10, [Validators.required, Validators.min(1)]],
       category: ['passing', Validators.required],
       level: ['beginner', Validators.required],
+      ages: this.fb.nonNullable.control<string[]>([]),
+      groupSizes: this.fb.nonNullable.control<string[]>([]),
+      places: this.fb.nonNullable.control<string[]>([]),
       imageUrl: [''],
       videoUrl: [''],
       translations: this.fb.group({
@@ -122,6 +139,9 @@ export class DrillEditorComponent extends BaseEditorComponent<FirestoreDrill> {
       duration: drill.duration,
       category: drill.category,
       level: drill.level,
+      ages: drill.ages ?? [],
+      groupSizes: drill.groupSizes ?? [],
+      places: drill.places ?? [],
       imageUrl: drill.imageUrl || '',
       videoUrl: drill.videoUrl || '',
       translations: {
@@ -179,6 +199,18 @@ export class DrillEditorComponent extends BaseEditorComponent<FirestoreDrill> {
 
   removeItem(array: FormArray, index: number) {
     array.removeAt(index);
+    this.editorForm.markAsDirty();
+  }
+
+  isChosen(control: string, value: string): boolean {
+    return (this.editorForm.get(control)?.value as string[]).includes(value);
+  }
+
+  toggleChoice(field: { control: string; options: { value: string }[] }, value: string): void {
+    const chosen = !this.isChosen(field.control, value);
+    // Built from the options, so the saved order does not depend on the order of clicks.
+    this.editorForm.get(field.control)!.setValue(field.options.map(option => option.value)
+      .filter(option => option === value ? chosen : this.isChosen(field.control, option)));
     this.editorForm.markAsDirty();
   }
 

@@ -1,4 +1,4 @@
-import { Component, effect, inject, input, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
+import { Component, computed, effect, inject, input, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { TranslateModule } from '@ngx-translate/core';
@@ -9,6 +9,8 @@ import { LoadErrorComponent } from '../../components/load-error/load-error.compo
 import { VideoPlayerModalComponent } from '../../components/video-player-modal/video-player-modal.component';
 import { PlaysService } from '../../services/plays/plays.service';
 import { PlaysUiService } from '../../services/plays/plays-ui.service';
+import { DrillCardComponent } from '../../components/drill-card/drill-card.component';
+import { DrillService } from '../../services/drill/drill.service';
 import { LocalizedPlayPipe } from '../../core/pipes/localized-play.pipe';
 import { resolveImageUrl } from '../../core/utils/image-url';
 import { APP_ROUTES } from '../../core/constants/routes';
@@ -16,7 +18,7 @@ import { APP_ROUTES } from '../../core/constants/routes';
 @Component({
   selector: 'app-combination-detail',
   standalone: true,
-  imports: [CommonModule, RouterModule, TranslateModule, VideoPlayerModalComponent, LocalizedPlayPipe, LoadErrorComponent],
+  imports: [CommonModule, RouterModule, TranslateModule, VideoPlayerModalComponent, LocalizedPlayPipe, LoadErrorComponent, DrillCardComponent],
   templateUrl: './play-detail.component.html',
 })
 export class PlayDetailComponent implements OnInit, OnDestroy {
@@ -24,11 +26,20 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
   private router = inject(Router);
   private playsService = inject(PlaysService);
   uiService = inject(PlaysUiService);
+  private readonly drillService = inject(DrillService);
 
   private destroy$ = new Subject<void>();
   /** Unsaved play from the admin editor; when set, nothing is loaded. */
   readonly previewPlay = input<FirestorePlays>();
   play = signal<FirestorePlays | null>(null);
+
+  /** Drills that prepare for this play, in the order of the list; deleted drills are left out. */
+  readonly relatedDrills = computed(() => {
+    const ids = this.play()?.relatedDrillIds;
+    if (!ids?.length) return [];
+    const drills = new Map(this.drillService.drills().map(drill => [drill.id, drill]));
+    return ids.flatMap(id => drills.get(id) ?? []);
+  });
 
   loader = signal(true);
   readonly hasError = signal(false);
@@ -77,6 +88,10 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
   ngOnDestroy(): void {
     this.destroy$.next();
     this.destroy$.complete();
+  }
+
+  openDrill(id: string): void {
+    if (!this.previewPlay()) this.router.navigate([APP_ROUTES.CATALOG_DETAIL(id)]);
   }
 
   goBack() {

@@ -118,7 +118,7 @@ describe("training-plans: other people's data", () => {
 });
 
 describe('training-plans: starter set', () => {
-  const baseAuthors = ['coach_default', 'coach_mid', 'coach_pro'];
+  const baseAuthors = ['coach_default', 'coach_mid', 'coach_pro', 'coach_school'];
 
   it('is listed and readable for guests and coaches, without private plans', async () => {
     for (const db of [guest(), alice()]) {

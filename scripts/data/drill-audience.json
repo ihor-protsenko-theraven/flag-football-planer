@@ -1,0 +1,1719 @@
+[
+  {
+    "id": "drill_001",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_002",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_004",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_005",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_006",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_007",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_008",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_009",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_010",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_011",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_012",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_013",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_015",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_016",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_017",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_018",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_019",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_020",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_021",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_022",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_023",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_024",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_025",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_026",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_029",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_030",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_031",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_032",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_033",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_034",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_035",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_036",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_037",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_038",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_039",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_040",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_041",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_042",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_043",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_045",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_046",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_047",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_048",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_049",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_050",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ],
+    "level": "beginner",
+    "levelBefore": "all"
+  },
+  {
+    "id": "drill_051",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_052",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_053",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_055",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_056",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_057",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_058",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_059",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_060",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_061",
+    "ages": [
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_062",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_063",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_064",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_065",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_066",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_067",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_068",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_069",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_070",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_072",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_073",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_074",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_075",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ],
+    "level": "beginner",
+    "levelBefore": "all"
+  },
+  {
+    "id": "drill_076",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_077",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_078",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_079",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_080",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_081",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_084",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_085",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "level": "intermediate",
+    "levelBefore": "all"
+  },
+  {
+    "id": "drill_086",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_087",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_088",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_089",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "drill_091",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_092",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_093",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_094",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_096",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_097",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_098",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_099",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "drill_100",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DcmNzONqlO6-1",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DdAPaCXq40G-1",
+    "ages": [
+      "6-9",
+      "10-12"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym"
+    ]
+  },
+  {
+    "id": "ig-DdAPaCXq40G-2",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DdAPaCXq40G-3",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-Dg-Q3bOoMRx",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-Dgz4aiDozQL",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DhA3dO8hWqu",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DhEk_FgkSV9",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DhF6_EQtLbX",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DhNpbEHpcEB",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DhRc7DYErG8",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DhZLSiFm7Ud",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DhahZDFM-bz",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-DhfrscVhs1T",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  },
+  {
+    "id": "ig-Dhjeh4JDWZ3",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ]
+  }
+]
