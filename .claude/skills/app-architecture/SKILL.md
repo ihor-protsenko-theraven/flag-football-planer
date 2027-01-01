@@ -38,6 +38,8 @@ Then build from the inside out: model, rules with tests, db service, feature ser
 | Shared component | `components` | show inputs, emit outputs | load data |
 | Core | `core` | auth, guards, config, routes, pipes, utils | depend on pages |
 
+Trainings and playbooks share their Firestore access, ownership and drafts in `services/plans`. Extend those classes for another kind of record that belongs to a coach.
+
 `drill.service.ts` and `plays.service.ts` are older and read Firestore themselves. Extend them as they are. Give a new collection its own db service.
 
 Allowed imports (`self-review/check.mjs` reports the others):
@@ -83,9 +85,9 @@ Loading (`app-skeleton-card`), error with a retry (`app-load-error`), empty with
 ## Access
 
 - `firestore.rules` decides. `canManage` and route guards only hide buttons and pages.
-- Roles: guest (catalogues and base trainings, read only), coach (own trainings), admin (catalogues and base trainings).
-- A new `training-plans` field must also be allowed in `isValidPlan`. A new collection needs its own rules and tests in `firestore-tests`.
-- `BASE_SETS` authors in `training.model.ts` and `isBaseAuthor` in `firestore.rules` must match.
+- Roles: guest (catalogues, base trainings and playbooks, read only), coach (own trainings and playbooks), admin (catalogues, base trainings and playbooks).
+- A new `training-plans` or `playbooks` field must also be allowed in `isValidPlan` or `isValidPlaybook`. A new collection needs its own rules and tests in `firestore-tests`.
+- `BASE_SETS` authors in `plan.model.ts` and `isBaseAuthor` in `firestore.rules` must match.
 - Rules are released by hand, before the code that needs them reaches `main`. Say so in the pull request.
 
 ## Old records

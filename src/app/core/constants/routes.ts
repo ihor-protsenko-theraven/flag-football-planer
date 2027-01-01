@@ -3,6 +3,7 @@ export enum RoutePath {
     BUILDER = 'builder',
     TRAININGS = 'trainings',
     PLAYS = 'plays',
+    PLAYBOOKS = 'playbooks',
     ADMIN = 'admin',
     LOGIN = 'login',
     NEW = 'new',
@@ -22,6 +23,11 @@ export const APP_ROUTES = {
     TRAINING_COPY: (id: string) => `/${RoutePath.TRAININGS}/${id}/${RoutePath.COPY}`,
     PLAYS: `/${RoutePath.PLAYS}`,
     PLAY_DETAIL: (id: string) => `/${RoutePath.PLAYS}/${id}`,
+    PLAYBOOKS: `/${RoutePath.PLAYBOOKS}`,
+    PLAYBOOK_NEW: `/${RoutePath.PLAYBOOKS}/${RoutePath.NEW}`,
+    PLAYBOOK_DETAIL: (id: string) => `/${RoutePath.PLAYBOOKS}/${id}`,
+    PLAYBOOK_EDIT: (id: string) => `/${RoutePath.PLAYBOOKS}/${id}/${RoutePath.EDIT}`,
+    PLAYBOOK_COPY: (id: string) => `/${RoutePath.PLAYBOOKS}/${id}/${RoutePath.COPY}`,
 
     LOGIN: `/${RoutePath.LOGIN}`,
 
@@ -50,6 +56,11 @@ export const ROUTE_PATTERNS = {
     TRAINING_COPY: `${RoutePath.TRAININGS}/${RoutePath.ID_PARAM}/${RoutePath.COPY}`,
     PLAYS: RoutePath.PLAYS,
     PLAY_DETAIL: `${RoutePath.PLAYS}/${RoutePath.ID_PARAM}`,
+    PLAYBOOKS: RoutePath.PLAYBOOKS,
+    PLAYBOOK_NEW: `${RoutePath.PLAYBOOKS}/${RoutePath.NEW}`,
+    PLAYBOOK_DETAIL: `${RoutePath.PLAYBOOKS}/${RoutePath.ID_PARAM}`,
+    PLAYBOOK_EDIT: `${RoutePath.PLAYBOOKS}/${RoutePath.ID_PARAM}/${RoutePath.EDIT}`,
+    PLAYBOOK_COPY: `${RoutePath.PLAYBOOKS}/${RoutePath.ID_PARAM}/${RoutePath.COPY}`,
 
     LOGIN: RoutePath.LOGIN,
 

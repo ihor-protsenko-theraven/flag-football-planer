@@ -15,7 +15,7 @@ Open http://127.0.0.1:4200. No `--legacy-peer-deps` or `--force` is needed. Angu
 
 ## Firebase setup and access
 
-The frontend uses Cloud Firestore collections `drills`, `plays` and `training-plans`. The JSON files under `src/assets/data` are not an automatic fallback for Firestore errors.
+The frontend uses Cloud Firestore collections `drills`, `plays`, `training-plans` and `playbooks`. The JSON files under `src/assets/data` are not an automatic fallback for Firestore errors.
 
 - Configure your development Firebase web app in `src/environments/environment.development.ts`; production uses `environment.ts`. Angular's development configuration replaces the environment file.
 - Localhost still connects to the configured remote Firebase project. No emulator or offline database is implicitly enabled.
@@ -25,6 +25,7 @@ The frontend uses Cloud Firestore collections `drills`, `plays` and `training-pl
 - The admin editor requires a signed-in user with the **boolean custom claim `admin: true`**. Merely signing in is insufficient. Grant it with `node scripts/set-admin.js <email>` (`--remove` to revoke); this needs `serviceAccountKey.json` in the repository root. Sign in again after a claim change.
 - The browser guard is only navigation control. The deployed Firestore rules must independently enforce read/write permissions and validate documents.
 - Security rules live in `firestore.rules`: `training-plans` are private to their author except the public starter set (see `isBaseAuthor`, mirrored by `BASE_AUTHORS` in the app), `drills` and `plays` are readable by everyone and writable by admins, everything else is denied. `npm run deploy` publishes hosting only.
+- `playbooks` follow the same access rules as `training-plans` and have their own validation, `isValidPlaybook`.
 - A new `training-plans` field must also be added to `isValidPlan` in the rules, otherwise saves are rejected.
 - Do not open all Firestore writes to fix local access. Change `firestore.rules` and run `npm run test:rules`.
 
@@ -46,6 +47,8 @@ Plays and drills taken from Instagram live in `scripts/data/instagram-plays.json
 `node scripts/update-base-trainings.js` lists the new drill lists of the base trainings (`scripts/data/base-trainings.json`); `--write` applies them and saves the old records to a git-ignored `*.backup.json` file. Run `apply-ifaf-fixes.js --write` before it. Trainings edited since then are skipped.
 
 `node scripts/apply-coach-sets.js` lists the drills, defence plays and base trainings for PE teachers, new and experienced coaches (`scripts/data/coach-*.json`), the audience of the older drills (`drill-audience.json`) and the drills shown under plays (`play-drills.json`) and corrections from the audit of the base trainings (`audit-fixes.json`); `--write` applies them. New records are only created, in old ones only empty fields are filled, corrections skip records edited since the audit, and the old versions go to a git-ignored `*.backup.json` file. Release `firestore.rules` first (the lessons have their own built-in author, `coach_school`), then hosting, then run the script.
+
+`node scripts/add-base-playbooks.js` lists the base playbooks (`scripts/data/base-playbooks.json`); `--write` creates the missing ones and never overwrites existing ones. Release `firestore.rules` first, then hosting, then run the script.
 
 References: [Firebase setup](https://firebase.google.com/docs/web/setup), [custom claims](https://firebase.google.com/docs/auth/admin/custom-claims), [security rules](https://firebase.google.com/docs/firestore/security/get-started).
 
@@ -71,12 +74,16 @@ Production assets are generated in `dist/flag-football-planer/browser`. The buil
 - `src/app/services/drill`, `src/app/services/plays`: shared live catalogs, loading/error/retry state, localized views.
 - `src/app/pages/admin`: dashboard, drill editor and play editor, all behind the admin guard.
 - `src/app/services/training`: Firestore access, serialization, builder state.
+- `src/app/services/plans`: what trainings and playbooks share: Firestore access, ownership, drafts.
+- `src/app/services/playbook`: playbooks, their builder state and the two PDF layouts.
 - `src/app/core/auth`: session state, Google sign-in and administrator claim check.
 - `src/assets/i18n`: Ukrainian and English translations, including PDF labels.
 
 Saving disables repeated submission while pending, omits absent fields from Firestore payloads, recalculates duration, and shows success only after persistence. A failed save retains the plan. Subscriptions are released with their component lifetime, and collection streams are shared rather than duplicated.
 
 PDFMake and its embedded fonts are loaded only when exporting. PDF labels follow the current language; the scheduled date is used when available. Export preserves the training's drill order in memory. Initial production bundle budgets are 900 kB warning / 1 MB error.
+
+A playbook exports as a full PDF (diagram and text of every play) or as a cheat sheet (up to 16 diagrams on a page, defence on a page of its own). Diagrams are converted from WebP to JPEG in the browser, so an image on another host is printed only if that host allows cross-origin reads.
 
 Unsaved builder changes are kept in the browser's `localStorage` and survive a refresh; a new training, each edited training and each copy have separate drafts. Drafts belong to the signed-in account; drills picked by a guest join the draft of the account they sign in to. A new training keeps its document ID and creation date across save attempts, so a retry never creates a duplicate. A save not confirmed by the server within 15 seconds is reported as an error.
 

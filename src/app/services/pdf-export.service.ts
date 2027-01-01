@@ -7,6 +7,7 @@ import { TDocumentDefinitions, Content, StyleDictionary } from 'pdfmake/interfac
 import { Training } from '../models/training.model';
 import { Drill } from '../models/drill.model';
 import { PDF_THEME_CONFIG } from '../core/config/pdf-theme.config';
+import { downloadPdf } from '../core/utils/pdf-make';
 
 
 @Injectable({
@@ -17,17 +18,6 @@ export class PdfExportService {
     private readonly config = inject(PDF_THEME_CONFIG);
 
     async exportTrainingToPDF(training: Training, drills: Drill[]): Promise<void> {
-        const [{ default: pdfMake }, { default: fonts }] = await Promise.all([
-            import('pdfmake/build/pdfmake'), import('pdfmake/build/vfs_fonts')
-        ]);
-
-        // pdfmake 0.2 exports a filename-to-base64 map; its published types use an older shape.
-        const vfs: Record<string, string> = {};
-        for (const [name, content] of Object.entries(fonts)) {
-            if (typeof content === 'string') vfs[name] = content;
-        }
-        if (!Object.keys(vfs).length) throw new Error('PDF fonts could not be loaded');
-
         const drillMap = new Map(drills.map(d => [d.id, d]));
 
         const documentDefinition: TDocumentDefinitions = {
@@ -98,7 +88,7 @@ export class PdfExportService {
             }
         };
 
-        pdfMake.createPdf(documentDefinition, undefined, undefined, vfs).download(`${training.name.replace(/\s+/g, '_')}_Training_Plan.pdf`);
+        await downloadPdf(documentDefinition, `${training.name.replace(/\s+/g, '_')}_Training_Plan.pdf`);
     }
 
     private getStyles(): StyleDictionary {

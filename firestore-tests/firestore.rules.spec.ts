@@ -35,6 +35,16 @@ const plan = (id: string, createdBy: string) => ({
   createdAt: '2026-12-01T09:00:00.000Z',
 });
 
+const playbook = (id: string, createdBy: string) => ({
+  id,
+  name: 'Fall',
+  description: null,
+  level: 'beginner',
+  plays: [{ playId: 'p1', group: 'run' }],
+  createdBy,
+  createdAt: '2026-12-01T09:00:00.000Z',
+});
+
 const guest = () => env.unauthenticatedContext().firestore();
 const alice = () => env.authenticatedContext('alice').firestore();
 const bob = () => env.authenticatedContext('bob').firestore();
@@ -55,6 +65,8 @@ beforeEach(async () => {
     await setDoc(doc(db, 'training-plans/a1'), plan('a1', 'alice'));
     await setDoc(doc(db, 'training-plans/b1'), plan('b1', 'bob'));
     await setDoc(doc(db, 'training-plans/old'), plan('old', 'coach_default'));
+    await setDoc(doc(db, 'playbooks/a1'), playbook('a1', 'alice'));
+    await setDoc(doc(db, 'playbooks/base'), playbook('base', 'coach_pro'));
     await setDoc(doc(db, 'drills/d1'), { level: 'beginner' });
     await setDoc(doc(db, 'plays/p1'), { complexity: 'basic' });
   });
@@ -163,6 +175,53 @@ describe('training-plans: validation', () => {
     await assertFails(
       setDoc(doc(alice(), 'training-plans/v1'), { ...plan('v1', 'alice'), ...change }),
     );
+  });
+});
+
+describe('playbooks', () => {
+  it('are created, edited and deleted by their author', async () => {
+    const db = alice();
+    await assertSucceeds(setDoc(doc(db, 'playbooks/a2'), playbook('a2', 'alice')));
+    await assertSucceeds(updateDoc(doc(db, 'playbooks/a1'), { name: 'Spring', updatedAt: '2027-01-01T00:00:00.000Z' }));
+    const own = query(collection(db, 'playbooks'), where('createdBy', 'in', ['alice']));
+    expect((await assertSucceeds(getDocs(own))).docs.map((d) => d.id)).toEqual(['a1', 'a2']);
+    await assertSucceeds(deleteDoc(doc(db, 'playbooks/a1')));
+  });
+
+  it.each([
+    ['another coach', () => bob()],
+    ['a guest', () => guest()],
+    ['an admin', () => admin()],
+  ])('of a coach are closed to %s', async (_who, connect) => {
+    const ref = doc(connect(), 'playbooks/a1');
+    await assertFails(getDoc(ref));
+    await assertFails(updateDoc(ref, { name: 'Hacked' }));
+    await assertFails(deleteDoc(ref));
+    await assertFails(setDoc(doc(connect(), 'playbooks/x'), playbook('x', 'alice')));
+    await assertFails(getDocs(collection(connect(), 'playbooks')));
+  });
+
+  it('of the base set are read by everyone and changed only by admins', async () => {
+    for (const db of [guest(), alice()]) {
+      const base = query(collection(db, 'playbooks'), where('createdBy', 'in', ['coach_default', 'coach_pro']));
+      expect((await assertSucceeds(getDocs(base))).docs.map((d) => d.id)).toEqual(['base']);
+      await assertFails(updateDoc(doc(db, 'playbooks/base'), { name: 'Hacked' }));
+      await assertFails(deleteDoc(doc(db, 'playbooks/base')));
+      await assertFails(setDoc(doc(db, 'playbooks/x'), playbook('x', 'coach_pro')));
+    }
+    await assertSucceeds(updateDoc(doc(admin(), 'playbooks/base'), { name: 'Better name' }));
+    await assertFails(updateDoc(doc(admin(), 'playbooks/base'), { createdBy: 'root' }));
+  });
+
+  it.each([
+    ['an empty name', { name: '' }],
+    ['no plays', { plays: [] }],
+    ['too many plays', { plays: Array(101).fill({ playId: 'p1', group: 'run' }) }],
+    ['an unknown level', { level: 'pro' }],
+    ['an unknown field', { isAdmin: true }],
+    ['a mismatched id', { id: 'other' }],
+  ])('reject %s', async (_what, change) => {
+    await assertFails(setDoc(doc(alice(), 'playbooks/v1'), { ...playbook('v1', 'alice'), ...change }));
   });
 });
 

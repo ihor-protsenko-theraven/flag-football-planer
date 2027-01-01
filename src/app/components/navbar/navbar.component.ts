@@ -36,7 +36,7 @@ import { APP_ROUTES } from '../../core/constants/routes';
           </div>
 
           <!-- Desktop Navigation -->
-          <div class="hidden md:flex items-center space-x-1">
+          <div class="hidden lg:flex items-center space-x-1">
             <a
               [routerLink]="APP_ROUTES.CATALOG"
               routerLinkActive="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 shadow-sm ring-1 ring-green-500/20"
@@ -52,6 +52,14 @@ import { APP_ROUTES } from '../../core/constants/routes';
               class="px-4 py-2 rounded-xl font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-all duration-200"
             >
               {{ 'NAV.PLAYS' | translate }}
+            </a>
+            <a
+              [routerLink]="APP_ROUTES.PLAYBOOKS"
+              routerLinkActive="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 shadow-sm ring-1 ring-green-500/20"
+              [routerLinkActiveOptions]="{exact: false}"
+              class="px-4 py-2 rounded-xl font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-all duration-200"
+            >
+              {{ 'NAV.PLAYBOOKS' | translate }}
             </a>
             <a
               [routerLink]="APP_ROUTES.BUILDER"
@@ -72,7 +80,7 @@ import { APP_ROUTES } from '../../core/constants/routes';
           </div>
 
           <!-- Language Switcher -->
-          <div class="hidden md:flex items-center space-x-2 ml-4">
+          <div class="hidden lg:flex items-center space-x-2 ml-4">
             <button
               (click)="switchLanguage('uk')"
               [class]="getLangButtonClass('uk')"
@@ -89,12 +97,12 @@ import { APP_ROUTES } from '../../core/constants/routes';
           </div>
 
           <!-- Theme Toggle -->
-          <div class="hidden md:flex items-center ml-4">
+          <div class="hidden lg:flex items-center ml-4">
             <app-theme-toggle></app-theme-toggle>
           </div>
 
           <!-- Account -->
-          <div class="hidden md:flex items-center ml-4">
+          <div class="hidden lg:flex items-center ml-4">
             @if (user()) {
               <button type="button" (click)="signOut()" [title]="user()?.email ?? ''"
                 class="px-3 py-2 rounded-xl text-sm font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
@@ -111,7 +119,7 @@ import { APP_ROUTES } from '../../core/constants/routes';
           <!-- Mobile Menu Button -->
           <button
             (click)="toggleMobileMenu()"
-            class="md:hidden p-2 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-green-500/20"
+            class="lg:hidden p-2 rounded-xl text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-slate-900 dark:hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-green-500/20"
           >
             @if (!mobileMenuOpen()) {
               <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -128,7 +136,7 @@ import { APP_ROUTES } from '../../core/constants/routes';
         <!-- Mobile Menu -->
         @if (mobileMenuOpen()) {
           <div
-            class="md:hidden py-4 space-y-2 border-t border-slate-100 dark:border-slate-800 animate-slide-down safe-pb">
+            class="lg:hidden py-4 space-y-2 border-t border-slate-100 dark:border-slate-800 animate-slide-down safe-pb">
             <a
               [routerLink]="APP_ROUTES.CATALOG"
               routerLinkActive="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 font-semibold"
@@ -144,6 +152,14 @@ import { APP_ROUTES } from '../../core/constants/routes';
               class="block px-4 py-3 rounded-xl font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
             >
               {{ 'NAV.PLAYS' | translate }}
+            </a>
+            <a
+              [routerLink]="APP_ROUTES.PLAYBOOKS"
+              routerLinkActive="bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 font-semibold"
+              (click)="closeMobileMenu()"
+              class="block px-4 py-3 rounded-xl font-medium text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors"
+            >
+              {{ 'NAV.PLAYBOOKS' | translate }}
             </a>
             <a
               [routerLink]="APP_ROUTES.BUILDER"

@@ -1,0 +1,242 @@
+@if (catalogState().status === 'error') {
+<app-load-error (retry)="retryCatalog()" />
+}
+<div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-6 md:py-10 pb-32 md:pb-40">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="mb-8">
+      <h1 class="text-3xl md:text-5xl font-display font-black text-slate-900 dark:text-white mb-2 tracking-tight">
+        {{ titleKey | translate }}
+      </h1>
+      @if (mode === 'new') {
+      <p class="text-slate-500 dark:text-slate-400 font-medium text-lg">{{ 'PLAYBOOKS.BUILDER.SUBTITLE' | translate }}</p>
+      }
+    </div>
+
+    @switch (loadState()) {
+    @case ('loading') {
+    <div class="min-h-[50vh] flex items-center justify-center" role="status">
+      <div class="w-12 h-12 border-4 border-slate-200 border-t-green-600 rounded-full animate-spin"></div>
+      <span class="sr-only">{{ 'COMMON.LOADING' | translate }}</span>
+    </div>
+    }
+    @case ('ready') {
+    @if (draftStatus() !== 'clean') {
+    <div role="status"
+      class="mb-8 rounded-2xl border border-amber-200 dark:border-amber-900 bg-amber-50 dark:bg-amber-900/20 px-6 py-4 text-sm font-medium text-amber-900 dark:text-amber-200">
+      {{ (draftStatus() === 'stale' ? 'PLAYBOOKS.BUILDER.DRAFT_STALE' : 'PLAYBOOKS.BUILDER.DRAFT_RESTORED') | translate }}
+    </div>
+    }
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start" [inert]="isSaving()">
+
+      <!-- Play catalog -->
+      <section class="lg:col-span-4 bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-700 lg:sticky lg:top-24 max-h-[70vh] lg:max-h-[calc(100vh-13rem)] flex flex-col overflow-hidden">
+        <div class="p-5 border-b border-slate-100 dark:border-slate-800 space-y-3">
+          <h2 class="text-xl font-bold text-slate-900 dark:text-white">{{ 'PLAYBOOKS.BUILDER.CATALOG' | translate }}</h2>
+          <input type="search" [ngModel]="searchQuery()" (ngModelChange)="searchQuery.set($event)"
+            [placeholder]="'COMMON.SEARCH_PLACEHOLDER' | translate" [attr.aria-label]="'COMMON.SEARCH_LABEL' | translate"
+            class="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-4 focus:ring-green-500/20 text-base outline-none text-slate-900 dark:text-white placeholder:text-slate-400" />
+          <div class="grid grid-cols-2 gap-2">
+            <select [ngModel]="category()" (ngModelChange)="category.set($event)" [attr.aria-label]="'COMMON.CATEGORY' | translate"
+              class="w-full px-3 h-11 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-base md:text-xs outline-none focus:ring-4 focus:ring-green-500/20 text-slate-900 dark:text-white">
+              <option value="all">{{ 'COMMON.ALL_CATEGORIES' | translate }}</option>
+              @for (item of categories; track item.value) {
+              <option [value]="item.value">{{ item.translationKey | translate }}</option>
+              }
+            </select>
+            <select [ngModel]="complexity()" (ngModelChange)="complexity.set($event)" [attr.aria-label]="'COMMON.COMPLEXITY' | translate"
+              class="w-full px-3 h-11 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-base md:text-xs outline-none focus:ring-4 focus:ring-green-500/20 text-slate-900 dark:text-white">
+              <option value="all">{{ 'COMMON.ALL_LEVELS' | translate }}</option>
+              @for (item of complexities; track item.value) {
+              <option [value]="item.value">{{ item.translationKey | translate }}</option>
+              }
+            </select>
+          </div>
+          <label class="flex items-center gap-2 text-xs font-bold text-slate-500 dark:text-slate-400">
+            <span class="shrink-0">{{ 'PLAYBOOKS.BUILDER.ADD_TO' | translate }}</span>
+            <select [ngModel]="targetGroup()" (ngModelChange)="targetGroup.set($event)"
+              class="flex-1 min-w-0 px-3 h-11 text-base md:text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl outline-none focus:ring-4 focus:ring-green-500/20 text-slate-900 dark:text-white">
+              <option [ngValue]="undefined">{{ 'PLAYBOOKS.BUILDER.AUTO' | translate }}</option>
+              @for (group of groups; track group.value) {
+              <option [ngValue]="group.value">{{ group.translationKey | translate }}</option>
+              }
+            </select>
+          </label>
+          @if (!targetGroup()) {
+          <p class="text-xs text-slate-500 dark:text-slate-400">{{ 'PLAYBOOKS.BUILDER.AUTO_HINT' | translate }}</p>
+          }
+        </div>
+
+        <ul class="flex-1 overflow-y-auto p-3 space-y-2">
+          @for (play of availablePlays(); track play.id) {
+          @let number = numbers().get(play.id);
+          <li>
+            <button type="button" (click)="togglePlay(play)" [attr.aria-pressed]="!!number"
+              class="w-full text-left p-2 rounded-2xl border flex items-center gap-3 transition-colors"
+              [class]="number ? 'border-green-500 bg-green-50 dark:bg-green-900/20' : 'border-slate-100 dark:border-slate-800 hover:border-green-500/40 hover:bg-slate-50 dark:hover:bg-slate-800'">
+              <img [src]="imageUrl(play)" alt="" loading="lazy" class="w-20 aspect-[4/3] object-cover rounded-lg shrink-0 bg-slate-100 dark:bg-slate-800">
+              <span class="flex-1 min-w-0">
+                <span class="block font-bold text-slate-900 dark:text-white text-[13px] leading-tight line-clamp-2">{{ play.name }}</span>
+                <span class="block text-[11px] text-slate-500 dark:text-slate-400 mt-1">
+                  {{ 'COMBINATIONS.CATEGORIES.' + play.category.toUpperCase() | translate }}, {{ play.formation }}
+                </span>
+              </span>
+              <span class="w-8 h-8 shrink-0 rounded-full flex items-center justify-center text-sm font-black"
+                [class]="number ? 'bg-green-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-500'">{{ number ?? '+' }}</span>
+            </button>
+          </li>
+          } @empty {
+          <li class="text-center py-12 text-slate-400 font-medium">
+            {{ (catalogState().status === 'loading' ? 'COMMON.LOADING' : 'PLAYBOOKS.BUILDER.NO_PLAYS') | translate }}
+          </li>
+          }
+        </ul>
+      </section>
+
+      <!-- Playbook -->
+      <div class="lg:col-span-8 space-y-6 min-w-0">
+        <section class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-700 p-6 grid grid-cols-1 md:grid-cols-3 gap-5">
+          <label class="md:col-span-2 block text-xs font-bold text-slate-500 dark:text-slate-400">
+            {{ 'COMMON.NAME' | translate }}
+            <input type="text" maxlength="200" [ngModel]="name()" (ngModelChange)="name.set($event)"
+              [placeholder]="'PLAYBOOKS.BUILDER.NAME_PLACEHOLDER' | translate"
+              class="mt-2 w-full px-5 py-3.5 bg-slate-50 dark:bg-slate-800 rounded-2xl focus:ring-4 focus:ring-green-500/20 text-lg font-bold text-slate-900 dark:text-white outline-none placeholder:text-slate-400 dark:placeholder:text-slate-500" />
+          </label>
+          <label class="block text-xs font-bold text-slate-500 dark:text-slate-400">
+            {{ 'COMMON.LEVEL' | translate }}
+            <select [ngModel]="level()" (ngModelChange)="level.set($event)"
+              class="mt-2 w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 rounded-2xl text-base font-bold text-slate-900 dark:text-white outline-none focus:ring-4 focus:ring-green-500/20">
+              @for (item of levels; track item.value) {
+              <option [value]="item.value">{{ item.translationKey | translate }}</option>
+              }
+            </select>
+          </label>
+          <label class="md:col-span-3 block text-xs font-bold text-slate-500 dark:text-slate-400">
+            {{ 'COMMON.DESCRIPTION' | translate }}
+            <textarea rows="2" maxlength="5000" [ngModel]="description()" (ngModelChange)="description.set($event)"
+              [placeholder]="'PLAYBOOKS.BUILDER.DESCRIPTION_PLACEHOLDER' | translate"
+              class="mt-2 w-full px-5 py-3.5 bg-slate-50 dark:bg-slate-800 rounded-2xl focus:ring-4 focus:ring-green-500/20 text-base font-normal text-slate-700 dark:text-white outline-none placeholder:text-slate-400 dark:placeholder:text-slate-500 resize-y"></textarea>
+          </label>
+        </section>
+
+        <section class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-700" cdkDropListGroup>
+          <div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+            <h2 class="text-xl font-bold text-slate-900 dark:text-white">{{ 'PLAYBOOKS.PLAYS' | translate }}: {{ plays().length }}</h2>
+            @if (plays().length) {
+            <button type="button" (click)="clearPlays()"
+              class="text-sm font-bold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-900/20 px-4 py-3 rounded-xl transition-colors">
+              {{ 'COMMON.CLEAR_ALL' | translate }}
+            </button>
+            }
+          </div>
+
+          <div class="p-4 md:p-5 space-y-6">
+            @if (!plays().length) {
+            <p class="text-center text-slate-500 dark:text-slate-400 font-medium py-4">{{ 'PLAYBOOKS.BUILDER.EMPTY' | translate }}</p>
+            }
+            @for (section of sections(); track section.group) {
+            <div>
+              <h3 class="flex items-center gap-2 text-sm font-black text-slate-700 dark:text-slate-200 mb-2">
+                <span class="w-3 h-3 rounded-full" [style.background]="section.color"></span>
+                {{ section.translationKey | translate }}
+                <span class="text-slate-400 font-bold">{{ section.plays.length }}</span>
+              </h3>
+              <div cdkDropList [cdkDropListData]="section.group" (cdkDropListDropped)="onDrop($event)"
+                class="space-y-2 rounded-2xl min-h-[3.25rem]"
+                [class]="section.plays.length ? '' : 'border-2 border-dashed border-slate-200 dark:border-slate-700 flex items-center justify-center'">
+                @for (item of section.plays; track item.playId; let i = $index) {
+                <div cdkDrag [cdkDragData]="item"
+                  class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl p-3 flex gap-3 items-start">
+                  <button type="button" cdkDragHandle tabindex="-1" aria-hidden="true"
+                    class="shrink-0 self-stretch px-1 text-slate-300 hover:text-green-600 cursor-grab active:cursor-grabbing touch-none">
+                    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm0 7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm7-7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm0 7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z" />
+                    </svg>
+                  </button>
+                  @if (item.play; as play) {
+                  <img [src]="imageUrl(play)" alt="" class="hidden sm:block w-28 aspect-[4/3] object-cover rounded-lg shrink-0 bg-slate-100 dark:bg-slate-900">
+                  }
+                  <div class="flex-1 min-w-0">
+                    <div class="flex items-start gap-2">
+                      <span class="min-w-7 h-7 px-1.5 rounded-lg text-white text-sm font-black flex items-center justify-center shrink-0"
+                        [style.background]="section.color">{{ item.number }}</span>
+                      <p class="flex-1 min-w-0 font-bold text-slate-900 dark:text-white leading-tight pt-1">
+                        {{ item.play?.name ?? ((catalogState().status === 'ready' ? 'PLAYBOOKS.UNAVAILABLE' : 'COMMON.LOADING') | translate) }}
+                      </p>
+                      <button type="button" (click)="removePlay(item.playId)"
+                        [title]="'PLAYBOOKS.BUILDER.REMOVE' | translate" [attr.aria-label]="'PLAYBOOKS.BUILDER.REMOVE' | translate"
+                        class="p-3 -mt-2 -mr-1 rounded-xl focus:outline-none focus:ring-4 focus:ring-green-500/20 text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-900/20 shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                      </button>
+                    </div>
+                    <div class="mt-2 flex flex-wrap items-center gap-2">
+                      <select [ngModel]="item.group" (ngModelChange)="changeGroup(item, $event)" [attr.aria-label]="'PLAYBOOKS.GROUP' | translate"
+                        class="flex-1 min-w-0 sm:flex-none px-3 h-11 bg-slate-50 dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl text-base md:text-xs font-bold text-slate-700 dark:text-slate-200 outline-none focus:ring-4 focus:ring-green-500/20">
+                        @for (group of groups; track group.value) {
+                        <option [value]="group.value">{{ group.translationKey | translate }}</option>
+                        }
+                      </select>
+                      <button type="button" (click)="shiftPlay(item, i, -1)" [disabled]="i === 0"
+                        [title]="'PLAYBOOKS.BUILDER.MOVE_UP' | translate" [attr.aria-label]="'PLAYBOOKS.BUILDER.MOVE_UP' | translate"
+                        class="w-11 h-11 flex items-center justify-center rounded-xl focus:outline-none focus:ring-4 focus:ring-green-500/20 border border-slate-200 dark:border-slate-700 text-slate-500 enabled:hover:text-green-600 disabled:opacity-30">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" /></svg>
+                      </button>
+                      <button type="button" (click)="shiftPlay(item, i, 1)" [disabled]="i === section.plays.length - 1"
+                        [title]="'PLAYBOOKS.BUILDER.MOVE_DOWN' | translate" [attr.aria-label]="'PLAYBOOKS.BUILDER.MOVE_DOWN' | translate"
+                        class="w-11 h-11 flex items-center justify-center rounded-xl focus:outline-none focus:ring-4 focus:ring-green-500/20 border border-slate-200 dark:border-slate-700 text-slate-500 enabled:hover:text-green-600 disabled:opacity-30">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                      </button>
+                      <input type="text" maxlength="500" [ngModel]="item.notes" (ngModelChange)="onNotesChange(item.playId, $event)"
+                        [placeholder]="'PLAYBOOKS.BUILDER.NOTES_PLACEHOLDER' | translate" [attr.aria-label]="'COMMON.NOTES' | translate"
+                        class="basis-full sm:basis-48 sm:flex-1 min-w-0 px-3 h-11 bg-slate-50 dark:bg-slate-900 rounded-xl text-base md:text-sm text-slate-700 dark:text-white outline-none focus:ring-4 focus:ring-green-500/20 placeholder:text-slate-400 dark:placeholder:text-slate-500" />
+                    </div>
+                  </div>
+                </div>
+                } @empty {
+                <span class="text-xs font-medium text-slate-400">{{ 'PLAYBOOKS.BUILDER.DROP_HERE' | translate }}</span>
+                }
+              </div>
+            </div>
+            }
+          </div>
+        </section>
+      </div>
+    </div>
+    }
+    @default {
+    <div role="alert"
+      class="rounded-2xl border border-rose-200 dark:border-rose-900 bg-rose-50 dark:bg-rose-900/20 p-6 text-rose-900 dark:text-rose-100">
+      <p class="font-medium">
+        {{ (loadState() === 'missing' ? 'PLAYBOOKS.BUILDER.NOT_FOUND' : 'PLAYBOOKS.BUILDER.LOAD_FAILED') | translate }}
+      </p>
+      <div class="mt-4 flex gap-3">
+        @if (loadState() === 'error') {
+        <button type="button" (click)="loadSource()" class="rounded-xl border border-current px-4 py-2 font-bold">
+          {{ 'COMMON.RETRY' | translate }}
+        </button>
+        }
+        <a [routerLink]="APP_ROUTES.PLAYBOOKS" class="rounded-xl px-4 py-2 font-bold underline">{{ 'COMMON.BACK_TO_LIST' | translate }}</a>
+      </div>
+    </div>
+    }
+    }
+  </div>
+
+  @if (loadState() === 'ready') {
+  <div
+    class="fixed bottom-0 left-0 right-0 z-40 bg-white/90 safe-pb dark:bg-slate-950/90 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 shadow-2xl">
+    <div class="max-w-7xl mx-auto p-4 md:p-5 flex items-center justify-between gap-4">
+      <p class="hidden md:block font-bold text-slate-900 dark:text-white">{{ 'PLAYBOOKS.PLAYS' | translate }}: {{ plays().length }}</p>
+      <div class="flex items-center gap-4 w-full md:w-auto">
+        <button type="button" (click)="cancel()" [disabled]="isSaving()"
+          class="flex-1 md:flex-none px-8 py-3.5 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
+          {{ 'COMMON.CANCEL' | translate }}
+        </button>
+        <button type="button" (click)="save()" [disabled]="!canSave()"
+          class="flex-[2] md:flex-none px-12 py-3.5 rounded-2xl bg-green-600 text-white font-bold shadow-xl shadow-green-500/30 hover:bg-green-700 disabled:opacity-50 disabled:cursor-not-allowed transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
+          {{ (isSaving() ? 'TRAINING_BUILDER.SAVING' : 'COMMON.SAVE') | translate }}
+        </button>
+      </div>
+    </div>
+  </div>
+  }
+</div>

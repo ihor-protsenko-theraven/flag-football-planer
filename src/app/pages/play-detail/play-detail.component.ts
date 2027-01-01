@@ -1,7 +1,7 @@
 import { Component, computed, effect, inject, input, OnDestroy, OnInit, signal, ViewChild } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
-import { TranslateModule } from '@ngx-translate/core';
+import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { BehaviorSubject, catchError, combineLatest, of, Subject, switchMap, takeUntil } from 'rxjs';
 
 import { FirestorePlays } from '../../models/plays.model';
@@ -11,6 +11,8 @@ import { PlaysService } from '../../services/plays/plays.service';
 import { PlaysUiService } from '../../services/plays/plays-ui.service';
 import { DrillCardComponent } from '../../components/drill-card/drill-card.component';
 import { DrillService } from '../../services/drill/drill.service';
+import { PlaybookBuilderService } from '../../services/playbook/playbook-builder.service';
+import { ToastService } from '../../services/toast.service';
 import { LocalizedPlayPipe } from '../../core/pipes/localized-play.pipe';
 import { resolveImageUrl } from '../../core/utils/image-url';
 import { APP_ROUTES } from '../../core/constants/routes';
@@ -22,11 +24,15 @@ import { APP_ROUTES } from '../../core/constants/routes';
   templateUrl: './play-detail.component.html',
 })
 export class PlayDetailComponent implements OnInit, OnDestroy {
+  protected readonly PLAYBOOK_NEW = APP_ROUTES.PLAYBOOK_NEW;
   private route = inject(ActivatedRoute);
   private router = inject(Router);
   private playsService = inject(PlaysService);
   uiService = inject(PlaysUiService);
   private readonly drillService = inject(DrillService);
+  private readonly playbookBuilder = inject(PlaybookBuilderService);
+  private readonly toast = inject(ToastService);
+  private readonly translate = inject(TranslateService);
 
   private destroy$ = new Subject<void>();
   /** Unsaved play from the admin editor; when set, nothing is loaded. */
@@ -92,6 +98,14 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
 
   openDrill(id: string): void {
     if (!this.previewPlay()) this.router.navigate([APP_ROUTES.CATALOG_DETAIL(id)]);
+  }
+
+  /** Adds the play to the draft of a new playbook, which waits in the builder. */
+  addToPlaybook(play: FirestorePlays): void {
+    if (this.previewPlay()) return;
+    const result = this.playbookBuilder.addPlay(play);
+    const key = { added: 'ADDED', duplicate: 'DUPLICATE', full: 'FULL' }[result];
+    this.toast[result === 'added' ? 'success' : 'error'](this.translate.instant(`PLAYBOOKS.${key}`));
   }
 
   goBack() {
