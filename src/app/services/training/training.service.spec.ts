@@ -68,7 +68,7 @@ describe('TrainingService', () => {
   it('shows the starter set to guests and finds its trainings by id', async () => {
     user$.next(null);
     const [base] = await firstValueFrom(service.baseTrainings$);
-    expect(base.id).toBe('plan-of-coach_default');
+    expect(base.id).toBe('plan-of-coach_school');
     expect((await firstValueFrom(service.getTrainingById(base.id)))?.id).toBe(base.id);
     expect(await firstValueFrom(service.getTrainingById('nope'))).toBeUndefined();
   });

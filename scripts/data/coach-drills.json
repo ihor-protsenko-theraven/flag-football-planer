@@ -1,0 +1,1295 @@
+[
+  {
+    "id": "drill_101",
+    "duration": 8,
+    "category": "flag_pulling",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_101.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:01:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Flag Tag",
+        "description": "Everyone hunts flags and protects their own. A whole class moves at once, and nobody is knocked out.",
+        "instructions": [
+          "Mark a 25×25 yard square. Everybody wears a belt with two flags.",
+          "On the whistle everyone pulls flags from the others (1) and dodges away from hunters (2).",
+          "Hold a pulled flag up high, then give it back to its owner: that is one point (3).",
+          "Play 60-90 seconds, rest for 30, and play again."
+        ],
+        "coachingTips": [
+          "Dodge with your feet and hips. No hands on your own flags.",
+          "No pushing or grabbing clothes: reach only for the flag.",
+          "In a small gym play half of the class at a time."
+        ],
+        "equipment": [
+          "Flag belts",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Flag Tag",
+        "description": "Кожен полює на чужі прапорці й береже свої. Рухається одразу весь клас, і ніхто не вибуває.",
+        "instructions": [
+          "Позначте квадрат 25×25 ярдів. У кожного пояс із двома прапорцями.",
+          "За свистком усі знімають прапорці в інших (1) і тікають від мисливців (2).",
+          "Знятий прапорець підніміть угору й поверніть власнику: це одне очко (3).",
+          "Грайте 60–90 секунд, 30 секунд відпочинку, і знову."
+        ],
+        "coachingTips": [
+          "Ухиляйтеся ногами та стегнами. Свої прапорці руками не прикривати.",
+          "Без поштовхів і хапання за одяг: тягнемося тільки до прапорця.",
+          "У малому залі грайте по пів класу."
+        ],
+        "equipment": [
+          "Пояси з прапорцями",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_102",
+    "duration": 10,
+    "category": "passing",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_102.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:02:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Grip and Throw",
+        "description": "The very first throwing lesson: how to hold the ball and where the arm goes. From one knee, then standing.",
+        "instructions": [
+          "Pairs face each other, one ball per pair. Fingers go on the laces, with a small gap between the ball and the palm.",
+          "From one knee at 5 yards: ball at the ear, elbow up, throw, point at your partner (1).",
+          "After 10 throws stand up, move to 7 yards, and step toward your partner with the opposite foot (2).",
+          "Finish with 5 throws each to the chest. Count the clean catches."
+        ],
+        "coachingTips": [
+          "Throw softly: first the spiral, then the power.",
+          "The step goes with the foot opposite to the throwing arm.",
+          "Small hands need a smaller ball."
+        ],
+        "equipment": [
+          "Footballs (1 per pair)",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Хват і кидок",
+        "description": "Найперший урок кидка: як тримати м’яч і куди йде рука. Спочатку з коліна, потім стоячи.",
+        "instructions": [
+          "Пари стають обличчям одне до одного, один м’яч на пару. Пальці на шнурівці, між м’ячем і долонею невеликий проміжок.",
+          "З одного коліна на 5 ярдах: м’яч біля вуха, лікоть угору, кидок, рука показує на партнера (1).",
+          "Після 10 кидків встаньте, відійдіть на 7 ярдів і робіть крок до партнера протилежною ногою (2).",
+          "Наприкінці по 5 кидків у груди. Рахуйте чисті ловлі."
+        ],
+        "coachingTips": [
+          "Кидайте м’яко: спершу обертання, потім сила.",
+          "Крок робить нога, протилежна до руки, що кидає.",
+          "Для малих долонь беріть менший м’яч."
+        ],
+        "equipment": [
+          "М’ячі (1 на пару)",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_103",
+    "duration": 8,
+    "category": "conditioning",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_103.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:03:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Ball Carry Relay",
+        "description": "Teams race with the ball: tuck it, weave through the cones, come back and hand it off.",
+        "instructions": [
+          "Teams of 4-6 stand in lines, one ball per team. Put three cones 3 yards apart in front of each line.",
+          "The runner tucks the ball and weaves through the cones (1).",
+          "He goes around the last cone and runs straight back (2).",
+          "The next runner makes a pocket with the arms and takes the handoff (3). The first team to finish gets a point."
+        ],
+        "coachingTips": [
+          "Five points of contact: fingers, palm, forearm, elbow, chest.",
+          "If the ball falls, stop, pick it up and go on from the same place.",
+          "Second round: carry the ball in the other arm."
+        ],
+        "equipment": [
+          "Footballs (1 per team)",
+          "Cones (3 per team)"
+        ]
+      },
+      "uk": {
+        "name": "Естафета з м’ячем",
+        "description": "Команди змагаються з м’ячем: притиснули, змійка між конусами, назад і вкладка наступному.",
+        "instructions": [
+          "Команди по 4–6 людей стоять колонами, один м’яч на команду. Перед кожною три конуси через 3 ярди.",
+          "Бігун притискає м’яч і біжить змійкою між конусами (1).",
+          "Оббігає останній конус і повертається прямо (2).",
+          "Наступний робить руками кишеню й отримує вкладку (3). Команда, яка закінчила першою, бере очко."
+        ],
+        "coachingTips": [
+          "П’ять точок контакту: пальці, долоня, передпліччя, лікоть, груди.",
+          "М’яч упав: зупинись, підніми й продовжуй з того самого місця.",
+          "Друге коло: м’яч в іншій руці."
+        ],
+        "equipment": [
+          "М’ячі (1 на команду)",
+          "Конуси (3 на команду)"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_104",
+    "duration": 13,
+    "category": "offense",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_104.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:04:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Team Touchdown",
+        "description": "A hidden-ball game. The whole team runs for the goal line, and the defense does not know who has the ball.",
+        "instructions": [
+          "Two teams of 5-10 stand on opposite sides of a field 30 yards long. The offense huddles with its backs out and hides one ball (1).",
+          "On the whistle everybody in the offense runs for the far line and pretends to carry the ball (2).",
+          "Defenders pull any flag they can. A runner without a flag stops where he is (3).",
+          "If the player with the ball crosses the line with a flag on, it is a touchdown. Change sides after three tries."
+        ],
+        "coachingTips": [
+          "Sell the fake: both arms over an empty belly.",
+          "Runners keep apart and do not screen for each other.",
+          "With 20 or more kids play on two fields."
+        ],
+        "equipment": [
+          "Football (1 per field)",
+          "Flag belts",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Team Touchdown",
+        "description": "Гра зі схованим м’ячем. Уся команда біжить до лінії, а захист не знає, у кого м’яч.",
+        "instructions": [
+          "Дві команди по 5–10 людей стоять на протилежних боках поля завдовжки 30 ярдів. Напад збирається в коло спинами назовні й ховає один м’яч (1).",
+          "За свистком увесь напад біжить до дальньої лінії та вдає, що несе м’яч (2).",
+          "Захисники знімають будь-які прапорці. Бігун без прапорця зупиняється на місці (3).",
+          "Якщо гравець із м’ячем перетнув лінію з прапорцем, це тачдаун. Після трьох спроб міняйтеся ролями."
+        ],
+        "coachingTips": [
+          "Грайте обман: обидві руки притиснуті до порожнього живота.",
+          "Бігуни тримають дистанцію і не прикривають одне одного собою.",
+          "Якщо дітей 20 і більше, грайте на двох полях."
+        ],
+        "equipment": [
+          "М’яч (1 на поле)",
+          "Пояси з прапорцями",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_105",
+    "duration": 10,
+    "category": "passing",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_105.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:05:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Target Throws",
+        "description": "A throwing contest: three targets at three distances, and the team counts the points.",
+        "instructions": [
+          "Put three hoops or boxes at 5, 8 and 12 yards from the throwing line. Each group of 3-5 has its own lane.",
+          "A player takes one throw from the line and picks the target: 1, 2 or 3 points (1, 2, 3).",
+          "He picks up the ball, brings it back to the next player and goes to the end of the line.",
+          "The group adds up its points for 3 minutes. Then try to beat your own result."
+        ],
+        "coachingTips": [
+          "Throw at the near target until you hit it twice in a row.",
+          "Nobody stands behind the targets during throws.",
+          "For older kids hang a hoop at chest height."
+        ],
+        "equipment": [
+          "Footballs (1 per group)",
+          "Hoops or boxes (3 per group)",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Кидки в ціль",
+        "description": "Змагання на точність: три цілі на трьох відстанях, команда рахує очки.",
+        "instructions": [
+          "Поставте три обручі або коробки за 5, 8 і 12 ярдів від лінії кидка. У кожної групи з 3–5 людей своя доріжка.",
+          "Гравець робить один кидок від лінії й сам обирає ціль: 1, 2 або 3 очки (1, 2, 3).",
+          "Він забирає м’яч, приносить його наступному й стає в кінець колони.",
+          "Група рахує очки 3 хвилини. Далі спробуйте перевершити свій результат."
+        ],
+        "coachingTips": [
+          "Кидайте в ближню ціль, поки не влучите двічі поспіль.",
+          "Під час кидків за цілями ніхто не стоїть.",
+          "Для старших повісьте обруч на висоті грудей."
+        ],
+        "equipment": [
+          "М’ячі (1 на групу)",
+          "Обручі або коробки (3 на групу)",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_106",
+    "duration": 10,
+    "category": "offense",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_106.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:06:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Roles and Rules",
+        "description": "A walking lesson: who does what in a 5 on 5 play and which rules everybody must know before the first game.",
+        "instructions": [
+          "Five players stand in their places: center, quarterback and three receivers. Five defenders stand opposite. The others watch and then switch.",
+          "Walk through the play: snap (1), pass (2), catch, flag pull (3). The next play starts where the flag was pulled.",
+          "Show the main rules on the spot: no contact, no blocking, the QB has 7 seconds and may not run past the line with the ball.",
+          "Walk through three simple plays. Stop after each one and ask: whose ball is it, and where do we start?"
+        ],
+        "coachingTips": [
+          "One rule, one demonstration. No lecture longer than a minute.",
+          "The center can catch a pass too: show it right away.",
+          "A ball that falls on the ground is dead. Nobody dives for it."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Ролі та правила",
+        "description": "Урок кроком: хто що робить у розіграші 5 на 5 і які правила треба знати до першої гри.",
+        "instructions": [
+          "П’ятеро стають на свої місця: центр, квотербек і троє ресиверів. Навпроти п’ятеро захисників. Решта дивиться, потім зміна.",
+          "Пройдіть розіграш кроком: снеп (1), пас (2), ловля, зняття прапорця (3). Наступний розіграш починається там, де зняли прапорець.",
+          "Одразу покажіть головні правила: без контакту, без блоків, у QB 7 секунд і він не може бігти з м’ячем за лінію.",
+          "Пройдіть три прості комбінації. Після кожної запитайте: чий м’яч і звідки починаємо?"
+        ],
+        "coachingTips": [
+          "Одне правило, один показ. Жодних лекцій довше хвилини.",
+          "Центр теж може ловити пас: покажіть це одразу.",
+          "М’яч, що впав на землю, мертвий. Ніхто за ним не падає."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_107",
+    "duration": 8,
+    "category": "conditioning",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_107.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:07:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Brake and Land",
+        "description": "How to stop and land without hurting a knee or an ankle. Do it before flag pulling and jumping for the ball.",
+        "instructions": [
+          "Run 10 yards and stop at the cone in three short steps, with the hips low (1).",
+          "Jump forward off two feet, land softly on two feet and hold still for 2 seconds (2).",
+          "Jump up as if for a high pass, land on two feet and take one quick step to the side.",
+          "Do 4 reps of each. Add speed only when the landing is quiet."
+        ],
+        "coachingTips": [
+          "Knees point over the toes and do not fall inward.",
+          "A quiet landing is a good landing.",
+          "On a wet floor or grass do only the slow version."
+        ],
+        "equipment": [
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Гальмування і приземлення",
+        "description": "Як зупинятися й приземлятися, щоб не травмувати коліно чи гомілковостоп. Робіть перед зняттям прапорців і стрибками за м’ячем.",
+        "instructions": [
+          "Пробіжіть 10 ярдів і зупиніться біля конуса за три короткі кроки, таз низько (1).",
+          "Стрибніть уперед із двох ніг, м’яко приземліться на дві й завмріть на 2 секунди (2).",
+          "Стрибніть угору, як за високим пасом, приземліться на дві ноги й зробіть швидкий крок убік.",
+          "По 4 повтори кожної вправи. Додавайте швидкість, лише коли приземлення тихе."
+        ],
+        "coachingTips": [
+          "Коліна дивляться над носками й не завалюються всередину.",
+          "Тихе приземлення означає правильне.",
+          "На мокрій підлозі чи траві робіть лише повільний варіант."
+        ],
+        "equipment": [
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_108",
+    "duration": 8,
+    "category": "offense",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_108.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:08:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Don’t Guard Your Flag",
+        "description": "The most common penalty of beginners is a hand over the flag. Learn where the free hand goes, with a partner as the referee.",
+        "instructions": [
+          "Groups of three: runner, defender and referee. The defender stands still and only reaches for the flag.",
+          "Walk past him with both hands on the ball (1).",
+          "Jog past him with the ball in the far arm and the free hand up at the chest (2).",
+          "Now live: the defender moves, and the referee raises a hand if the runner covers the flag or pushes an arm away (3). Change roles."
+        ],
+        "coachingTips": [
+          "Beat the defender with a step or a spin, not with a hand.",
+          "A penalty in the drill means one more rep, not a push-up.",
+          "The arm with the ball must not hang over the flag either."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Не прикривай прапорці",
+        "description": "Найчастіший штраф початківців: рука над прапорцем. Вчимося, де тримати вільну руку, а партнер працює суддею.",
+        "instructions": [
+          "Трійки: бігун, захисник і суддя. Захисник стоїть на місці й тільки тягнеться до прапорця.",
+          "Пройдіть повз нього, обидві руки на м’ячі (1).",
+          "Пробіжіть підтюпцем: м’яч у дальній руці, вільна рука біля грудей (2).",
+          "Тепер наживо: захисник рухається, а суддя піднімає руку, якщо бігун закрив прапорець або відбив чужу руку (3). Міняйтеся ролями."
+        ],
+        "coachingTips": [
+          "Обігруйте кроком або розворотом, а не рукою.",
+          "Штраф у вправі означає ще один повтор, а не покарання.",
+          "Рука з м’ячем теж не повинна висіти над прапорцем."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_109",
+    "duration": 13,
+    "category": "offense",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_109.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:09:00.000Z",
+    "translations": {
+      "en": {
+        "name": "3 on 3, No Rush",
+        "description": "The first real game: a small field, three against three, and nobody rushes the quarterback.",
+        "instructions": [
+          "Mark a field 25×15 yards. The offense has a center, a quarterback and a receiver; three defenders face them.",
+          "After the snap the center and the receiver run their routes (1, 2). Two defenders cover them.",
+          "The third defender stays behind the line, counts to seven out loud and then helps in coverage (3).",
+          "Four tries to score. Then the other team starts. Everyone plays quarterback at least once."
+        ],
+        "coachingTips": [
+          "Agree on routes in 10 seconds, not in a minute.",
+          "No catch for three plays in a row: shorten the routes to 4-5 yards.",
+          "With a class play on 3-4 fields at once; waiting teams keep the score."
+        ],
+        "equipment": [
+          "Football (1 per field)",
+          "Flag belts",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Гра 3 на 3 без рашу",
+        "description": "Перша справжня гра: мале поле, троє на троє, і ніхто не рашить квотербека.",
+        "instructions": [
+          "Позначте поле 25×15 ярдів. У нападі центр, квотербек і ресивер, навпроти троє захисників.",
+          "Після снепу центр і ресивер біжать маршрути (1, 2). Двоє захисників їх закривають.",
+          "Третій захисник лишається за лінією, вголос рахує до семи, а потім допомагає в покритті (3).",
+          "Чотири спроби, щоб забити. Потім починає інша команда. Кожен має хоча б раз побути квотербеком."
+        ],
+        "coachingTips": [
+          "На домовленість про маршрути 10 секунд, а не хвилина.",
+          "Три розіграші поспіль без ловлі: скоротіть маршрути до 4–5 ярдів.",
+          "Із класом грайте на 3–4 полях одночасно; хто чекає, веде рахунок."
+        ],
+        "equipment": [
+          "М’яч (1 на поле)",
+          "Пояси з прапорцями",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_110",
+    "duration": 15,
+    "category": "offense",
+    "level": "beginner",
+    "ages": [
+      "6-9",
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_110.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:10:00.000Z",
+    "translations": {
+      "en": {
+        "name": "First 5 on 5 Game",
+        "description": "A full game where the teacher does the throwing, so that every child gets the ball.",
+        "instructions": [
+          "Mark a field 40-50 yards long and about 20 wide, with end zones. Two teams of five, no rush.",
+          "A student takes the snap as the quarterback and hands the ball to the teacher next to him (1).",
+          "The teacher throws to an open receiver (2). Each time look for someone who has not caught the ball yet.",
+          "Four tries to score. Halfway through the game the students throw by themselves (3)."
+        ],
+        "coachingTips": [
+          "Three simple plays are enough for the whole game.",
+          "Stop the game for a rule only once, then just name the penalty.",
+          "With a big class, other teams play 3 on 3 next to you and switch every 5 minutes."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones",
+          "Bibs"
+        ]
+      },
+      "uk": {
+        "name": "Перша гра 5 на 5",
+        "description": "Повноцінна гра, у якій пас кидає вчитель, тож м’яч отримує кожна дитина.",
+        "instructions": [
+          "Позначте поле завдовжки 40–50 ярдів і завширшки близько 20, з енд-зонами. Дві команди по п’ятеро, без рашу.",
+          "Учень на місці квотербека приймає снеп і віддає м’яч учителю поруч (1).",
+          "Учитель кидає відкритому ресиверу (2). Щоразу шукайте того, хто ще не ловив.",
+          "Чотири спроби, щоб забити. З другої половини гри учні кидають самі (3)."
+        ],
+        "coachingTips": [
+          "На всю гру досить трьох простих комбінацій.",
+          "Для пояснення правила зупиняйте гру один раз, далі лише називайте штраф.",
+          "Якщо клас великий, інші команди поруч грають 3 на 3 і міняються кожні 5 хвилин."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси",
+          "Манішки"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_111",
+    "duration": 12,
+    "category": "passing",
+    "level": "advanced",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_111.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:11:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Pass from the 5",
+        "description": "In the no-run zone everybody knows that a pass is coming. Learn three answers that still score.",
+        "instructions": [
+          "Ball on the 5-yard line. Only a forward pass past the line counts here, so there are no runs.",
+          "First answer: a quick out to the front pylon, thrown on the first step (1).",
+          "Second answer: the center stops one yard deep in the end zone with his back to the defender (2).",
+          "Third answer: a corner route to the back pylon, thrown high over the defender (3).",
+          "Play 5 on 5. The defense picks man or zone, the offense gets three tries and keeps score."
+        ],
+        "coachingTips": [
+          "Cross the goal line before you stop: a catch on the 1 is not a touchdown.",
+          "Throw high or to the outside: it is a catch or nothing.",
+          "QB: decide by the count of three, there is no room to wait."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones for the end zone"
+        ]
+      },
+      "uk": {
+        "name": "Пас із 5 ярдів",
+        "description": "У зоні без виносу всі знають, що буде пас. Вчимо три відповіді, які все одно дають тачдаун.",
+        "instructions": [
+          "М’яч на 5-ярдовій лінії. Тут зараховується лише пас уперед за лінію, тож виносів немає.",
+          "Перша відповідь: швидкий Out до переднього пілона, пас на перший крок (1).",
+          "Друга: центр зупиняється в енд-зоні на глибині одного ярда, спиною до захисника (2).",
+          "Третя: Corner до заднього пілона, високий пас над захисником (3).",
+          "Грайте 5 на 5. Захист обирає персональний або зону, у нападу три спроби, рахуйте результат."
+        ],
+        "coachingTips": [
+          "Спершу перетни лінію, потім зупиняйся: ловля на 1 ярді не тачдаун.",
+          "Кидайте високо або назовні: або ловля, або нічого.",
+          "QB вирішує на рахунок три, чекати тут немає де."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси для енд-зони"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_112",
+    "duration": 10,
+    "category": "passing",
+    "level": "advanced",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_112.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:12:00.000Z",
+    "translations": {
+      "en": {
+        "name": "QB: 7 Seconds",
+        "description": "The quarterback has seven seconds to pass. Learn to feel them without looking at a clock.",
+        "instructions": [
+          "Three receivers: a short route, a middle route and a deep one. Two defenders cover any two of them. No rush.",
+          "The coach starts a stopwatch at the snap and stays silent.",
+          "By 2 seconds the QB checks the short route (1), by 4 the middle one (2), by 6 the deep one (3).",
+          "At 7 the coach blows the whistle and the try is lost. Change the QB after 5 plays."
+        ],
+        "coachingTips": [
+          "Say the count in your head: one-one-thousand, two-one-thousand.",
+          "At 6 seconds throw it away past the line rather than wait for the whistle.",
+          "Later add a rusher: now the time is shorter than seven seconds."
+        ],
+        "equipment": [
+          "Footballs",
+          "Stopwatch",
+          "Whistle"
+        ]
+      },
+      "uk": {
+        "name": "7 секунд квотербека",
+        "description": "На пас у квотербека сім секунд. Вчимося відчувати їх без секундоміра.",
+        "instructions": [
+          "Троє ресиверів: короткий, середній і глибокий маршрути. Двоє захисників закривають будь-яких двох. Без рашу.",
+          "Тренер вмикає секундомір на снепі й мовчить.",
+          "До 2 секунд QB перевіряє короткий маршрут (1), до 4 середній (2), до 6 глибокий (3).",
+          "На 7 тренер свистить, і спробу втрачено. Після 5 розіграшів міняйте QB."
+        ],
+        "coachingTips": [
+          "Рахуйте подумки: двадцять один, двадцять два.",
+          "На шостій секунді краще викинути м’яч за лінію, ніж чекати свистка.",
+          "Згодом додайте рашера: тепер часу менше, ніж сім секунд."
+        ],
+        "equipment": [
+          "М’ячі",
+          "Секундомір",
+          "Свисток"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_113",
+    "duration": 10,
+    "category": "defense",
+    "level": "advanced",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_113.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:13:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Two Rushers",
+        "description": "Two blitzers work as a pair: one closes the strong side, the other takes the front, and the QB has nowhere to go.",
+        "instructions": [
+          "Both rushers line up more than 7 yards from the line, 6-8 yards apart, and raise a hand before the snap.",
+          "The first attacks the throwing arm from the outside (1).",
+          "The second goes a step later, straight at the QB, and stops the step forward (2).",
+          "The QB tries to get a pass to one of two receivers. Count how many passes he throws in time out of 10."
+        ],
+        "coachingTips": [
+          "Two in one lane means one is wasted: keep your own side.",
+          "Slow down for the last 2 yards and pull the flag without contact.",
+          "Two rushers leave three in coverage, so the cover must be quick and tight."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones for the 7-yard line"
+        ]
+      },
+      "uk": {
+        "name": "Два рашери",
+        "description": "Двоє бліцерів працюють у парі: один закриває сильний бік, другий іде спереду, і квотербеку нікуди подітися.",
+        "instructions": [
+          "Обидва рашери стають далі ніж за 7 ярдів від лінії, за 6–8 ярдів один від одного, і піднімають руку до снепу.",
+          "Перший атакує руку, що кидає, ззовні (1).",
+          "Другий іде на крок пізніше прямо на QB і не дає йому зробити крок уперед (2).",
+          "QB намагається віддати пас одному з двох ресиверів. Рахуйте, скільки пасів із 10 він устиг."
+        ],
+        "coachingTips": [
+          "Двоє в одному коридорі: один зайвий. Тримайте свій бік.",
+          "Останні 2 ярди пригальмуйте й зніміть прапорець без контакту.",
+          "За двома рашерами лишається троє в покритті, тож воно має бути щільним."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси для 7-ярдової лінії"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_114",
+    "duration": 10,
+    "category": "offense",
+    "level": "advanced",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_114.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:14:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Shift, Set, Motion",
+        "description": "How to move before the snap without a penalty: a shift needs a full second of silence, a motion does not.",
+        "instructions": [
+          "Motion: one receiver runs along the line, never forward, and the ball is snapped while he moves (1).",
+          "Shift: two players change places (2). Then all five stand still for a full second, and only then comes the snap.",
+          "Shift plus motion: change places, stand still for a second, then one player goes in motion.",
+          "The coach calls one of the three. A helper plays the referee and shows every mistake."
+        ],
+        "coachingTips": [
+          "Only one player may move at the snap.",
+          "The center says \"set\" when everybody is still, and the QB counts one second.",
+          "Watch who follows the motion: a defender who runs along means man coverage."
+        ],
+        "equipment": [
+          "Football",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Shift, пауза, motion",
+        "description": "Як рухатися перед снепом без штрафу: після shift потрібна повна секунда спокою, а для motion ні.",
+        "instructions": [
+          "Motion: один ресивер біжить уздовж лінії, не вперед, і м’яч вводять під час його руху (1).",
+          "Shift: двоє міняються місцями (2). Потім усі п’ятеро стоять нерухомо повну секунду, і лише тоді снеп.",
+          "Shift і motion разом: помінялися, секунда спокою, потім один гравець іде в motion.",
+          "Тренер називає один із трьох варіантів. Помічник працює суддею й показує кожну помилку."
+        ],
+        "coachingTips": [
+          "У момент снепу рухатися може лише один.",
+          "Центр каже «сет», коли всі завмерли, а QB відраховує секунду.",
+          "Дивіться, хто біжить за гравцем у motion: якщо захисник іде слідом, це персональний захист."
+        ],
+        "equipment": [
+          "М’яч",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_115",
+    "duration": 10,
+    "category": "offense",
+    "level": "advanced",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_115.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:15:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Center: Snap and Route",
+        "description": "The center is a receiver too, and the defense often forgets him. Good snap first, then the route.",
+        "instructions": [
+          "The center snaps to the QB 5 yards back and looks where the ball went before he runs.",
+          "Route one: 4 yards up, stop and turn to the QB (1).",
+          "Route two: 4 yards up and out to the side (2).",
+          "Route three: wait a full second after the snap, then run through the empty middle (3).",
+          "Five of each without a defender, then with one defender more than 7 yards away who may rush or cover."
+        ],
+        "coachingTips": [
+          "A bad snap loses more yards than a good route wins.",
+          "Do not start to run before the ball has left the hand.",
+          "If the defender over the center rushes, turn around right away: you are the quick pass."
+        ],
+        "equipment": [
+          "Footballs",
+          "Cones",
+          "Flag belts"
+        ]
+      },
+      "uk": {
+        "name": "Центр: снеп і маршрут",
+        "description": "Центр теж ресивер, і захист про нього часто забуває. Спершу якісний снеп, потім маршрут.",
+        "instructions": [
+          "Центр віддає снеп на QB за 5 ярдів і дивиться, куди полетів м’яч, перш ніж бігти.",
+          "Перший маршрут: 4 ярди вперед, стоп і розворот до QB (1).",
+          "Другий: 4 ярди вперед і Out убік (2).",
+          "Третій: зачекати повну секунду після снепу й вибігти в порожній центр (3).",
+          "По п’ять повторів без захисника, потім із захисником далі ніж за 7 ярдів, який або рашить, або закриває."
+        ],
+        "coachingTips": [
+          "Поганий снеп забирає більше ярдів, ніж дає добрий маршрут.",
+          "Не починай бігти, доки м’яч не вийшов із руки.",
+          "Якщо захисник навпроти центра пішов у раш, одразу розвертайся: ти швидкий пас."
+        ],
+        "equipment": [
+          "М’ячі",
+          "Конуси",
+          "Пояси з прапорцями"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_116",
+    "duration": 12,
+    "category": "passing",
+    "level": "advanced",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_116.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:16:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Bunch and Stack Releases",
+        "description": "Three receivers in a tight group leave it in three directions. The defense learns to sort them out without collisions.",
+        "instructions": [
+          "Bunch: three receivers stand in a triangle a yard apart. One goes deep, one in, one out (1, 2, 3).",
+          "Each of them starts half a second after the previous one, so that they do not bump into each other.",
+          "Stack: the same three stand one behind another and break to both sides.",
+          "Now add three defenders. They first use man, then call \"in\" and \"out\": each takes the receiver who comes to his side."
+        ],
+        "coachingTips": [
+          "Run past the defender, not into him: a pick with the body is a penalty.",
+          "The best receiver goes last, when the defense has already moved.",
+          "Defenders: start at different depths, so that you do not cross."
+        ],
+        "equipment": [
+          "Footballs",
+          "Cones",
+          "Flag belts"
+        ]
+      },
+      "uk": {
+        "name": "Вихід із Bunch і Stack",
+        "description": "Троє ресиверів виходять із щільної групи в трьох напрямках. А захист вчиться розбирати їх без зіткнень.",
+        "instructions": [
+          "Bunch: троє ресиверів стоять трикутником за ярд одне від одного. Один біжить углиб, один у центр, один назовні (1, 2, 3).",
+          "Кожен стартує на пів секунди пізніше за попереднього, щоб не зіткнутися.",
+          "Stack: ті самі троє стоять в одну лінію одне за одним і розходяться в обидва боки.",
+          "Додайте трьох захисників. Спершу персональний захист, потім команди «in» та «out»: кожен бере того, хто вийшов у його бік."
+        ],
+        "coachingTips": [
+          "Біжіть повз захисника, а не в нього: заслін тілом карається штрафом.",
+          "Найкращий ресивер виходить останнім, коли захист уже зрушив.",
+          "Захисники стають на різній глибині, щоб не перетинатися."
+        ],
+        "equipment": [
+          "М’ячі",
+          "Конуси",
+          "Пояси з прапорцями"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_117",
+    "duration": 12,
+    "category": "defense",
+    "level": "advanced",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_117.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:17:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Cover 1 and Cover 3",
+        "description": "The same five defenders, two coverages. Learn who goes deep on each call and what the offense will try.",
+        "instructions": [
+          "Five defenders stand in the same way every time: the rusher more than 7 yards away, the safety deep in the middle.",
+          "\"One\": the safety stays deep alone, three defenders take a receiver each, and the rusher goes (1).",
+          "\"Three\": both corners run back to the deep outside, and the safety keeps the deep middle (2).",
+          "In Cover 3 the fourth defender stays under them and covers the short middle (3).",
+          "The coach calls the number just before the snap. Play 8 snaps, and after each one everybody names his job."
+        ],
+        "coachingTips": [
+          "Cover 1 stops short passes but leaves crossing routes one on one.",
+          "Cover 3 stops deep passes but leaves the flats open.",
+          "Talk: \"deep\", \"flat\", \"mine\". A silent zone has holes."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Cover 1 і Cover 3",
+        "description": "Ті самі п’ятеро захисників, два покриття. Вчимо, хто йде вглиб за кожною командою і що спробує напад.",
+        "instructions": [
+          "П’ятеро захисників щоразу стоять однаково: рашер далі ніж за 7 ярдів, сейфті глибоко в центрі.",
+          "«Один»: сейфті сам лишається глибоко, троє беруть по ресиверу, рашер атакує (1).",
+          "«Три»: обидва корнери відходять углиб по краях, сейфті тримає глибокий центр (2).",
+          "У Cover 3 четвертий захисник лишається під ними й закриває короткий центр (3).",
+          "Тренер називає число перед самим снепом. Зіграйте 8 снепів, після кожного всі називають своє завдання."
+        ],
+        "coachingTips": [
+          "Cover 1 зупиняє короткі паси, але перехресні маршрути лишаються один на один.",
+          "Cover 3 зупиняє глибокі паси, але флети відкриті.",
+          "Говоріть: «глибоко», «флет», «мій». У мовчазній зоні є дірки."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_118",
+    "duration": 12,
+    "category": "defense",
+    "level": "advanced",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_118.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:18:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Change after the Snap",
+        "description": "Show the quarterback one coverage and play another. The change starts at the snap, not before it.",
+        "instructions": [
+          "Two safeties stand deep, one on each side: the QB sees Cover 2.",
+          "At the snap the left safety runs to the deep middle (1).",
+          "The right safety comes down and takes the short middle where the QB wants to throw (2).",
+          "Repeat to the other side, then mix: sometimes stay in Cover 2.",
+          "The QB says out loud which coverage he sees two seconds after the snap. The defense wins if he is wrong."
+        ],
+        "coachingTips": [
+          "Move on the snap. A step too early tells everything.",
+          "First the one who goes deep, then the one who comes down: never leave the deep middle empty.",
+          "One change well trained is better than four in the notebook."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Зміна покриття після снепу",
+        "description": "Покажіть квотербеку одне покриття, а зіграйте інше. Зміна починається на снепі, а не раніше.",
+        "instructions": [
+          "Двоє сейфті стоять глибоко, по одному з кожного боку: QB бачить Cover 2.",
+          "На снепі лівий сейфті біжить у глибокий центр (1).",
+          "Правий спускається й закриває короткий центр, куди QB хоче кинути (2).",
+          "Повторіть в інший бік, потім чергуйте: іноді лишайтеся в Cover 2.",
+          "За дві секунди після снепу QB уголос називає покриття. Захист виграє, якщо QB помилився."
+        ],
+        "coachingTips": [
+          "Рухайтеся на снеп. Один ранній крок усе видає.",
+          "Спершу йде той, хто біжить углиб, потім той, хто спускається: глибокий центр ніколи не порожній.",
+          "Одна добре вивчена зміна краща за чотири в зошиті."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_119",
+    "duration": 8,
+    "category": "flag_pulling",
+    "level": "advanced",
+    "ages": [
+      "10-12",
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "small",
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_119.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:19:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Flag Pull in Pairs",
+        "description": "Two defenders close in on one runner: the first takes away the sideline, the second finishes.",
+        "instructions": [
+          "Mark a lane 10 yards wide. The runner starts 12 yards away from two defenders.",
+          "The first defender runs to the outside shoulder and turns the runner back to the middle (1).",
+          "The second keeps 2-3 yards inside and a step behind, and pulls the flag on the cut (2).",
+          "The runner gets a point for getting through, the pair gets one for a flag. Change roles after 4 runs."
+        ],
+        "coachingTips": [
+          "The first one does not dive for the flag: his job is the angle.",
+          "Shout \"outside\" and \"inside\" so that you do not run into each other.",
+          "If you both miss, turn around and chase at once."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones"
+        ]
+      },
+      "uk": {
+        "name": "Зняття прапорця вдвох",
+        "description": "Двоє захисників закривають одного бігуна: перший забирає бокову, другий завершує.",
+        "instructions": [
+          "Позначте коридор завширшки 10 ярдів. Бігун стартує за 12 ярдів від двох захисників.",
+          "Перший захисник біжить до зовнішнього плеча й повертає бігуна в центр (1).",
+          "Другий тримається на 2–3 ярди всередині й на крок позаду та знімає прапорець на повороті (2).",
+          "Бігун отримує очко за прохід, пара за прапорець. Після 4 забігів міняйтеся ролями."
+        ],
+        "coachingTips": [
+          "Перший не кидається за прапорцем: його справа кут.",
+          "Кричіть «зовні» та «всередині», щоб не зіткнутися.",
+          "Якщо обидва промахнулися, одразу розвертайтеся й доганяйте."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси"
+        ]
+      }
+    }
+  },
+  {
+    "id": "drill_120",
+    "duration": 15,
+    "category": "offense",
+    "level": "advanced",
+    "ages": [
+      "13-15",
+      "16+"
+    ],
+    "groupSizes": [
+      "team",
+      "class"
+    ],
+    "places": [
+      "gym",
+      "field"
+    ],
+    "imageUrl": "assets/images/drills/coach-sets/drill_120.webp",
+    "videoUrl": null,
+    "createdAt": "2027-01-01T18:20:00.000Z",
+    "translations": {
+      "en": {
+        "name": "Scripted 5 on 5",
+        "description": "A practice game where every snap is a game situation from a card. Both sides know the situation, but not the play.",
+        "instructions": [
+          "Write 10 situations on a card: down, yards to go, score and time.",
+          "The coach reads the card and puts the ball in the right place (1). The teams have 25 seconds to huddle.",
+          "Play one live snap (2). The result does not carry over: next comes the next card (3).",
+          "After 5 snaps the teams change roles. In the end repeat the two situations that went worst."
+        ],
+        "coachingTips": [
+          "Include at least: 4th and 2, a try from the 5, the last play with the lead, 20 seconds and no timeout.",
+          "Let a captain call the plays, and the coach only reads the card.",
+          "Write down what you called: this becomes your game plan."
+        ],
+        "equipment": [
+          "Football",
+          "Flag belts",
+          "Cones",
+          "Situation cards",
+          "Stopwatch"
+        ]
+      },
+      "uk": {
+        "name": "Гра 5 на 5 за сценарієм",
+        "description": "Ігрове тренування, де кожен снеп це ситуація з картки. Обидві сторони знають ситуацію, але не комбінацію.",
+        "instructions": [
+          "Запишіть на картку 10 ситуацій: даун, скільки ярдів лишилося, рахунок і час.",
+          "Тренер читає картку й ставить м’яч у потрібне місце (1). На хадл у команд 25 секунд.",
+          "Зіграйте один снеп наживо (2). Результат не переноситься: далі наступна картка (3).",
+          "Після 5 снепів міняйтеся ролями. Наприкінці повторіть дві ситуації, які вийшли найгірше."
+        ],
+        "coachingTips": [
+          "Обов’язково додайте: 4-та і 2, спроба з 5 ярдів, останній розіграш при перевазі, 20 секунд без тайм-ауту.",
+          "Комбінації називає капітан, тренер лише читає картку.",
+          "Записуйте, що обрали: це стане вашим планом на гру."
+        ],
+        "equipment": [
+          "М’яч",
+          "Пояси з прапорцями",
+          "Конуси",
+          "Картки із ситуаціями",
+          "Секундомір"
+        ]
+      }
+    }
+  }
+]

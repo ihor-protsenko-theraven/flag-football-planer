@@ -16,7 +16,7 @@ import {
   query,
   QuerySnapshot
 } from 'firebase/firestore';
-import { Drill, DrillCategory, DrillLevel, FirestoreDrill } from '../../models/drill.model';
+import { AudienceFilter, Drill, DrillCategory, DrillLevel, FirestoreDrill, suitsAudience } from '../../models/drill.model';
 
 @Injectable({
   providedIn: 'root'
@@ -83,6 +83,9 @@ export class DrillService {
       level: drill.level,
       imageUrl: drill.imageUrl,
       videoUrl: drill.videoUrl,
+      ages: drill.ages,
+      groupSizes: drill.groupSizes,
+      places: drill.places,
       equipment: translation?.equipment || [], // Get equipment from translation
       createdAt: drill.createdAt,
       updatedAt: drill.updatedAt,
@@ -129,7 +132,8 @@ export class DrillService {
   filterAndSearchDrills(
     searchQuery?: string,
     category?: DrillCategory,
-    level?: DrillLevel
+    level?: DrillLevel,
+    audience: AudienceFilter = {}
   ): Drill[] {
     const drills = this.drills();
     let filtered = [...drills];
@@ -150,6 +154,6 @@ export class DrillService {
       filtered = filtered.filter(drill => drill.level === level);
     }
 
-    return filtered;
+    return filtered.filter(drill => suitsAudience(drill, audience));
   }
 }
