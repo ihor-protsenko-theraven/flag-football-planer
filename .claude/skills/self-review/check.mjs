@@ -2,6 +2,7 @@
 // Usage: node .claude/skills/self-review/check.mjs [base]
 import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync } from 'node:fs';
+import { posix } from 'node:path';
 
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8', maxBuffer: 1 << 28 }).trim();
 process.chdir(git('rev-parse', '--show-toplevel'));
@@ -77,6 +78,29 @@ for (const key of en.keys()) if (!uk.has(key)) errors.push(`uk.json  no ${key}`)
 const params = text => [...new Set(text.match(/{{\s*\w+\s*}}/g)?.map(p => p.replace(/\s/g, '')))].sort().join();
 for (const [key, text] of uk) {
   if (en.has(key) && params(text) !== params(en.get(key))) errors.push(`i18n  different {{parameters}} in ${key}`);
+}
+
+// Layers, see the app-architecture skill. A layer may import itself and everything after it.
+const layers = ['pages', 'components', 'services', 'core', 'models'];
+const layerOf = path => layers.indexOf(path.match(/^src\/app\/(\w+)\//)?.[1]);
+const allowedImports = [
+  /^src\/app\/core\/components\/base-editor\.component\.ts -> src\/app\/services\/(?:toast|confirmation)\.service$/,
+  /^src\/app\/pages\/admin\/preview\//,
+  /-> src\/app\/pages\/admin\/preview\//,
+];
+const page = path => path.match(/^src\/app\/pages\/((?:admin\/)?[\w-]+)\//)?.[1];
+for (const file of changed) {
+  if (!appFile.test(file) || /(?:\.spec|\.routes)\.ts$/.test(file) || !code.test(file) || layerOf(file) < 0) continue;
+  for (const [, source] of readFileSync(file, 'utf8').matchAll(/(?:from|import)\s*\(?\s*['"]([^'"]+)['"]/g)) {
+    if (source === 'firebase/firestore' && !/^src\/app\/(?:services|core)\//.test(file)) {
+      errors.push(`${file}  reads Firestore outside services`);
+    }
+    if (!source.startsWith('.')) continue;
+    const target = posix.join(posix.dirname(file), source);
+    if (layerOf(target) < 0 || allowedImports.some(edge => edge.test(`${file} -> ${target}`))) continue;
+    if (layerOf(target) < layerOf(file)) errors.push(`${file}  ${layers[layerOf(file)]} must not import ${target}`);
+    else if (page(file) && page(target) && page(file) !== page(target)) errors.push(`${file}  one page imports another: ${target}`);
+  }
 }
 
 // Only whole keys are checked; keys put together at run time are not.

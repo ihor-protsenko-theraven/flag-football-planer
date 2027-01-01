@@ -22,7 +22,7 @@ The script looks at committed, uncommitted and new files against `origin/develop
 
 ## 3. Clean up
 
-Apply the `deslop` skill. If a template or style changed, check it against `design-system`. If a service, model, route or data changed, check it against `app-architecture`.
+First check the structure against `app-architecture`: is each part in its layer, does one place own each piece of state, was something added that already exists? A wrong structure is cheaper to fix before polishing. Then apply the `deslop` skill. If a template or style changed, check it against `design-system`.
 
 ## 4. Read the whole diff
 

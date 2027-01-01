@@ -1,11 +1,30 @@
 ---
 name: app-architecture
-description: Where code goes and how data flows in this Angular + Firestore app - layers, state, loading and errors, access rules, translations, data scripts. Use before adding or changing a feature, page, service, model, route, Firestore field or collection, and when deciding on the system design of a change.
+description: System design of this Angular + Firestore app - how to design a feature before coding, layers and allowed dependencies, data model, data flow, state, errors, access rules, migrations. Use before adding or changing a feature, page, service, model, route, Firestore field or collection ("архітектура", "системний дизайн", "сістем дизайн", "нова фіча").
 ---
 
 # App architecture
 
-Before writing something new, open the closest existing feature and follow its shape. Trainings are the best example: `training.model.ts`, `training-db.service.ts`, `training.service.ts`, `my-trainings`.
+The app has no server of its own. The browser talks to Firestore, and `firestore.rules` is the only thing that protects the data. [system-map.md](system-map.md) shows the parts, the collections and the main data flows. Read it before designing a feature.
+
+Trainings are the best example to follow: `training.model.ts`, `training-db.service.ts`, `training.service.ts`, `my-trainings`.
+
+## Design first
+
+For a new feature, collection or field, answer these before writing code. Short answers are enough. Put them in the pull request if they are not obvious from the code.
+
+1. **Who and what for.** Which role does what, and what does it see without the data or without a connection?
+2. **What exists.** Which model, service or component already does part of it? Extend that first.
+3. **Data.** What is stored, who owns it, what is derived and therefore not stored? Store ids of drills and plays, not copies. Expect that the document behind an id can be deleted.
+4. **Queries.** Which query does each screen run? It must be one that the rules can allow, and it must not read a whole private collection. Does it need a composite index?
+5. **Access.** Who reads, creates, changes, deletes? Write the rule and its test together with the code.
+6. **Source of truth.** One place owns each piece of state (table below). Name it.
+7. **Failures.** No connection, denied access, a deleted record, two tabs, a retry after an unknown result.
+8. **Old data and release.** Do old records still work? In which order do rules, hosting and data scripts go out?
+
+If two designs are possible, take the one with fewer new parts. Ask the owner only when the answer changes what a coach gets or cannot be undone.
+
+Then build from the inside out: model, rules with tests, db service, feature service with tests, page, route, texts.
 
 ## Layers
 
@@ -21,9 +40,26 @@ Before writing something new, open the closest existing feature and follow its s
 
 `drill.service.ts` and `plays.service.ts` are older and read Firestore themselves. Extend them as they are. Give a new collection its own db service.
 
-Dependencies go down the table only. A page never imports another page, except the admin preview.
+Allowed imports (`self-review/check.mjs` reports the others):
+
+```
+pages -> components -> services -> core -> models
+```
+
+A layer may import anything to its right. Exceptions: the admin preview shows the real pages, and `base-editor.component.ts` in `core` uses two services. Don't add more. If a service needs something from a page, the thing belongs in the service or the model.
+
+A shared component uses only services about looks or the interface (`*-ui`, toast, theme, confirmation). It gets data through inputs.
 
 ## State
+
+| State | Owner |
+| --- | --- |
+| Catalogues, trainings | Firestore, through the shared stream of the feature service |
+| Who is signed in, admin role | `AuthService` |
+| Filters, tab, selected set | query params |
+| Unsaved work | a service, kept in `localStorage` per account (`TrainingBuilderService`) |
+| Open menu, loading, hover | signals of the component |
+| Totals, filtered lists, labels | nobody: `computed` |
 
 - Use signals for state and `computed` for anything that can be derived. Use `effect` only to reach outside Angular, such as storage.
 - Use RxJS for Firestore streams and async steps. Move to signals with `toSignal` at the edge.
