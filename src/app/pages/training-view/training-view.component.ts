@@ -15,6 +15,7 @@ import { DrillUiService } from '../../services/drill/drill-ui.service';
 import { isBaseTraining, Training } from '../../models/training.model';
 import { Drill, DrillCategory, DrillLevel } from '../../models/drill.model';
 import { APP_ROUTES } from '../../core/constants/routes';
+import { PageTitleStrategy } from '../../core/page-title.strategy';
 
 @Component({
   selector: 'app-training-view',
@@ -27,7 +28,7 @@ import { APP_ROUTES } from '../../core/constants/routes';
     }
 
     .stat-label {
-      @apply text-[10px] font-black uppercase tracking-[0.2em] mb-2;
+      @apply text-xs font-black uppercase tracking-wider mb-2;
     }
 
     .stat-value {
@@ -79,6 +80,7 @@ export class TrainingViewComponent implements OnInit {
   readonly catalogState = inject(DrillService).state;
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
+  private readonly pageTitle = inject(PageTitleStrategy);
   private readonly trainingService = inject(TrainingService);
   private readonly drillService = inject(DrillService);
   private readonly pdfExportService = inject(PdfExportService);
@@ -99,7 +101,10 @@ export class TrainingViewComponent implements OnInit {
       }),
       takeUntilDestroyed(this.destroyRef)
     ).subscribe(training => {
-      if (training) this.training.set(training);
+      if (training) {
+        this.training.set(training);
+        this.pageTitle.setName(() => training.name);
+      }
       else if (this.hasError()) return;
       // A guest may have followed a link to their own training
       else if (!this.trainingService.viewer()?.uid) {

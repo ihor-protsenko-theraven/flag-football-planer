@@ -8,7 +8,7 @@ Check the code when it matters: this page describes the shape, not every detail.
 Browser: Angular app, Firebase Hosting
   |-- Firebase Auth ........ Google sign-in, custom claim admin: true
   |-- Firestore ............ protected by firestore.rules
-  |-- localStorage ......... unsaved training drafts, theme
+  |-- localStorage ......... unsaved training drafts, theme, language
   `-- static files ......... images, i18n/uk.json and en.json
 
 Scripts in scripts/ (Admin SDK, run by hand) .... change live data, skip the rules

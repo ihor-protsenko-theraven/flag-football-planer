@@ -29,7 +29,7 @@ describe('LoginComponent', () => {
   });
 
   it.each([
-    ['/builder', '/builder'],
+    ['/trainings/new', '/trainings/new'],
     [undefined, '/trainings'],
     ['//evil.example', '/trainings'],
     ['https://evil.example', '/trainings'],

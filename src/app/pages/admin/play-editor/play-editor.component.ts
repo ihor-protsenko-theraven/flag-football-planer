@@ -62,7 +62,6 @@ export class PlayEditorComponent extends BaseEditorComponent<FirestorePlays> {
 
   searchQuery = signal<string>('');
   selectedCategoryFilter = signal<PlayCategory | null>(null);
-  mobileSidebarVisible = signal(false);
 
   areFiltersActive = computed(() => {
     return this.searchQuery().trim() !== '' || this.selectedCategoryFilter() !== null;
@@ -216,19 +215,5 @@ export class PlayEditorComponent extends BaseEditorComponent<FirestorePlays> {
 
   getLangGroup(lang: string) {
     return this.translationsGroup.get(lang) as FormGroup;
-  }
-
-  toggleMobileSidebar() {
-    this.mobileSidebarVisible.update(v => !v);
-  }
-
-  protected override handleRouteId(id: string | null) {
-    super.handleRouteId(id);
-    this.mobileSidebarVisible.set(false);
-  }
-
-  public override cancel() {
-    super.cancel();
-    this.mobileSidebarVisible.set(false);
   }
 }

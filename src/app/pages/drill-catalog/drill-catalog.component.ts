@@ -222,6 +222,6 @@ export class DrillCatalogComponent implements OnInit, OnDestroy {
   }
 
   onDrillClick(drill: Drill | FirestoreDrill): void {
-    this.router.navigate([APP_ROUTES.CATALOG_DETAIL(drill.id)]);
+    this.router.navigate([APP_ROUTES.DRILL_DETAIL(drill.id)]);
   }
 }

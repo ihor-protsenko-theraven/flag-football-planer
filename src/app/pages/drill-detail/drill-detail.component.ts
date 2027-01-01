@@ -17,6 +17,7 @@ import { LocalizedDrillPipe } from '../../core/pipes/localized-drill.pipe';
 import { resolveImageUrl } from '../../core/utils/image-url';
 import { VideoPlayerModalComponent } from '../../components/video-player-modal/video-player-modal.component';
 import { APP_ROUTES } from '../../core/constants/routes';
+import { localizedName, PageTitleStrategy } from '../../core/page-title.strategy';
 
 @Component({
   selector: 'app-drill-detail',
@@ -54,6 +55,8 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
   private readonly toastService = inject(ToastService);
   private readonly translate = inject(TranslateService);
 
+  private readonly pageTitle = inject(PageTitleStrategy);
+
   readonly hasError = signal(false);
   private readonly reload$ = new BehaviorSubject<void>(undefined);
   private destroy$ = new Subject<void>();
@@ -90,8 +93,11 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
       }),
       takeUntil(this.destroy$)
     ).subscribe(drill => {
-      if (drill) this.drill.set(drill);
-      else if (!this.hasError()) this.router.navigate([APP_ROUTES.CATALOG]);
+      if (drill) {
+        this.drill.set(drill);
+        this.pageTitle.setName(lang => localizedName(drill.translations, lang));
+      }
+      else if (!this.hasError()) this.router.navigate([APP_ROUTES.DRILLS]);
     });
   }
 
@@ -115,7 +121,7 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
   });
 
   goBack(): void {
-    this.router.navigate([APP_ROUTES.CATALOG]);
+    this.router.navigate([APP_ROUTES.DRILLS]);
   }
 
   @ViewChild(VideoPlayerModalComponent) videoPlayer!: VideoPlayerModalComponent;
@@ -128,7 +134,7 @@ export class DrillDetailComponent implements OnInit, OnDestroy {
 
 
   onRelatedDrillClick(drillData: Drill | FirestoreDrill): void {
-    this.router.navigate([APP_ROUTES.CATALOG_DETAIL(drillData.id)]);
+    this.router.navigate([APP_ROUTES.DRILL_DETAIL(drillData.id)]);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 

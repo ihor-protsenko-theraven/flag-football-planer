@@ -21,9 +21,9 @@
     "DELETE": "Delete",
     "CONFIRM": "Confirm",
     "CONFIRM_DISCARD": "Discard",
-    "DISCARD_CHANGES": "You have unsaved changes. Are you sure you want to discard them?",
+    "DISCARD_CHANGES": "You have unsaved changes. Discard them?",
     "BACK": "Back",
-    "BACK_TO_CATALOG": "Back to Catalog",
+    "BACK_TO_CATALOG": "Back to drills",
     "BACK_TO_LIST": "Back to List",
     "DESCRIPTION": "Description",
     "INSTRUCTIONS": "Instructions",
@@ -35,22 +35,26 @@
     "RETRY": "Try again",
     "EDIT": "Edit",
     "COPY": "Copy",
+    "KEEP_EDITING": "Keep editing",
+    "MINE": "Mine",
+    "BASE": "Base",
+    "MENU": "Menu",
+    "SECTIONS": "Sections",
+    "CLEAR_SEARCH": "Clear search",
     "LOAD_ERROR": "Could not load data. Check your connection and access permissions."
   },
   "NAV": {
     "TITLE": "Flag Planner",
-    "PRO_EDITION": "Pro Edition",
-    "DRILL_CATALOG": "Drill Catalog",
-    "TRAINING_BUILDER": "Training Builder",
-    "MY_TRAININGS": "Trainings",
-    "PLAYS": "Plays Catalog",
+    "DRILLS": "Drills",
+    "PLAYS": "Plays",
+    "TRAININGS": "Trainings",
     "PLAYBOOKS": "Playbooks",
     "THEME": "Theme Display",
     "SIGN_IN": "Sign in",
     "SIGN_OUT": "Sign out"
   },
   "CATALOG": {
-    "TITLE": "Drill Catalog",
+    "TITLE": "Drills",
     "SUBTITLE": "Browse and discover drills for your training sessions",
     "SEARCH_PLACEHOLDER": "Search drills...",
     "ACTIVE_FILTERS": "Active filters:",
@@ -64,7 +68,7 @@
   },
   "COMBINATIONS": {
     "TITLE": "Plays",
-    "SUBTITLE": "Master the art of flag football with our curated collection of elite tactical plays and combinations.",
+    "SUBTITLE": "Offense and defense diagrams for 5v5 flag football",
     "BACK_TO_PLAYBOOK": "Back to Plays",
     "KEY_POINTS": "Key Execution Points",
     "SHOWING_PLAYS": "Showing {{count}} of {{total}} plays",
@@ -128,14 +132,13 @@
     "SUITS": "Who it suits"
   },
   "MY_TRAININGS": {
-    "BASE_TITLE": "Starter Trainings",
     "BASE_SUBTITLE": "Ready-made plans for every coach. Use any of them as a base and adapt it to your team",
     "USE_AS_BASE": "Use as a base",
     "NO_BASE_TITLE": "No starter trainings yet",
     "NO_BASE_DESC": "They will appear here once an administrator adds them",
     "OPEN_BASE": "Browse starter trainings",
     "CONFIRM_DELETE_BASE": "Delete \"{{name}}\" from the starter set? It will disappear for every coach. This action cannot be undone.",
-    "TITLE": "My Trainings",
+    "TITLE": "Trainings",
     "SUBTITLE": "Manage your saved training sessions",
     "SEARCH_PLACEHOLDER": "Search by training name...",
     "FILTER_LEVEL": "Filter by Level",
@@ -159,8 +162,8 @@
     "TITLE": "Confirm Action"
   },
   "TRAINING_BUILDER": {
-    "TITLE": "Training Builder",
-    "SUBTITLE": "Create your custom training session",
+    "TITLE": "New training",
+    "SUBTITLE": "Pick drills and put them in order",
     "RESET": "Reset",
     "SAVE_TRAINING": "Save Training",
     "AVAILABLE_DRILLS": "Available Drills",
@@ -173,11 +176,11 @@
     "SCHEDULE_TIME_LABEL": "Training Time",
     "REC_DURATION": "Recommended duration",
     "DRILLS": "Drills",
-    "SESSION_PLAN": "Session Plan",
+    "SESSION_PLAN": "Training plan",
     "COACH_NOTES": "Coach Notes",
     "NOTES_PLACEHOLDER": "Add specific instructions...",
     "START_BUILDING_TITLE": "Start Building",
-    "START_BUILDING_DESC": "Drag and drop drills from the sidebar to create your training session.",
+    "START_BUILDING_DESC": "Tap a drill in the list to add it here.",
     "CONFIRM_CLEAR": "Are you sure you want to remove all drills?",
     "CONFIRM_RESET": "Are you sure you want to reset? All unsaved changes will be lost.",
     "SAVE_ERROR": "Please enter a training name and add at least one drill",
@@ -192,9 +195,15 @@
     "DRAFT_STALE": "Your unsaved changes have been restored, but this training has been changed since. Saving will overwrite the newer version; press Cancel to discard your changes.",
     "DRILL_UNAVAILABLE": "This drill is no longer in the catalog",
     "NOT_FOUND": "This training was not found. It may have been deleted, or you do not have access to it.",
-    "LOAD_FAILED": "Could not load the training. Check the connection and try again."
+    "LOAD_FAILED": "Could not load the training. Check the connection and try again.",
+    "PLAN": "Plan",
+    "MOVE_UP": "Move up",
+    "MOVE_DOWN": "Move down",
+    "ADD": "Add drill",
+    "REMOVE": "Remove from the plan"
   },
   "TRAINING_VIEW": {
+    "OPEN_DRILL": "Open drill",
     "EXPORT_PDF": "Export to PDF",
     "TOTAL_DURATION": "Total Duration",
     "TOTAL_DRILLS": "Total Drills",
@@ -226,8 +235,8 @@
     },
     "COMMON": {
       "TITLE": "Editor",
-      "SUBTITLE": "Manage your library",
-      "ADD_NEW": "Add New",
+      "ADD_NEW": "Add",
+      "LIST": "List",
       "NO_NAME": "No Name",
       "SELECT_TO_EDIT": "Select an item to edit",
       "SELECT_DESC": "Or create a new one from the top button",
@@ -268,7 +277,6 @@
     },
     "DRILL": {
       "TITLE": "Drill Editor",
-      "SUBTITLE": "Manage your Firestore drill library",
       "FIELDS": {
         "DURATION": "Duration (Min)",
         "DRILL_NAME": "Drill Name",
@@ -294,7 +302,6 @@
     },
     "PLAY": {
       "TITLE": "Play Editor",
-      "SUBTITLE": "Manage your Firestore plays library",
       "FIELDS": {
         "PERSONNEL": "Personnel",
         "FORMATION": "Formation"
@@ -309,7 +316,8 @@
       "PLACEHOLDERS": {
         "KEY_POINT": "Key point..."
       },
-      "ADD_RELATED_DRILL": "Add a drill..."
+      "ADD_RELATED_DRILL": "Add a drill...",
+      "SELECT_FORMAT": "Select a format"
     }
   },
   "LOGIN": {
@@ -331,22 +339,24 @@
     "FORBIDDEN": "This account does not have administrator access."
   },
   "ADMIN_DASHBOARD": {
-    "TITLE": "Admin Dashboard",
-    "SUBTITLE": "Welcome back, Administrator. What would you like to manage today?",
-    "BACK_TO_DASHBOARD": "Back to Dashboard",
+    "TITLE": "Admin",
+    "SUBTITLE": "Shared content that every coach sees",
+    "BACK_TO_DASHBOARD": "Back to admin",
     "DRILLS": {
-      "TITLE": "Drills Manager",
-      "DESCRIPTION": "Create, edit, and organize training exercises. Keep your drills up to date for better practice sessions."
+      "TITLE": "Drills",
+      "DESCRIPTION": "Texts, diagrams, age and place"
     },
     "PLAYS": {
-      "TITLE": "Plays Manager",
-      "DESCRIPTION": "Design and manage tactical combinations. Build your playbook with advanced plays and strategies."
+      "TITLE": "Plays",
+      "DESCRIPTION": "Texts, diagrams, videos and related drills"
     },
-    "STATS": {
-      "TOTAL_DRILLS": "Total Drills",
-      "TOTAL_PLAYS": "Total Plays",
-      "TEAM_MEMBERS": "Team Members",
-      "TRAININGS": "My Trainings"
+    "TRAININGS": {
+      "TITLE": "Base trainings",
+      "DESCRIPTION": "Ready-made plans for teachers and coaches"
+    },
+    "PLAYBOOKS": {
+      "TITLE": "Base playbooks",
+      "DESCRIPTION": "Ready-made sets of plays"
     }
   },
   "PDF": {
@@ -361,9 +371,8 @@
     "NOTES": "Notes"
   },
   "PLAYBOOKS": {
-    "TITLE": "My Playbooks",
+    "TITLE": "Playbooks",
     "SUBTITLE": "Sets of plays for your team. Each one can be printed",
-    "BASE_TITLE": "Base Playbooks",
     "BASE_SUBTITLE": "Ready-made sets of plays for every coach. Start from any of them and change it for your team",
     "NEW": "New playbook",
     "USE_AS_BASE": "Use as a base",
@@ -397,12 +406,12 @@
     "DUPLICATE": "This play is already in the playbook",
     "FULL": "A playbook can hold up to 100 plays",
     "BUILDER": {
-      "TITLE": "Playbook Builder",
+      "TITLE": "New playbook",
       "SUBTITLE": "Pick plays and sort them into groups. They are numbered for you",
       "EDIT_TITLE": "Edit playbook",
       "COPY_TITLE": "Copy of a playbook",
       "COPY_NAME": "{{name}} (copy)",
-      "CATALOG": "Play catalog",
+      "CATALOG": "Plays",
       "ADD_TO": "Add to group",
       "AUTO": "Automatic",
       "AUTO_HINT": "Passes go to “Short pass”. Move the deep ones yourself.",
