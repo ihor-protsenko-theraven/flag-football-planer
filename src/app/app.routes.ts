@@ -45,6 +45,31 @@ export const routes: Routes = [
     path: ROUTE_PATTERNS.PLAY_DETAIL,
     loadComponent: () => import('./pages/play-detail/play-detail.component').then(m => m.PlayDetailComponent)
   },
+  {
+    path: ROUTE_PATTERNS.PLAYBOOKS,  // Public: guests see the starter set
+    loadComponent: () => import('./pages/playbooks/playbooks.component').then(m => m.PlaybooksComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.PLAYBOOK_NEW,  // Before the detail route, which would take "new" for an id
+    canActivate: [authGuard],
+    loadComponent: () => import('./pages/playbook-builder/playbook-builder.component').then(m => m.PlaybookBuilderComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.PLAYBOOK_DETAIL,  // Public: guests see the starter set
+    loadComponent: () => import('./pages/playbook-view/playbook-view.component').then(m => m.PlaybookViewComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.PLAYBOOK_EDIT,
+    canActivate: [authGuard],
+    data: { mode: 'edit' },
+    loadComponent: () => import('./pages/playbook-builder/playbook-builder.component').then(m => m.PlaybookBuilderComponent)
+  },
+  {
+    path: ROUTE_PATTERNS.PLAYBOOK_COPY,
+    canActivate: [authGuard],
+    data: { mode: 'copy' },
+    loadComponent: () => import('./pages/playbook-builder/playbook-builder.component').then(m => m.PlaybookBuilderComponent)
+  },
 
   {
     path: ROUTE_PATTERNS.LOGIN,

@@ -33,6 +33,44 @@ service cloud.firestore {
         && isOptionalString(data, 'updatedAt', 40);
     }
 
+    function isValidPlaybook(data, playbookId) {
+      return data.keys().hasOnly([
+          'id', 'name', 'description', 'level', 'plays', 'createdBy', 'createdAt', 'updatedAt'
+        ])
+        && data.id == playbookId
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 200
+        && isOptionalString(data, 'description', 5000)
+        && data.level in ['beginner', 'intermediate', 'advanced']
+        && data.plays is list && data.plays.size() > 0 && data.plays.size() <= 100
+        && data.createdAt is string && data.createdAt.size() <= 40
+        && isOptionalString(data, 'updatedAt', 40);
+    }
+
+    // Keep in sync with BASE_AUTHORS in src/app/models/plan.model.ts.
+    function isBaseAuthor(author) {
+      return author in ['coach_default', 'coach_mid', 'coach_pro', 'coach_school'];
+    }
+
+    // For trainings and playbooks: the author manages their own, admins the built-in ones.
+    function isOwner() {
+      return isSignedIn() && resource.data.createdBy == request.auth.uid;
+    }
+
+    function canManage() {
+      return isOwner() || (isAdmin() && isBaseAuthor(resource.data.createdBy));
+    }
+
+    function canCreate() {
+      return isSignedIn()
+        && (request.resource.data.createdBy == request.auth.uid
+          || (isAdmin() && isBaseAuthor(request.resource.data.createdBy)));
+    }
+
+    function keepsOrigin() {
+      return request.resource.data.createdBy == resource.data.createdBy
+        && request.resource.data.createdAt == resource.data.createdAt;
+    }
+
     // Public catalogues: anyone reads, only admins write.
     match /drills/{drillId} {
       allow read: if true;
@@ -48,29 +86,18 @@ service cloud.firestore {
     // Plans of the built-in authors are the shared starter set: anyone reads
     // them, only admins change them. Queries must filter by createdBy.
     match /training-plans/{planId} {
-      function isOwner() {
-        return isSignedIn() && resource.data.createdBy == request.auth.uid;
-      }
-
-      // Keep in sync with BASE_AUTHORS in src/app/models/training.model.ts.
-      function isBaseAuthor(author) {
-        return author in ['coach_default', 'coach_mid', 'coach_pro', 'coach_school'];
-      }
-
-      function canManage() {
-        return isOwner() || (isAdmin() && isBaseAuthor(resource.data.createdBy));
-      }
-
       allow read: if isBaseAuthor(resource.data.createdBy) || isOwner();
       allow delete: if canManage();
-      allow create: if isSignedIn()
-        && (request.resource.data.createdBy == request.auth.uid
-          || (isAdmin() && isBaseAuthor(request.resource.data.createdBy)))
-        && isValidPlan(request.resource.data, planId);
-      allow update: if canManage()
-        && request.resource.data.createdBy == resource.data.createdBy
-        && request.resource.data.createdAt == resource.data.createdAt
-        && isValidPlan(request.resource.data, planId);
+      allow create: if canCreate() && isValidPlan(request.resource.data, planId);
+      allow update: if canManage() && keepsOrigin() && isValidPlan(request.resource.data, planId);
+    }
+
+    // Playbooks follow the same access rules as trainings.
+    match /playbooks/{playbookId} {
+      allow read: if isBaseAuthor(resource.data.createdBy) || isOwner();
+      allow delete: if canManage();
+      allow create: if canCreate() && isValidPlaybook(request.resource.data, playbookId);
+      allow update: if canManage() && keepsOrigin() && isValidPlaybook(request.resource.data, playbookId);
     }
 
     // Everything else is denied: no other match grants access.

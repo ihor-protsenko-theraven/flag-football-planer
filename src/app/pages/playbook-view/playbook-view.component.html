@@ -1,0 +1,81 @@
+@if (hasError() || catalogState().status === 'error') { <app-load-error (retry)="retry()" /> }
+<div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-6 md:py-12">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    @if (playbook(); as data) {
+    <a [routerLink]="APP_ROUTES.PLAYBOOKS" [queryParams]="isBase(data) ? { tab: 'base' } : {}"
+      class="inline-flex items-center gap-2 text-slate-500 hover:text-green-600 font-bold text-sm mb-5">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+      {{ 'COMMON.BACK_TO_LIST' | translate }}
+    </a>
+
+    <h1 class="text-3xl md:text-5xl font-display font-black text-slate-900 dark:text-white leading-tight tracking-tight">{{ data.name }}</h1>
+    <p class="mt-3 text-sm font-bold text-slate-500 dark:text-slate-400">
+      {{ 'DRILL.LEVELS.' + data.level.toUpperCase() | translate }}, {{ 'PLAYBOOKS.PLAYS' | translate }}: {{ data.plays.length }}
+    </p>
+    @if (data.description) {
+    <p class="mt-3 text-slate-600 dark:text-slate-300 text-base md:text-lg leading-relaxed max-w-3xl whitespace-pre-line">{{ data.description }}</p>
+    }
+
+    <div class="mt-6 flex flex-wrap gap-3">
+      <button type="button" (click)="exportPdf('sheet')" [disabled]="!canExport()" [title]="'PLAYBOOKS.PDF_SHEET_HINT' | translate"
+        class="px-6 py-3.5 rounded-2xl bg-green-600 hover:bg-green-700 text-white font-bold disabled:opacity-50 transition-colors">
+        {{ (exporting() === 'sheet' ? 'COMMON.LOADING' : 'PLAYBOOKS.PDF_SHEET') | translate }}
+      </button>
+      <button type="button" (click)="exportPdf('full')" [disabled]="!canExport()"
+        class="px-6 py-3.5 rounded-2xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white font-bold disabled:opacity-50 transition-colors">
+        {{ (exporting() === 'full' ? 'COMMON.LOADING' : 'PLAYBOOKS.PDF_FULL') | translate }}
+      </button>
+      @if (canManage(data)) {
+      <a [routerLink]="APP_ROUTES.PLAYBOOK_EDIT(data.id)"
+        class="px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold hover:border-green-500 transition-colors">
+        {{ 'COMMON.EDIT' | translate }}
+      </a>
+      }
+      <a [routerLink]="APP_ROUTES.PLAYBOOK_COPY(data.id)"
+        class="px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold hover:border-green-500 transition-colors">
+        {{ (isBase(data) ? 'PLAYBOOKS.USE_AS_BASE' : 'COMMON.COPY') | translate }}
+      </a>
+    </div>
+    <p class="mt-3 text-sm text-slate-500 dark:text-slate-400">{{ 'PLAYBOOKS.PDF_SHEET' | translate }}: {{ 'PLAYBOOKS.PDF_SHEET_HINT' | translate }}</p>
+
+    @for (section of sections(); track section.group) {
+    <section class="mt-10">
+      <h2 class="flex items-center gap-2.5 text-xl font-black text-slate-900 dark:text-white mb-4">
+        <span class="w-3.5 h-3.5 rounded-full" [style.background]="section.color"></span>{{ section.translationKey | translate }}
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        @for (item of section.plays; track item.playId) {
+        <article class="relative bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col"
+          [class]="item.play ? 'hover:border-green-500/50 hover:shadow-lg transition-all' : ''">
+          @if (item.play; as play) {
+          <img [src]="imageUrl(play)" alt="" loading="lazy" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800">
+          }
+          <div class="p-4 flex gap-3">
+            <span class="min-w-8 h-8 px-1.5 rounded-lg text-white font-black flex items-center justify-center shrink-0"
+              [style.background]="section.color">{{ item.number }}</span>
+            <div class="min-w-0">
+              <h3 class="font-bold text-slate-900 dark:text-white leading-tight pt-1">
+                @if (item.play; as play) {
+                <a [routerLink]="APP_ROUTES.PLAY_DETAIL(play.id)" class="after:absolute after:inset-0">{{ play.name }}</a>
+                } @else {
+                {{ (isCatalogLoaded() ? 'PLAYBOOKS.UNAVAILABLE' : 'COMMON.LOADING') | translate }}
+                }
+              </h3>
+              @if (item.notes) {
+              <p class="mt-2 text-sm text-slate-600 dark:text-slate-300">{{ item.notes }}</p>
+              }
+            </div>
+          </div>
+        </article>
+        }
+      </div>
+    </section>
+    }
+    } @else if (!hasError()) {
+    <div class="min-h-[50vh] flex items-center justify-center" role="status">
+      <div class="w-12 h-12 border-4 border-slate-200 border-t-green-600 rounded-full animate-spin"></div>
+      <span class="sr-only">{{ 'COMMON.LOADING' | translate }}</span>
+    </div>
+    }
+  </div>
+</div>

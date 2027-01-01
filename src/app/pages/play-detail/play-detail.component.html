@@ -134,8 +134,17 @@
             </div>
           }
 
-          <!-- Actions (Future placeholder) -->
-          <!-- <div class="mt-10 flex gap-4"> ... </div> -->
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <button type="button" (click)="addToPlaybook(playData)"
+              class="px-7 py-4 rounded-2xl bg-green-600 hover:bg-green-700 text-white font-bold transition-colors">
+              {{ 'PLAYBOOKS.ADD' | translate }}
+            </button>
+            @if (!previewPlay()) {
+              <a [routerLink]="PLAYBOOK_NEW" class="font-bold text-green-700 dark:text-green-400 hover:underline">
+                {{ 'PLAYBOOKS.BUILDER.TITLE' | translate }}
+              </a>
+            }
+          </div>
 
         </div>
       </div>
