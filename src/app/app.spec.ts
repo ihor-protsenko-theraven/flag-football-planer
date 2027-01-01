@@ -31,7 +31,7 @@ describe('App', () => {
     await fixture.whenStable();
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('nav')).not.toBeNull();
-    expect(compiled.querySelector('a[href="/catalog"]')).not.toBeNull();
+    expect(compiled.querySelector('a[href="/drills"]')).not.toBeNull();
     expect(compiled.querySelector('main router-outlet')).not.toBeNull();
   });
 });

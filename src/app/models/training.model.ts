@@ -1,4 +1,5 @@
 import { Drill, DrillLevel } from './drill.model';
+import { PlanIdentity } from './plan.model';
 
 export interface Training {
   id: string;
@@ -13,38 +14,12 @@ export interface Training {
   totalDuration: number;  // Calculated from Training Builder (sum of drill durations)
 }
 
-/** Ready-made trainings are split by who uses them. */
-export type BaseSet = 'school' | 'starter' | 'advanced';
-
-export const BASE_SETS: { value: BaseSet; translationKey: string; authors: readonly string[] }[] = [
-  {value: 'school', translationKey: 'MY_TRAININGS.SETS.SCHOOL', authors: ['coach_school']},
-  {value: 'starter', translationKey: 'MY_TRAININGS.SETS.STARTER', authors: ['coach_default', 'coach_mid']},
-  {value: 'advanced', translationKey: 'MY_TRAININGS.SETS.ADVANCED', authors: ['coach_pro']},
-];
-
-/**
- * Built-in authors of the base sets that every visitor sees and only admins change.
- * Keep in sync with isBaseAuthor in firestore.rules.
- */
-export const BASE_AUTHORS: readonly string[] = BASE_SETS.flatMap(set => set.authors);
-
-/** Position of the training's set in BASE_SETS, -1 for a coach's own training. */
-export const baseSetIndex = (training: Pick<Training, 'createdBy'>): number =>
-  BASE_SETS.findIndex(set => set.authors.includes(training.createdBy ?? ''));
-
-export const isBaseTraining = (training: Pick<Training, 'createdBy'>): boolean =>
-  BASE_AUTHORS.includes(training.createdBy ?? '');
+export { BASE_AUTHORS, BASE_SETS, baseSetIndex, isBasePlan as isBaseTraining } from './plan.model';
+export type { BaseSet } from './plan.model';
 
 export type TrainingInput = Omit<Training, 'id' | 'createdAt'>;
 
-/**
- * What a new training is saved under. It is fixed before the first attempt, so that repeating a
- * save whose outcome is unknown writes the same document again and never adds a second one.
- */
-export interface TrainingIdentity {
-  id: string;
-  createdAt: string;
-}
+export type TrainingIdentity = PlanIdentity;
 
 export interface TrainingDrill {
   instanceId?: string;  // Unique ID for this drill instance (UI only, not saved to DB)

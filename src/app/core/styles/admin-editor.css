@@ -32,7 +32,7 @@
 
 /* MODERN INPUT */
 .modern-input {
-  @apply w-full px-4 py-2.5 text-sm bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 rounded-xl text-slate-900 dark:text-white transition-all duration-200 outline-none;
+  @apply w-full px-4 py-2.5 text-base md:text-sm bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-800 rounded-xl text-slate-900 dark:text-white transition-all duration-200 outline-none;
   @apply focus:ring-2 focus:ring-green-500/20 focus:border-green-500 focus:bg-white dark:focus:bg-slate-800;
   @apply placeholder:text-slate-400 dark:placeholder:text-slate-500 placeholder:transition-all placeholder:duration-300 focus:placeholder:translate-x-1 focus:placeholder:opacity-70;
   line-height: 1.5;
@@ -55,7 +55,7 @@ select.modern-input {
 }
 
 .add-btn {
-  @apply flex items-center gap-2 px-4 py-2.5 bg-slate-100 dark:bg-slate-800 hover:bg-green-600 hover:text-white text-slate-600 dark:text-slate-400 font-black text-[10px] uppercase tracking-widest rounded-xl transition-all duration-200 active:scale-95 border border-transparent hover:border-green-500 hover:shadow-lg hover:shadow-green-500/20;
+  @apply flex items-center gap-2 px-4 py-2.5 bg-slate-100 dark:bg-slate-800 hover:bg-green-600 hover:text-white text-slate-600 dark:text-slate-400 font-bold text-xs rounded-xl transition-all duration-200 active:scale-95 border border-transparent hover:border-green-500 hover:shadow-lg hover:shadow-green-500/20;
 }
 
 .animate-fade-in {

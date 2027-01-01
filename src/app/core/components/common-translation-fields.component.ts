@@ -11,24 +11,24 @@ import { TranslateModule } from '@ngx-translate/core';
     <div [formGroup]="langGroup" class="space-y-6">
       <!-- Name -->
       <div class="space-y-2">
-        <label class="text-[10px] font-black uppercase tracking-widest text-slate-400 ml-1">
+        <label class="text-xs font-bold text-slate-500 dark:text-slate-400 ml-1">
           {{ 'COMMON.NAME' | translate }}
         </label>
         <input formControlName="name"
                [placeholder]="'EDITOR.COMMON.PLACEHOLDERS.NAME' | translate"
-               class="modern-input h-14 md:h-16 text-lg md:text-2xl font-black placeholder:text-slate-200"
+               class="modern-input h-14 md:h-16 text-lg md:text-2xl font-black placeholder:text-slate-400"
                [class.border-rose-500]="isInvalid('name')">
       </div>
 
       <!-- Description -->
       <div class="space-y-2">
-        <label class="text-[10px] font-black uppercase tracking-widest text-slate-400 ml-1">
+        <label class="text-xs font-bold text-slate-500 dark:text-slate-400 ml-1">
           {{ 'COMMON.DESCRIPTION' | translate }}
         </label>
         <textarea formControlName="description"
                   [placeholder]="'EDITOR.COMMON.PLACEHOLDERS.DESCRIPTION' | translate"
                   rows="4"
-                  class="modern-input py-4 text-sm md:text-base font-medium resize-none"
+                  class="modern-input py-4 text-base font-medium resize-none"
                   [class.border-rose-500]="isInvalid('description')"></textarea>
       </div>
     </div>

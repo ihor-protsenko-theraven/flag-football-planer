@@ -1,0 +1,242 @@
+[
+  {
+    "id": "playbook_school_001",
+    "name": "Перші 8 розіграшів",
+    "description": "Для школи й дітей, які грають уперше. Почніть із трьох бігових, далі додавайте по одному розіграшу за урок. Біг, хітч і слент починаються з простих розстановок, тож дітям легше запам’ятати, де стояти.",
+    "level": "beginner",
+    "createdBy": "coach_school",
+    "createdAt": "2026-12-31T09:00:00.000Z",
+    "plays": [
+      {
+        "playId": "ig-Dg7hfJlEVbC",
+        "group": "run",
+        "notes": "Перший розіграш, який вчить команда. Бігун спершу біжить до бокової, потім угору."
+      },
+      {
+        "playId": "ig-DhMTZOWDEsD",
+        "group": "run",
+        "notes": "Викликайте одразу після свіпу праворуч, поки захист хилиться туди."
+      },
+      {
+        "playId": "ig-Dhg5xMgDbMx",
+        "group": "run",
+        "notes": "Коли захисники розбіглися на краї. Не для снепу з 5 ярдів і ближче."
+      },
+      {
+        "playId": "ig-DhCANRkgiGv",
+        "group": "short_pass",
+        "notes": "Перший пас для початківців: ресивер стоїть на місці й показує руки."
+      },
+      {
+        "playId": "ig-DhO4FoODLPO",
+        "group": "short_pass",
+        "notes": "Те саме місце для Z, що й у хітчі, але тепер він біжить у центр."
+      },
+      {
+        "playId": "ig-DcrqTmrq3xl-2",
+        "group": "short_pass",
+        "notes": "QB до снепу обирає один бік і дивиться лише туди."
+      },
+      {
+        "playId": "ig-DEqWCWztVMr",
+        "group": "deep_pass",
+        "notes": "Коли захист підійшов близько. Якщо глибоко закрито, віддайте короткий хук."
+      },
+      {
+        "playId": "ig-DdZnJMds3zX",
+        "group": "red_zone",
+        "notes": "За два ярди до залікової. Пас летить ще до повороту ресивера."
+      }
+    ]
+  },
+  {
+    "id": "playbook_start_001",
+    "name": "Стартовий плейбук: 12 розіграшів",
+    "description": "Для команд першого й другого сезону. На одному тренуванні розбирайте не більше двох-трьох нових розіграшів, а перед грою пройдіть усі дванадцять без захисту.",
+    "level": "beginner",
+    "createdBy": "coach_default",
+    "createdAt": "2026-12-31T09:00:00.000Z",
+    "plays": [
+      {
+        "playId": "qxNVwcditV7QmQOlggKa",
+        "group": "run",
+        "notes": "Основний біг на край. Добре починати ним серію."
+      },
+      {
+        "playId": "ig-Dhg5xMgDbMx",
+        "group": "run",
+        "notes": "Коли захист розтягнувся на краї після Jet Sweep."
+      },
+      {
+        "playId": "ig-DZT8IHFObwg",
+        "group": "run",
+        "notes": "Для дощу й мокрого м’яча: короткий пітч замість довгого пасу."
+      },
+      {
+        "playId": "ig-DhO4FoODLPO",
+        "group": "short_pass",
+        "notes": "Потрібно 3–5 ярдів, а захисник стоїть зовні від Z."
+      },
+      {
+        "playId": "o65UgOXtA1haaS2ArLfI",
+        "group": "short_pass",
+        "notes": "Читайте одного захисника: пішов у флет, кидайте слент, і навпаки."
+      },
+      {
+        "playId": "ig-DFOdoOgtNTo",
+        "group": "short_pass",
+        "notes": "Проти персонального захисту. X і Y розминаються на різній глибині; зупинятися на шляху захисника не можна."
+      },
+      {
+        "playId": "ig-DGYVCg5Nexm",
+        "group": "short_pass",
+        "notes": "Коли захист скупчився праворуч: Y і C розбігаються в різні боки."
+      },
+      {
+        "playId": "ig-DFGrA3dt8PY",
+        "group": "deep_pass",
+        "notes": "Третя або четверта спроба, потрібно близько 7 ярдів."
+      },
+      {
+        "playId": "ig-DYxfsOfK1v8",
+        "group": "deep_pass",
+        "notes": "Один сейфті глибоко. Якщо обидва глибокі закриті, центр вільний праворуч."
+      },
+      {
+        "playId": "ig-DekWCn2MoLb",
+        "group": "deep_pass",
+        "notes": "Один сейфті й сильний QB: сейфті не встигне за обома."
+      },
+      {
+        "playId": "ig-DFtH0h2ROKl",
+        "group": "red_zone",
+        "notes": "За 5 ярдів до залікової. Четверо розбігаються в чотири боки."
+      },
+      {
+        "playId": "ig-DdZnJMds3zX",
+        "group": "red_zone",
+        "notes": "За два ярди до залікової. Пас летить ще до повороту ресивера."
+      }
+    ]
+  },
+  {
+    "id": "playbook_pro_001",
+    "name": "Просунутий плейбук: 16 розіграшів і 6 захистів",
+    "description": "Для команд, які вже читають захист. У нотатках написано, проти чого викликати кожен розіграш. Шістнадцять розіграшів нападу вміщаються на один аркуш шпаргалки, шість схем захисту друкуються на другому.",
+    "level": "advanced",
+    "createdBy": "coach_pro",
+    "createdAt": "2026-12-31T09:00:00.000Z",
+    "plays": [
+      {
+        "playId": "qxNVwcditV7QmQOlggKa",
+        "group": "run",
+        "notes": "Покажіть його 2–3 рази на початку гри: на ньому тримається Jet Counter."
+      },
+      {
+        "playId": "ig-DgXrU29xequ-5",
+        "group": "run",
+        "notes": "Коли захист уже біжить за джет-моушном."
+      },
+      {
+        "playId": "Ifiz5n6ZQt5LIbsn8GIa",
+        "group": "run",
+        "notes": "Коли рашер іде без оглядки: QB читає його й обирає біг або пас."
+      },
+      {
+        "playId": "ig-DgiNYDIBdt_",
+        "group": "short_pass",
+        "notes": "Проти персонального захисту. Якщо за моушном ніхто не побіг, це зона: беріть інший розіграш."
+      },
+      {
+        "playId": "ig-DgXrU29xequ-6",
+        "group": "short_pass",
+        "notes": "Проти бліцу: Z виходить із затримкою на місце, яке звільнив бліцер."
+      },
+      {
+        "playId": "ig-Dg0diP0Ic4q",
+        "group": "short_pass",
+        "notes": "Проти Cover 2: обидва сейфті йдуть за корнерами, центр порожній."
+      },
+      {
+        "playId": "ig-DfDYrPYMdk4",
+        "group": "short_pass",
+        "notes": "Проти персонального захисту, коли X швидший за свого захисника."
+      },
+      {
+        "playId": "ig-DhV5_CehfjR",
+        "group": "deep_pass",
+        "notes": "Проти Cover 3: двоє на одного захисника флету."
+      },
+      {
+        "playId": "ig-DhTVSnluKdP",
+        "group": "deep_pass",
+        "notes": "Проти Cover 2. Читайте правого сейфті."
+      },
+      {
+        "playId": "ig-DhYfJLYhUah",
+        "group": "deep_pass",
+        "notes": "Той самий старт, що й у попереднього розіграшу, але для Cover 3."
+      },
+      {
+        "playId": "ig-DgvLIWnROx_",
+        "group": "deep_pass",
+        "notes": "Після кількох коротких хітчів, коли захист почав вистрибувати вперед."
+      },
+      {
+        "playId": "ig-DhOLzaduN9R",
+        "group": "trick",
+        "notes": "Раз або двічі за гру. X має впевнено кидати, відпрацюйте передачу окремо."
+      },
+      {
+        "playId": "ig-Dg-uCuQIbpl",
+        "group": "trick",
+        "notes": "Проти швидкого рашера: другий QB отримує більше часу."
+      },
+      {
+        "playId": "ig-DdEjGarsjEb",
+        "group": "red_zone",
+        "notes": "За 5 ярдів проти двох бліцерів: м’яч іде швидко."
+      },
+      {
+        "playId": "ig-DhgNO2TJWJ8",
+        "group": "red_zone",
+        "notes": "Найнадійніший у заліковій, але QB має вивчити всі чотири читання."
+      },
+      {
+        "playId": "ig-DhD4mzNRmzf",
+        "group": "red_zone",
+        "notes": "Коли захисники тримають коротку зону: X виходить у них за спиною вздовж задньої лінії."
+      },
+      {
+        "playId": "def-cover-0-man",
+        "group": "defense",
+        "notes": "Коротка третя або четверта спроба. Не проти швидшої команди."
+      },
+      {
+        "playId": "def-bracket",
+        "group": "defense",
+        "notes": "Коли один ресивер ловить більшість їхніх пасів."
+      },
+      {
+        "playId": "def-show-2-play-1",
+        "group": "defense",
+        "notes": "Після 2–3 чесних Cover 2, коли QB уже вірить картині."
+      },
+      {
+        "playId": "def-one-rush-one-drop",
+        "group": "defense",
+        "notes": "Проти QB, який швидко кидає, щойно бачить двох рашерів."
+      },
+      {
+        "playId": "def-goal-line-four",
+        "group": "defense",
+        "notes": "Суперник за 5 ярдів до залікової й мусить пасувати."
+      },
+      {
+        "playId": "def-last-play-four-deep",
+        "group": "defense",
+        "notes": "Останній розіграш гри або тайму, коли ви попереду."
+      }
+    ]
+  }
+]

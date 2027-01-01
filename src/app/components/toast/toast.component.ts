@@ -6,10 +6,10 @@ import {Toast, ToastService} from '../../services/toast.service';
   standalone: true,
   imports: [],
   template: `
-    <div class="fixed bottom-28 right-4 z-50 space-y-2">
+    <div class="fixed top-20 left-4 right-4 lg:top-auto lg:left-auto lg:bottom-28 z-50 space-y-2">
       @for (toast of toastService.toasts(); track toast.id) {
         <div
-          class="flex items-center gap-3 px-4 py-3 rounded-lg shadow-lg border backdrop-blur-sm transition-all duration-300 ease-in-out transform animate-slide-in-right max-w-sm"
+          class="flex items-center gap-3 px-4 py-3 rounded-lg shadow-lg border backdrop-blur-sm transition-all duration-300 ease-in-out transform animate-slide-in-right max-w-sm ml-auto"
           [class]="getToastClasses(toast.type)"
         >
           <!-- Icon -->

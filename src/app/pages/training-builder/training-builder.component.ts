@@ -107,6 +107,10 @@ export class TrainingBuilderComponent implements OnInit {
   readonly categories = DRILL_CATEGORIES;
   readonly levels = DRILL_LEVELS;
 
+  /** Phones show either the list of drills or the plan; wide screens show both. */
+  readonly phonePanes = ['drills', 'plan'] as const;
+  readonly phonePane = signal<'drills' | 'plan'>(this.mode === 'new' ? 'drills' : 'plan');
+
   searchQuery = signal<string>('');
   selectedCategory = signal<DrillCategory | undefined>(undefined);
   selectedLevel = signal<DrillLevel | undefined>(undefined);
@@ -160,16 +164,8 @@ export class TrainingBuilderComponent implements OnInit {
     this.loadSource();
   }
 
-  onFilterChange(): void {
-    // Computed signal handles updates automatically
-  }
-
   addDrillToTraining(drill: Drill): void {
-    const wasAdded = this.trainingBuilder.addDrill(drill);
-
-    if (wasAdded) {
-      this.toastService.success(this.translate.instant('DRILL_DETAIL.DRILL_ADDED'));
-    } else {
+    if (!this.trainingBuilder.addDrill(drill)) {
       this.toastService.error(this.translate.instant('DRILL_DETAIL.DRILL_ALREADY_EXISTS'));
     }
   }
@@ -189,6 +185,10 @@ export class TrainingBuilderComponent implements OnInit {
 
   removeDrill(index: number): void {
     this.trainingBuilder.removeDrill(index);
+  }
+
+  moveDrill(index: number, step: 1 | -1): void {
+    this.trainingBuilder.reorderDrills(index, index + step);
   }
 
   clearAllDrills(): void {
@@ -229,6 +229,7 @@ export class TrainingBuilderComponent implements OnInit {
     if (this.isSaving()) return;
     if (!this.canSave()) {
       this.toastService.error(this.translate.instant('TRAINING_BUILDER.SAVE_ERROR'));
+      this.phonePane.set('plan');  // The name and the list of drills are there
       return;
     }
 

@@ -247,4 +247,30 @@ describe('TrainingBuilderComponent', () => {
       expect(navigate).toHaveBeenCalledWith(['/trainings']);
     });
   });
+
+  it('opens the drill list first for a new training and the plan for an existing one', () => {
+    setup();
+    expect(component.phonePane()).toBe('drills');
+    TestBed.resetTestingModule();
+    setup('edit');
+    expect(component.phonePane()).toBe('plan');
+  });
+
+  it('shows the plan when the name is missing on save', () => {
+    setup();
+    component.saveTraining();
+    expect(error).toHaveBeenCalledOnce();
+    expect(create).not.toHaveBeenCalled();
+    expect(component.phonePane()).toBe('plan');
+  });
+
+  it('moves a drill with the arrow buttons', () => {
+    setup();
+    component.addDrillToTraining(drills[0]);
+    component.addDrillToTraining({ ...drills[0], id: 'other', name: 'Other drill' });
+    component.moveDrill(1, -1);
+    expect(component.trainingDrills().map(item => item.drillId)).toEqual(['other', 'known']);
+    component.moveDrill(0, -1);
+    expect(component.trainingDrills().map(item => item.drillId)).toEqual(['other', 'known']);
+  });
 });
