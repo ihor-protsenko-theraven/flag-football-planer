@@ -87,6 +87,10 @@ A playbook exports as a full PDF (diagram and text of every play) or as a cheat 
 
 Unsaved builder changes are kept in the browser's `localStorage` and survive a refresh; a new training, each edited training and each copy have separate drafts. Drafts belong to the signed-in account; drills picked by a guest join the draft of the account they sign in to. A new training keeps its document ID and creation date across save attempts, so a retry never creates a duplicate. A save not confirmed by the server within 15 seconds is reported as an error.
 
+## Claude Code skills
+
+`.claude/skills` holds the working rules of this project, loaded by Claude Code when they fit the task or by name: `/app-architecture`, `/design-system`, `/deslop` and `/self-review`. `node .claude/skills/self-review/check.mjs` compares the current change with `origin/develop` and also runs without Claude.
+
 ## Hosting
 
 `firebase.json` configures Firebase Hosting with an SPA rewrite. Every push to `main`, including a merged pull request, runs the tests and the build in GitHub Actions and then publishes that build to https://flag-football-planner.web.app (`.github/workflows/ci.yml`). If a test or the build fails, nothing is published. Firestore rules are not part of it: release them by hand with `firebase deploy --only firestore:rules`, before merging code that depends on them.
