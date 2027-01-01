@@ -2,7 +2,7 @@ import { takeUntilDestroyed, toObservable, toSignal } from '@angular/core/rxjs-i
 import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import {ChangeDetectionStrategy, Component, computed, DestroyRef, inject, OnInit, signal} from '@angular/core';
 import {FormsModule} from '@angular/forms';
-import {ActivatedRoute, RouterModule} from '@angular/router';
+import {ActivatedRoute, Params, RouterModule} from '@angular/router';
 import {BehaviorSubject, catchError, combineLatest, filter, map, of, switchMap} from 'rxjs';
 import {TranslateModule, TranslateService} from '@ngx-translate/core';
 import {SafeHtml} from '@angular/platform-browser';
@@ -11,7 +11,7 @@ import {TrainingService} from '../../services/training/training.service';
 import {ConfirmationService} from '../../services/confirmation.service';
 import {DrillUiService} from '../../services/drill/drill-ui.service';
 import {SkeletonCardComponent} from '../../components/skeleton-card/skeleton-card.component';
-import {isBaseTraining, Training} from '../../models/training.model';
+import {BASE_SETS, baseSetIndex, BaseSet, isBaseTraining, Training} from '../../models/training.model';
 import {DRILL_LEVELS, DrillLevel} from '../../models/drill.model';
 import {ToastService} from '../../services/toast.service';
 import {APP_ROUTES} from '../../core/constants/routes';
@@ -42,9 +42,12 @@ export class MyTrainingsComponent implements OnInit {
   private readonly drillUi = inject(DrillUiService);
   private readonly toastService = inject(ToastService);
 
-  private readonly requestedTab = toSignal(
-    inject(ActivatedRoute).queryParamMap.pipe(map(params => params.get('tab')))
-  );
+  private readonly queryParams = toSignal(inject(ActivatedRoute).queryParamMap);
+  private readonly requestedTab = computed(() => this.queryParams()?.get('tab'));
+  readonly baseSets = BASE_SETS;
+  /** Chosen base set; undefined shows all of them. */
+  readonly baseSet = computed<BaseSet | undefined>(() =>
+    BASE_SETS.find(set => set.value === this.queryParams()?.get('set'))?.value);
   readonly isGuest = computed(() => !this.trainingService.viewer()?.uid);
   /** Undefined until the session is known. Guests have only the starter set. */
   readonly tab = computed<'mine' | 'base' | undefined>(() => {
@@ -69,6 +72,12 @@ export class MyTrainingsComponent implements OnInit {
 
   filteredTrainings = computed(() => {
     let list = this.trainings();
+    if (this.tab() === 'base') {
+      // The sort is stable, so trainings keep their order inside a set.
+      list = [...list].sort((a, b) => baseSetIndex(a) - baseSetIndex(b));
+      const set = this.baseSet();
+      if (set) list = list.filter(t => BASE_SETS[baseSetIndex(t)]?.value === set);
+    }
     const query = this.searchQuery().toLowerCase().trim();
     const level = this.selectedLevel();
 
@@ -104,6 +113,11 @@ export class MyTrainingsComponent implements OnInit {
       this.isLoading.set(false);
     });
   }
+
+  setLink(set?: BaseSet): Params { return set ? { tab: 'base', set } : { tab: 'base' }; }
+
+  /** Which base set the card belongs to, for its caption. */
+  setLabel(training: Training): string | undefined { return BASE_SETS[baseSetIndex(training)]?.translationKey; }
 
   canManage(training: Training): boolean { return this.trainingService.canManage(training); }
 

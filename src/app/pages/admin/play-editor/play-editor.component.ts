@@ -11,6 +11,7 @@ import { TranslateModule } from '@ngx-translate/core';
 import { RouterLink } from '@angular/router';
 
 import { PlaysService } from '../../../services/plays/plays.service';
+import { DrillService } from '../../../services/drill/drill.service';
 import { PlaysUiService } from '../../../services/plays/plays-ui.service';
 import {
   FirestorePlays,
@@ -47,6 +48,9 @@ import { PreviewModalComponent } from '../preview/preview-modal.component';
 export class PlayEditorComponent extends BaseEditorComponent<FirestorePlays> {
   private readonly playsService = inject(PlaysService);
   private readonly playsUi = inject(PlaysUiService);
+  private readonly drillService = inject(DrillService);
+
+  readonly drillOptions = computed(() => [...this.drillService.drills()].sort((a, b) => a.name.localeCompare(b.name)));
 
   readonly categories = PLAYS_CATEGORIES;
   readonly complexities = PLAYS_COMPLEXITIES;
@@ -93,6 +97,7 @@ export class PlayEditorComponent extends BaseEditorComponent<FirestorePlays> {
       complexity: ['basic', Validators.required],
       personnel: ['', Validators.required],
       formation: ['', Validators.required],
+      relatedDrillIds: this.fb.nonNullable.control<string[]>([]),
       imageUrl: [''],
       videoUrl: [''],
       translations: this.fb.group({
@@ -122,6 +127,7 @@ export class PlayEditorComponent extends BaseEditorComponent<FirestorePlays> {
       complexity: play.complexity,
       personnel: play.personnel,
       formation: play.formation,
+      relatedDrillIds: play.relatedDrillIds ?? [],
       imageUrl: play.imageUrl || '',
       videoUrl: play.videoUrl || '',
       translations: {
@@ -168,6 +174,29 @@ export class PlayEditorComponent extends BaseEditorComponent<FirestorePlays> {
 
   removeItem(array: FormArray, index: number) {
     array.removeAt(index);
+    this.editorForm.markAsDirty();
+  }
+
+  get relatedDrillIds(): string[] {
+    return this.editorForm.get('relatedDrillIds')!.value;
+  }
+
+  drillName(id: string): string {
+    return this.drillOptions().find(drill => drill.id === id)?.name ?? id;
+  }
+
+  addRelatedDrill(select: HTMLSelectElement): void {
+    const id = select.value;
+    select.value = '';
+    if (id && !this.relatedDrillIds.includes(id)) this.setRelatedDrills([...this.relatedDrillIds, id]);
+  }
+
+  removeRelatedDrill(id: string): void {
+    this.setRelatedDrills(this.relatedDrillIds.filter(other => other !== id));
+  }
+
+  private setRelatedDrills(ids: string[]): void {
+    this.editorForm.get('relatedDrillIds')!.setValue(ids);
     this.editorForm.markAsDirty();
   }
 

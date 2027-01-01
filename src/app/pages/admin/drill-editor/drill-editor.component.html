@@ -285,6 +285,24 @@
               </div>
             </div>
 
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 mt-6">
+              @for (field of audienceFields; track field.control) {
+              <div class="space-y-2" role="group" [attr.aria-label]="field.label | translate">
+                <span class="text-[10px] font-black uppercase tracking-widest text-slate-400 ml-1">{{ field.label | translate }}</span>
+                <div class="flex flex-wrap gap-2">
+                  @for (option of field.options; track option.value) {
+                  <button type="button" (click)="toggleChoice(field, option.value)"
+                    [attr.aria-pressed]="isChosen(field.control, option.value)"
+                    class="px-3 py-2 rounded-xl text-xs font-bold border transition-colors"
+                    [class]="isChosen(field.control, option.value) ? 'bg-green-600 border-green-600 text-white' : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'">
+                    {{ option.key | translate: option.params }}
+                  </button>
+                  }
+                </div>
+              </div>
+              }
+            </div>
+
           </div>
 
           <!-- Translations -->

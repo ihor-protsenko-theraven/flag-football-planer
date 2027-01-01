@@ -1,0 +1,1168 @@
+[
+  {
+    "id": "5iyN0h6lnjklQa2DNXYa",
+    "name": "Stack Go",
+    "relatedDrillIds": [
+      "drill_116",
+      "ig-Dg-Q3bOoMRx",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "6josVAvVWgN12z8m5ms2",
+    "name": "Cover 1 Man",
+    "relatedDrillIds": [
+      "drill_006",
+      "drill_031",
+      "drill_117"
+    ]
+  },
+  {
+    "id": "Ifiz5n6ZQt5LIbsn8GIa",
+    "name": "RPO Zone Read",
+    "relatedDrillIds": [
+      "drill_053",
+      "drill_029",
+      "drill_019"
+    ]
+  },
+  {
+    "id": "IhNKhaGH1ulxEVTr5jYF",
+    "name": "Corner Blitz",
+    "relatedDrillIds": [
+      "drill_013",
+      "ig-DhF6_EQtLbX",
+      "drill_118"
+    ]
+  },
+  {
+    "id": "S6yQh0w7ibPXVtQQsHVz",
+    "name": "Double Reverse Pass",
+    "relatedDrillIds": [
+      "drill_065",
+      "drill_069",
+      "drill_096"
+    ]
+  },
+  {
+    "id": "U2Rt17omUKGB1pCaaNfv",
+    "name": "Flea Flicker",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_029",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "Ykbz5IjjMievyy6tr12j",
+    "name": "Tampa 2 Zone",
+    "relatedDrillIds": [
+      "drill_076",
+      "drill_030",
+      "drill_080"
+    ]
+  },
+  {
+    "id": "bunch-1",
+    "name": "Bunch Deep Threat",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_045",
+      "drill_115"
+    ]
+  },
+  {
+    "id": "ew978zTTmbCeliN3baXl",
+    "name": "Trips Flood",
+    "relatedDrillIds": [
+      "drill_094",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DD9HCmrNO8k",
+    "name": "Ukraine: Double Cross with Corners",
+    "relatedDrillIds": [
+      "drill_098",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DE-sv7qRpYB",
+    "name": "Kuwait: Trips Switch",
+    "relatedDrillIds": [
+      "ig-Dg-Q3bOoMRx",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DE0ahvvRtIV",
+    "name": "Ukraine: Goal Line Corner",
+    "relatedDrillIds": [
+      "drill_111",
+      "drill_037",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DE3C2icRf6y",
+    "name": "Austria: Double Whip Crosser",
+    "relatedDrillIds": [
+      "drill_057",
+      "ig-Dg-Q3bOoMRx",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DEH3BGHtYrK",
+    "name": "Serbia: Left Side Cross",
+    "relatedDrillIds": [
+      "drill_115",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DES9OS2RDBt",
+    "name": "Japan: Motion Go",
+    "relatedDrillIds": [
+      "drill_114",
+      "drill_115",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DES_LxERGUt",
+    "name": "Ukraine: Bunch Wheel",
+    "relatedDrillIds": [
+      "drill_088",
+      "drill_116",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DEUcEs9t49U",
+    "name": "Mexico: Return Motion Rollout",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_114",
+      "drill_043"
+    ]
+  },
+  {
+    "id": "ig-DEUdvb1NDRb",
+    "name": "Canada: Deep Crosser from Twins",
+    "relatedDrillIds": [
+      "drill_011",
+      "drill_045",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DEVxrHVtssy",
+    "name": "Ukraine: Center Loop",
+    "relatedDrillIds": [
+      "drill_115",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DEXOc3vtrys",
+    "name": "Canada: Deep Cross with Center Release",
+    "relatedDrillIds": [
+      "drill_094",
+      "drill_115",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DEavw7Cx7V3",
+    "name": "Mexico: Backfield Motion and Rollout",
+    "relatedDrillIds": [
+      "drill_114",
+      "drill_043",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DEdbGVLtW4y",
+    "name": "U15: Zone 1-3",
+    "relatedDrillIds": [
+      "drill_002",
+      "drill_030",
+      "ig-DhF6_EQtLbX"
+    ]
+  },
+  {
+    "id": "ig-DEhjtwJNTuQ",
+    "name": "Spain: Bunch Split",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_111",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DEkoXRdtMj0",
+    "name": "Mexico: Double Motion Right",
+    "relatedDrillIds": [
+      "drill_114",
+      "drill_011",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DEnxY70t-RN",
+    "name": "Poland: Dig Sit with Out",
+    "relatedDrillIds": [
+      "drill_111",
+      "drill_097",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DEqSY79tAm3",
+    "name": "Japan: QB Wheel",
+    "relatedDrillIds": [
+      "drill_088",
+      "drill_111",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DEqWCWztVMr",
+    "name": "Vinnytsia Wolves: Twin Posts and Hooks",
+    "relatedDrillIds": [
+      "drill_097",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DEvqmGBNlHA",
+    "name": "Mexico: Quick Post and Flat",
+    "relatedDrillIds": [
+      "drill_045",
+      "drill_001",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DFGrA3dt8PY",
+    "name": "Spain: Double Out with Post",
+    "relatedDrillIds": [
+      "drill_045",
+      "drill_037",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DFOdoOgtNTo",
+    "name": "Finland: Mesh",
+    "relatedDrillIds": [
+      "drill_098",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DFYu3jANTyq",
+    "name": "Germany: Split Backfield Swing",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_055",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DF_Q5OrNise",
+    "name": "Spain: Bunch Scissors",
+    "relatedDrillIds": [
+      "drill_081",
+      "drill_116",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DFi_xReNmQ2",
+    "name": "Australia: Slant and Drag Cross",
+    "relatedDrillIds": [
+      "drill_011",
+      "drill_001",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DFtH0h2ROKl",
+    "name": "USA: Bunch Split",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_111",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DGMJCpCtiQG",
+    "name": "Sweden: Double Corner, Center Whip",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_111",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DGYVCg5Nexm",
+    "name": "Italy: Trips Cross",
+    "relatedDrillIds": [
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DGwCS7DNUce",
+    "name": "Mexico: QB Step-Up Options",
+    "relatedDrillIds": [
+      "ig-Dg-Q3bOoMRx",
+      "drill_115",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DM5CmJuMRba",
+    "name": "Vinnytsia Wolves: Goal Line Orbit Wheel",
+    "relatedDrillIds": [
+      "drill_088",
+      "drill_111",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DM5Jlq7MZn2",
+    "name": "Zdolbuniv Eagles: Direct Snap Wheel",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_088",
+      "drill_043"
+    ]
+  },
+  {
+    "id": "ig-DMUiGoFsAjI",
+    "name": "Vinnytsia Wolves: Delayed Release Rollout",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_043",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DMUlZOUspf7",
+    "name": "Mexico: Cover 2 Blitz",
+    "relatedDrillIds": [
+      "drill_076",
+      "ig-DhF6_EQtLbX"
+    ]
+  },
+  {
+    "id": "ig-DMVGM2wM266",
+    "name": "Israel: Toss Back and Loop",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_037",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DMVKVjKMkVM",
+    "name": "Spain: Double Corner Whip",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_016",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DMXgo2ismKf",
+    "name": "Roosters: Hitch and Go",
+    "relatedDrillIds": [
+      "drill_072",
+      "drill_011",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DMaP6JRMoEy",
+    "name": "Button Hookers: Direct Snap Twin Posts",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_097",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DMadjcVMlmQ",
+    "name": "Canada: Trips Motion Post",
+    "relatedDrillIds": [
+      "drill_114",
+      "drill_045",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DMpeioAs1sL",
+    "name": "Celtic Tigers: Triple Toss",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_088",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DNCxW9Us01z",
+    "name": "Domžale Tigers: Bunch Double Fakes",
+    "relatedDrillIds": [
+      "drill_116",
+      "ig-Dg-Q3bOoMRx",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DNT-6P0sN7I",
+    "name": "Walldorf Wanderers: Center Post-Corner",
+    "relatedDrillIds": [
+      "drill_057",
+      "ig-Dg-Q3bOoMRx",
+      "drill_115"
+    ]
+  },
+  {
+    "id": "ig-DNp2xYPs2Vp",
+    "name": "Great Britain: Motion Wheel",
+    "relatedDrillIds": [
+      "drill_088",
+      "drill_116",
+      "drill_114"
+    ]
+  },
+  {
+    "id": "ig-DNq4lNxMx9b",
+    "name": "Mexico: Throwback to Y",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_116",
+      "drill_043"
+    ]
+  },
+  {
+    "id": "ig-DOlB-6_jGpp",
+    "name": "Mexico: Direct Snap to X",
+    "relatedDrillIds": [
+      "drill_069",
+      "ig-Dg-Q3bOoMRx",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DOqPUVTDPC5",
+    "name": "Panama: Deep Post with Dig",
+    "relatedDrillIds": [
+      "drill_045",
+      "ig-Dgz4aiDozQL"
+    ]
+  },
+  {
+    "id": "ig-DQjD-0xjJ3L",
+    "name": "Brazil: Trips Out-and-Up",
+    "relatedDrillIds": [
+      "ig-Dg-Q3bOoMRx",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DTDiMa4DPZQ",
+    "name": "Italy: Cover 3 Double Rush",
+    "relatedDrillIds": [
+      "drill_113",
+      "drill_117"
+    ]
+  },
+  {
+    "id": "ig-DWmB6WADH27",
+    "name": "Panama: Double Toss Wheel",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_088",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DY19DeCDSnw",
+    "name": "Red Zone Monster",
+    "relatedDrillIds": [
+      "drill_114",
+      "drill_111",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DYvT0kAFRRg",
+    "name": "Red Zone: Motion and Leak",
+    "relatedDrillIds": [
+      "drill_114",
+      "drill_111",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DYxfsOfK1v8",
+    "name": "Trips Left vs Cover 1",
+    "relatedDrillIds": [
+      "drill_115",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DZ1BzpaqdrP",
+    "name": "Double Hook and Go vs Cover 1",
+    "relatedDrillIds": [
+      "drill_072",
+      "drill_097",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DZT8IHFObwg",
+    "name": "Motion Pitch",
+    "relatedDrillIds": [
+      "drill_029",
+      "drill_114"
+    ]
+  },
+  {
+    "id": "ig-DZljGfvqfQ6",
+    "name": "Motion Flood with Whip",
+    "relatedDrillIds": [
+      "drill_094",
+      "drill_114",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DaHCMi8qBtn",
+    "name": "USA: Inside Switch",
+    "relatedDrillIds": [
+      "drill_045",
+      "drill_037",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DcrqTmrq3xl-2",
+    "name": "Slant Outs",
+    "relatedDrillIds": [
+      "drill_037",
+      "drill_001"
+    ]
+  },
+  {
+    "id": "ig-DdCkgCSMnJ3",
+    "name": "Triple Stack",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DdEjGarsjEb",
+    "name": "Canada: Snag",
+    "relatedDrillIds": [
+      "drill_037",
+      "ig-Dgz4aiDozQL"
+    ]
+  },
+  {
+    "id": "ig-DdH-zUfssZw",
+    "name": "Deep Hook and Corner",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_097",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DdJ_54PMUu5",
+    "name": "Israel: Center Wheel",
+    "relatedDrillIds": [
+      "drill_088",
+      "drill_115",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DdZnJMds3zX",
+    "name": "Out to the Front Pylon",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_111",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-De18AJvxqHu",
+    "name": "Option Corner",
+    "relatedDrillIds": [
+      "drill_096",
+      "drill_065"
+    ]
+  },
+  {
+    "id": "ig-De2f6JPMCMU",
+    "name": "Israel: Backfield Option",
+    "relatedDrillIds": [
+      "drill_016",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-De4NwKhMhkc",
+    "name": "Center Out behind the Clear",
+    "relatedDrillIds": [
+      "drill_115",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-De5D90asRTP",
+    "name": "Tip Back in the End Zone",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_097",
+      "drill_111"
+    ]
+  },
+  {
+    "id": "ig-DeDFyrXKiAc-4",
+    "name": "Canada U15: Trips Deep Bend",
+    "relatedDrillIds": [
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DeInvOKKOK1-1",
+    "name": "Canada U15: Trips Wheel",
+    "relatedDrillIds": [
+      "drill_088",
+      "drill_037",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DeInvOKKOK1-2",
+    "name": "Canada U15: Bunch Cross",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DeInvOKKOK1-3",
+    "name": "Canada U15: Whip and Post",
+    "relatedDrillIds": [
+      "drill_111",
+      "ig-Dg-Q3bOoMRx",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DeLOQ6kqlB3-2",
+    "name": "Mexico U15: Backfield Swing",
+    "relatedDrillIds": [
+      "drill_055",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DeNnBzIKXOp-5",
+    "name": "Canada U15: Motion and Return Rollout",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_114",
+      "drill_043"
+    ]
+  },
+  {
+    "id": "ig-DekWCn2MoLb",
+    "name": "Two on the Safety",
+    "relatedDrillIds": [
+      "drill_097",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DfDYrPYMdk4",
+    "name": "Three Verts, X Option",
+    "relatedDrillIds": [
+      "drill_016",
+      "drill_097",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DfICnx4sLi4",
+    "name": "Two-Level Flood",
+    "relatedDrillIds": [
+      "drill_094",
+      "drill_115",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DfKb99GMivm",
+    "name": "USA: Corner Attack 3 on 3",
+    "relatedDrillIds": [
+      "drill_011",
+      "drill_037",
+      "drill_043"
+    ]
+  },
+  {
+    "id": "ig-DfdCoUWMhsq",
+    "name": "Four Quarterbacks",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DfsPjOeKvJd-2",
+    "name": "High-Low Whip",
+    "relatedDrillIds": [
+      "drill_094",
+      "ig-Dg-Q3bOoMRx",
+      "drill_115"
+    ]
+  },
+  {
+    "id": "ig-DfuD34Ms2ex",
+    "name": "France: Short Three",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_111",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-Dg-uCuQIbpl",
+    "name": "Two Quarterbacks",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-Dg0diP0Ic4q",
+    "name": "Levels vs Cover 2",
+    "relatedDrillIds": [
+      "drill_094",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-Dg0n1QFK3c1",
+    "name": "China: Center Bunch Twist",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_111",
+      "drill_115"
+    ]
+  },
+  {
+    "id": "ig-Dg1EwmANsU8",
+    "name": "Fake Double QB",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_116",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-Dg3EkOCIGHb",
+    "name": "Red Zone: Under the Safeties",
+    "relatedDrillIds": [
+      "drill_111",
+      "drill_097",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-Dg5kLwLIOvY",
+    "name": "Red Zone: Sell Right, Break Left",
+    "relatedDrillIds": [
+      "drill_111",
+      "ig-Dg-Q3bOoMRx",
+      "drill_115"
+    ]
+  },
+  {
+    "id": "ig-Dg7hfJlEVbC",
+    "name": "First Play: Sweep Right",
+    "relatedDrillIds": [
+      "drill_029",
+      "drill_108",
+      "ig-DhRc7DYErG8"
+    ]
+  },
+  {
+    "id": "ig-Dg8DOufI7o8",
+    "name": "Bunch: Hitch and Go",
+    "relatedDrillIds": [
+      "drill_072",
+      "drill_116",
+      "drill_111"
+    ]
+  },
+  {
+    "id": "ig-DgGdaOvtv1i",
+    "name": "Mexico: Double QB High-Low",
+    "relatedDrillIds": [
+      "drill_094",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DgLrmdLtRs1",
+    "name": "Spain: QB Spin",
+    "relatedDrillIds": [
+      "drill_043",
+      "drill_111",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DgON_laNl8f",
+    "name": "Spain: Slant and Go",
+    "relatedDrillIds": [
+      "ig-Dg-Q3bOoMRx",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DgR-KW3tdGU",
+    "name": "Deep Cross under the Out",
+    "relatedDrillIds": [
+      "drill_115",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DgXrU29xequ-5",
+    "name": "Jet Counter",
+    "relatedDrillIds": [
+      "drill_059",
+      "drill_029",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DgXrU29xequ-6",
+    "name": "Delay Slant",
+    "relatedDrillIds": [
+      "drill_001",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DgiNYDIBdt_",
+    "name": "Japan: Motion to the Flat",
+    "relatedDrillIds": [
+      "drill_114",
+      "drill_115",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-Dgn0mIniOUB",
+    "name": "Reverse Pitch Up the Middle",
+    "relatedDrillIds": [
+      "drill_065",
+      "drill_029"
+    ]
+  },
+  {
+    "id": "ig-DgvLIWnROx_",
+    "name": "USA: Hitch and Go",
+    "relatedDrillIds": [
+      "drill_072",
+      "ig-Dg-Q3bOoMRx",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DgyX5_4tEyv",
+    "name": "Fake Reverse Levels",
+    "relatedDrillIds": [
+      "drill_065",
+      "drill_094",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DhBTuY1I5KY",
+    "name": "Bunch Motion vs Cover 2",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_114",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DhBjUmxtweq",
+    "name": "Australia: Double Post Wheel",
+    "relatedDrillIds": [
+      "drill_088",
+      "drill_045",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-DhCANRkgiGv",
+    "name": "Four-Step Hitch",
+    "relatedDrillIds": [
+      "drill_001",
+      "ig-Dgz4aiDozQL"
+    ]
+  },
+  {
+    "id": "ig-DhD4mzNRmzf",
+    "name": "Goal Line: Stair Step",
+    "relatedDrillIds": [
+      "drill_111",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DhGEWAPN6pv",
+    "name": "USA: Double Reverse to the QB",
+    "relatedDrillIds": [
+      "drill_065",
+      "drill_069",
+      "drill_029"
+    ]
+  },
+  {
+    "id": "ig-DhGdFhpK55O",
+    "name": "Bunch: Post Fake to the Pylon",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_111",
+      "ig-Dg-Q3bOoMRx"
+    ]
+  },
+  {
+    "id": "ig-DhGlVUJC7bE",
+    "name": "Australia: Center Throws to the QB",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_029",
+      "drill_111"
+    ]
+  },
+  {
+    "id": "ig-DhJB8zlhKoQ",
+    "name": "Wheel Stop",
+    "relatedDrillIds": [
+      "drill_088",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DhLqIs9NHWb",
+    "name": "Goal Line: Read the Left Corner",
+    "relatedDrillIds": [
+      "drill_111",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DhMTZOWDEsD",
+    "name": "Second Play: Sweep Left",
+    "relatedDrillIds": [
+      "drill_029",
+      "drill_108",
+      "ig-DhRc7DYErG8"
+    ]
+  },
+  {
+    "id": "ig-DhO4FoODLPO",
+    "name": "Quick Slant",
+    "relatedDrillIds": [
+      "drill_001",
+      "ig-Dgz4aiDozQL"
+    ]
+  },
+  {
+    "id": "ig-DhOLzaduN9R",
+    "name": "RPO: X Throws",
+    "relatedDrillIds": [
+      "drill_053",
+      "drill_096",
+      "drill_114"
+    ]
+  },
+  {
+    "id": "ig-DhQwc4yBT3j",
+    "name": "Scissors to the Center Corner",
+    "relatedDrillIds": [
+      "drill_081",
+      "drill_115",
+      "drill_011"
+    ]
+  },
+  {
+    "id": "ig-DhTVSnluKdP",
+    "name": "Scissors vs Cover 2",
+    "relatedDrillIds": [
+      "drill_081",
+      "drill_011",
+      "drill_088"
+    ]
+  },
+  {
+    "id": "ig-DhV5_CehfjR",
+    "name": "Flood vs Cover 3",
+    "relatedDrillIds": [
+      "drill_094",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DhYfJLYhUah",
+    "name": "Scissors vs Cover 3",
+    "relatedDrillIds": [
+      "drill_081",
+      "drill_045",
+      "drill_037"
+    ]
+  },
+  {
+    "id": "ig-DhdoYosBMQk",
+    "name": "Hide the Coverage",
+    "relatedDrillIds": [
+      "drill_118",
+      "drill_117"
+    ]
+  },
+  {
+    "id": "ig-Dhg5xMgDbMx",
+    "name": "Dive Up the Middle",
+    "relatedDrillIds": [
+      "drill_029",
+      "drill_042",
+      "ig-DhRc7DYErG8"
+    ]
+  },
+  {
+    "id": "ig-DhgNO2TJWJ8",
+    "name": "Red Zone: Four Ways to Score",
+    "relatedDrillIds": [
+      "drill_114",
+      "drill_111",
+      "drill_097"
+    ]
+  },
+  {
+    "id": "ig-Dhi_-UwCmGh",
+    "name": "Slovenia: Handoff and Throw Left",
+    "relatedDrillIds": [
+      "drill_096",
+      "drill_029",
+      "drill_115"
+    ]
+  },
+  {
+    "id": "ig-DhiyDDAhBfC",
+    "name": "Post or Hitch",
+    "relatedDrillIds": [
+      "drill_097",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "ig-DhlW2KSvUNM",
+    "name": "Zone vs Bunch",
+    "relatedDrillIds": [
+      "drill_116",
+      "drill_117",
+      "drill_030"
+    ]
+  },
+  {
+    "id": "o65UgOXtA1haaS2ArLfI",
+    "name": "Slant Flat",
+    "relatedDrillIds": [
+      "drill_001",
+      "ig-Dgz4aiDozQL"
+    ]
+  },
+  {
+    "id": "qxNVwcditV7QmQOlggKa",
+    "name": "Jet Sweep",
+    "relatedDrillIds": [
+      "drill_059",
+      "drill_114",
+      "drill_042"
+    ]
+  },
+  {
+    "id": "single-back-1",
+    "name": "Single Back Standard",
+    "relatedDrillIds": [
+      "drill_115",
+      "drill_011",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "spread-1",
+    "name": "Spread Option Right",
+    "relatedDrillIds": [
+      "drill_016",
+      "drill_115",
+      "drill_045"
+    ]
+  },
+  {
+    "id": "trips-1",
+    "name": "Trips Cross Over",
+    "relatedDrillIds": [
+      "drill_069",
+      "drill_011",
+      "drill_115"
+    ]
+  },
+  {
+    "id": "twins-1",
+    "name": "Twins Quick In",
+    "relatedDrillIds": [
+      "drill_001",
+      "drill_115",
+      "drill_045"
+    ]
+  }
+]

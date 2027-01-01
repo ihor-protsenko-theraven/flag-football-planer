@@ -116,6 +116,31 @@
             }
           </div>
 
+          <!-- Who the drill is for and where it fits -->
+          <div class="flex flex-col sm:flex-row sm:flex-wrap gap-2">
+            <select [ngModel]="selectedAge()" (ngModelChange)="setAge($event)" [attr.aria-label]="'DRILL.AGE' | translate"
+              class="w-full sm:w-auto px-4 py-2.5 rounded-xl text-sm font-bold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-100 dark:border-slate-700 focus:ring-2 focus:ring-green-500 cursor-pointer">
+              <option [ngValue]="undefined">{{ 'CATALOG.ANY_AGE' | translate }}</option>
+              @for (age of ages; track age) {
+              <option [ngValue]="age">{{ ('DRILL.YEARS' | translate: { range: age }) }}</option>
+              }
+            </select>
+            <select [ngModel]="selectedGroupSize()" (ngModelChange)="setGroupSize($event)" [attr.aria-label]="'DRILL.GROUP_SIZE' | translate"
+              class="w-full sm:w-auto px-4 py-2.5 rounded-xl text-sm font-bold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-100 dark:border-slate-700 focus:ring-2 focus:ring-green-500 cursor-pointer">
+              <option [ngValue]="undefined">{{ 'CATALOG.ANY_GROUP' | translate }}</option>
+              @for (size of groupSizes; track size.value) {
+              <option [ngValue]="size.value">{{ size.translationKey | translate }}</option>
+              }
+            </select>
+            <select [ngModel]="selectedPlace()" (ngModelChange)="setPlace($event)" [attr.aria-label]="'DRILL.PLACE' | translate"
+              class="w-full sm:w-auto px-4 py-2.5 rounded-xl text-sm font-bold bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-100 dark:border-slate-700 focus:ring-2 focus:ring-green-500 cursor-pointer">
+              <option [ngValue]="undefined">{{ 'CATALOG.ANY_PLACE' | translate }}</option>
+              @for (place of places; track place.value) {
+              <option [ngValue]="place.value">{{ place.translationKey | translate }}</option>
+              }
+            </select>
+          </div>
+
           <!-- Category Horizontal Scroll -->
           <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-2">
             <button (click)="setCategory('all')" [class]="'px-4 py-2 rounded-xl text-xs font-black uppercase tracking-widest transition-all ' + 
