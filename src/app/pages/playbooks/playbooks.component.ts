@@ -16,7 +16,6 @@ import { ToastService } from '../../services/toast.service';
 
 @Component({
   selector: 'app-playbooks',
-  standalone: true,
   imports: [RouterModule, TranslateModule, LoadErrorComponent, SkeletonCardComponent],
   templateUrl: './playbooks.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush
@@ -73,7 +72,8 @@ export class PlaybooksComponent {
       message: this.translate.instant(
         isBasePlan(playbook) ? 'PLAYBOOKS.CONFIRM_DELETE_BASE' : 'PLAYBOOKS.CONFIRM_DELETE', { name: playbook.name }),
       confirmText: this.translate.instant('COMMON.DELETE'),
-      cancelText: this.translate.instant('COMMON.CANCEL')
+      cancelText: this.translate.instant('COMMON.CANCEL'),
+      isDestructive: true
     }).pipe(
       filter(Boolean),
       switchMap(() => this.service.delete(playbook.id)),

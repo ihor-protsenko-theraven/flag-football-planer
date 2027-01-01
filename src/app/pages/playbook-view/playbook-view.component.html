@@ -3,7 +3,7 @@
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     @if (playbook(); as data) {
     <a [routerLink]="APP_ROUTES.PLAYBOOKS" [queryParams]="isBase(data) ? { tab: 'base' } : {}"
-      class="inline-flex items-center gap-2 text-slate-500 hover:text-green-600 font-bold text-sm mb-5">
+      class="inline-flex items-center gap-2 text-slate-500 hover:text-green-600 py-3 font-bold text-sm mb-2">
       <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
       {{ 'COMMON.BACK_TO_LIST' | translate }}
     </a>
@@ -18,21 +18,21 @@
 
     <div class="mt-6 flex flex-wrap gap-3">
       <button type="button" (click)="exportPdf('sheet')" [disabled]="!canExport()" [title]="'PLAYBOOKS.PDF_SHEET_HINT' | translate"
-        class="px-6 py-3.5 rounded-2xl bg-green-600 hover:bg-green-700 text-white font-bold disabled:opacity-50 transition-colors">
+        class="px-6 py-3.5 rounded-2xl bg-green-600 hover:bg-green-700 text-white font-bold disabled:opacity-50 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
         {{ (exporting() === 'sheet' ? 'COMMON.LOADING' : 'PLAYBOOKS.PDF_SHEET') | translate }}
       </button>
       <button type="button" (click)="exportPdf('full')" [disabled]="!canExport()"
-        class="px-6 py-3.5 rounded-2xl bg-slate-900 dark:bg-slate-700 hover:bg-slate-800 text-white font-bold disabled:opacity-50 transition-colors">
+        class="px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-green-500 font-bold disabled:opacity-50 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
         {{ (exporting() === 'full' ? 'COMMON.LOADING' : 'PLAYBOOKS.PDF_FULL') | translate }}
       </button>
       @if (canManage(data)) {
       <a [routerLink]="APP_ROUTES.PLAYBOOK_EDIT(data.id)"
-        class="px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold hover:border-green-500 transition-colors">
+        class="px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold hover:border-green-500 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
         {{ 'COMMON.EDIT' | translate }}
       </a>
       }
       <a [routerLink]="APP_ROUTES.PLAYBOOK_COPY(data.id)"
-        class="px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold hover:border-green-500 transition-colors">
+        class="px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold hover:border-green-500 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
         {{ (isBase(data) ? 'PLAYBOOKS.USE_AS_BASE' : 'COMMON.COPY') | translate }}
       </a>
     </div>
@@ -46,7 +46,7 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
         @for (item of section.plays; track item.playId) {
         <article class="relative bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 overflow-hidden flex flex-col"
-          [class]="item.play ? 'hover:border-green-500/50 hover:shadow-lg transition-all' : ''">
+          [class]="item.play ? 'hover:border-green-500/50 transition-colors' : ''">
           @if (item.play; as play) {
           <img [src]="imageUrl(play)" alt="" loading="lazy" class="w-full aspect-[4/3] object-cover bg-slate-100 dark:bg-slate-800">
           }
@@ -56,7 +56,7 @@
             <div class="min-w-0">
               <h3 class="font-bold text-slate-900 dark:text-white leading-tight pt-1">
                 @if (item.play; as play) {
-                <a [routerLink]="APP_ROUTES.PLAY_DETAIL(play.id)" class="after:absolute after:inset-0">{{ play.name }}</a>
+                <a [routerLink]="APP_ROUTES.PLAY_DETAIL(play.id)" class="rounded-2xl after:absolute after:inset-0 focus:outline-none focus-visible:ring-4 focus-visible:ring-green-500/20">{{ play.name }}</a>
                 } @else {
                 {{ (isCatalogLoaded() ? 'PLAYBOOKS.UNAVAILABLE' : 'COMMON.LOADING') | translate }}
                 }

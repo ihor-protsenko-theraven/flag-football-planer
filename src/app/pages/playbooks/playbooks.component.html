@@ -2,7 +2,7 @@
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
       <div class="space-y-2">
-        <h1 class="text-3xl md:text-5xl font-display font-extrabold text-slate-900 dark:text-white tracking-tight">
+        <h1 class="text-3xl md:text-5xl font-display font-black text-slate-900 dark:text-white tracking-tight">
           {{ (tab() === 'base' ? 'PLAYBOOKS.BASE_TITLE' : 'PLAYBOOKS.TITLE') | translate }}
         </h1>
         <p class="text-slate-500 dark:text-slate-400 font-medium text-lg max-w-2xl">
@@ -10,7 +10,7 @@
         </p>
       </div>
       <a [routerLink]="APP_ROUTES.PLAYBOOK_NEW"
-        class="self-start md:self-auto shrink-0 flex items-center gap-2.5 bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 px-6 rounded-2xl shadow-lg shadow-green-500/20 transition-colors">
+        class="self-start md:self-auto shrink-0 flex items-center gap-2.5 bg-green-600 hover:bg-green-700 text-white font-bold py-3.5 px-6 rounded-2xl shadow-lg shadow-green-500/20 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
         <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4" /></svg>
         {{ 'PLAYBOOKS.NEW' | translate }}
       </a>
@@ -19,11 +19,11 @@
     <nav class="mb-8 inline-flex gap-1 p-1 rounded-2xl bg-slate-200/60 dark:bg-slate-800">
       <a [routerLink]="isGuest() ? APP_ROUTES.LOGIN : APP_ROUTES.PLAYBOOKS"
         [queryParams]="isGuest() ? { returnUrl: APP_ROUTES.PLAYBOOKS } : {}"
-        class="px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold transition-colors"
+        class="px-4 sm:px-5 py-3 rounded-xl text-sm font-bold transition-colors"
         [class]="tab() === 'mine' ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
         [attr.aria-current]="tab() === 'mine' ? 'page' : null">{{ 'PLAYBOOKS.TITLE' | translate }}</a>
       <a [routerLink]="APP_ROUTES.PLAYBOOKS" [queryParams]="{ tab: 'base' }"
-        class="px-4 sm:px-5 py-2.5 rounded-xl text-sm font-bold transition-colors"
+        class="px-4 sm:px-5 py-3 rounded-xl text-sm font-bold transition-colors"
         [class]="tab() === 'base' ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
         [attr.aria-current]="tab() === 'base' ? 'page' : null">{{ 'PLAYBOOKS.BASE_TITLE' | translate }}</a>
     </nav>
@@ -38,34 +38,34 @@
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
       @for (playbook of playbooks(); track playbook.id) {
       <article
-        class="group relative bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 hover:border-green-500/40 hover:shadow-xl transition-all flex flex-col">
+        class="group relative bg-white dark:bg-slate-900 rounded-3xl p-6 border border-slate-200 dark:border-slate-800 hover:border-green-500/40 transition-colors shadow-sm flex flex-col">
         <div class="flex items-start justify-between gap-3 mb-3">
-          <p class="text-xs font-bold text-green-700 dark:text-green-400 pt-2">
+          <p class="text-xs font-bold text-green-700 dark:text-green-400 pt-3.5">
             {{ (tab() === 'base' ? setLabel(playbook)! : 'DRILL.LEVELS.' + playbook.level.toUpperCase()) | translate }}
           </p>
-          <div class="relative z-10 flex -mr-2">
+          <div class="relative z-10 flex -mr-3">
             @if (canManage(playbook)) {
             <a [routerLink]="APP_ROUTES.PLAYBOOK_EDIT(playbook.id)" [title]="'COMMON.EDIT' | translate" [attr.aria-label]="'COMMON.EDIT' | translate"
-              class="p-2 text-slate-400 hover:text-green-600 rounded-xl">
+              class="p-3 text-slate-400 hover:text-green-600 hover:bg-green-50 dark:hover:bg-green-900/20 rounded-xl transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" /></svg>
             </a>
             }
             <a [routerLink]="APP_ROUTES.PLAYBOOK_COPY(playbook.id)"
               [title]="(tab() === 'base' ? 'PLAYBOOKS.USE_AS_BASE' : 'COMMON.COPY') | translate"
               [attr.aria-label]="(tab() === 'base' ? 'PLAYBOOKS.USE_AS_BASE' : 'COMMON.COPY') | translate"
-              class="p-2 text-slate-400 hover:text-green-600 rounded-xl">
+              class="p-3 text-slate-400 hover:text-green-600 hover:bg-green-50 dark:hover:bg-green-900/20 rounded-xl transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" /></svg>
             </a>
             @if (canManage(playbook)) {
             <button type="button" (click)="delete(playbook)" [title]="'COMMON.DELETE' | translate" [attr.aria-label]="'COMMON.DELETE' | translate"
-              class="p-2 text-slate-400 hover:text-rose-500 rounded-xl">
+              class="p-3 text-slate-400 hover:text-rose-500 hover:bg-rose-50 dark:hover:bg-rose-900/20 rounded-xl transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" /></svg>
             </button>
             }
           </div>
         </div>
-        <h2 class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-2 leading-tight group-hover:text-green-700 dark:group-hover:text-green-400 transition-colors">
-          <a [routerLink]="APP_ROUTES.PLAYBOOK_DETAIL(playbook.id)" class="after:absolute after:inset-0">{{ playbook.name }}</a>
+        <h2 class="text-xl font-display font-bold text-slate-900 dark:text-white mb-2 leading-tight group-hover:text-green-700 dark:group-hover:text-green-400 transition-colors">
+          <a [routerLink]="APP_ROUTES.PLAYBOOK_DETAIL(playbook.id)" class="rounded-3xl after:absolute after:inset-0 focus:outline-none focus-visible:ring-4 focus-visible:ring-green-500/20">{{ playbook.name }}</a>
         </h2>
         @if (playbook.description) {
         <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-3 mb-5">{{ playbook.description }}</p>
@@ -85,7 +85,7 @@
     </div>
     } @else {
     <div
-      class="flex flex-col items-center py-20 px-4 bg-white dark:bg-slate-900 rounded-[2.5rem] border-2 border-dashed border-slate-200 dark:border-slate-800 text-center">
+      class="flex flex-col items-center py-20 px-4 bg-white dark:bg-slate-900 rounded-3xl border-2 border-dashed border-slate-200 dark:border-slate-800 text-center">
       <h2 class="text-2xl font-display font-bold text-slate-900 dark:text-white mb-2">
         {{ (tab() === 'base' ? 'PLAYBOOKS.NO_BASE_TITLE' : 'PLAYBOOKS.EMPTY_TITLE') | translate }}
       </h2>
@@ -94,7 +94,7 @@
       </p>
       @if (tab() === 'mine') {
       <a [routerLink]="APP_ROUTES.PLAYBOOKS" [queryParams]="{ tab: 'base' }"
-        class="mt-6 text-sm font-bold text-green-700 dark:text-green-400 hover:underline">{{ 'PLAYBOOKS.OPEN_BASE' | translate }}</a>
+        class="mt-4 py-3 text-sm font-bold text-green-700 dark:text-green-400 hover:underline">{{ 'PLAYBOOKS.OPEN_BASE' | translate }}</a>
       }
     </div>
     }

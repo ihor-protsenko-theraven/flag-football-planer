@@ -17,7 +17,6 @@ import { ToastService } from '../../services/toast.service';
 
 @Component({
   selector: 'app-playbook-view',
-  standalone: true,
   imports: [RouterModule, TranslateModule, LoadErrorComponent],
   templateUrl: './playbook-view.component.html',
   changeDetection: ChangeDetectionStrategy.OnPush

@@ -33,7 +33,7 @@ export abstract class PlanDbService<TPlan extends PlanDoc> {
         const plans = snapshot.docs.map(doc => ({
           ...doc.data(),
           id: doc.id
-        } as unknown as TPlan));
+        } as TPlan));
         // Sorted here because where + orderBy would need a composite index.
         plans.sort((a, b) => (b.createdAt ?? '').localeCompare(a.createdAt ?? ''));
         subscriber.next(plans);
@@ -47,7 +47,7 @@ export abstract class PlanDbService<TPlan extends PlanDoc> {
 
   async getPlan(planId: string): Promise<TPlan | undefined> {
     const snapshot = await getDoc(this.planRef(planId));
-    return snapshot.exists() ? {...snapshot.data(), id: snapshot.id} as unknown as TPlan : undefined;
+    return snapshot.exists() ? {...snapshot.data(), id: snapshot.id} as TPlan : undefined;
   }
 
   createPlanId(): string {
