@@ -3505,41 +3505,6 @@
     "createdAt": "2027-01-01T15:29:00.000Z"
   },
   {
-    "id": "ig-Dc4UNLFM5r4",
-    "category": "pass_play",
-    "complexity": "intermediate",
-    "imageUrl": "assets/images/plays/instagram/Dc4UNLFM5r4.webp",
-    "videoUrl": "https://www.instagram.com/reel/Dc4UNLFM5r4/",
-    "personnel": "5v5",
-    "formation": "Twins Right",
-    "relatedDrillIds": [],
-    "translations": {
-      "en": {
-        "name": "Corner Comeback",
-        "description": "Five yards to go: Y breaks to the corner and comes back to the front pylon. Video and idea: @call_canvas.",
-        "keyPoints": [
-          "Y: 5 yards up, corner, then back to the pylon (1).",
-          "The ball flies when Y turns back, low and outside.",
-          "Z: short in, takes his defender away (2).",
-          "C: across to the left at the goal line (3).",
-          "X: corner to the left."
-        ]
-      },
-      "uk": {
-        "name": "Corner Comeback",
-        "description": "П’ять ярдів до залікової: Y тікає в кут і повертається до переднього пілона. Відео та ідея: @call_canvas.",
-        "keyPoints": [
-          "Y: 5 ярдів угору, корнер, потім назад до пілона (1).",
-          "Пас летить, коли Y повертає назад: низько і назовні.",
-          "Z: короткий ін, відводить свого захисника (2).",
-          "C: ліворуч уздовж лінії залікової (3).",
-          "X: корнер ліворуч."
-        ]
-      }
-    },
-    "createdAt": "2027-01-01T15:28:00.000Z"
-  },
-  {
     "id": "ig-DfuD34Ms2ex",
     "category": "pass_play",
     "complexity": "intermediate",
@@ -3682,41 +3647,6 @@
       }
     },
     "createdAt": "2027-01-01T15:24:00.000Z"
-  },
-  {
-    "id": "ig-DfAOPhTMArX",
-    "category": "pass_play",
-    "complexity": "intermediate",
-    "imageUrl": "assets/images/plays/instagram/DfAOPhTMArX.webp",
-    "videoUrl": "https://www.instagram.com/reel/DfAOPhTMArX/",
-    "personnel": "5v5",
-    "formation": "Bunch",
-    "relatedDrillIds": [],
-    "translations": {
-      "en": {
-        "name": "Crossers at 45 Degrees",
-        "description": "On the goal line Y and Z cross deep at 45 degrees and run to opposite corners. Video and idea: @call_canvas.",
-        "keyPoints": [
-          "Z: 5 yards up, then to the back left corner (1).",
-          "Y: 5 yards up, then to the back right corner (2).",
-          "X and C: short on the left, hold the defenders low (3).",
-          "QB: wait until they have crossed, then throw.",
-          "Everyone runs their own route: stepping into a defender’s way is a foul."
-        ]
-      },
-      "uk": {
-        "name": "Crossers під 45 градусів",
-        "description": "Біля залікової Y та Z перехрещуються під кутом 45 градусів і тікають у протилежні кути. Відео та ідея: @call_canvas.",
-        "keyPoints": [
-          "Z: 5 ярдів угору, потім у дальній лівий кут (1).",
-          "Y: 5 ярдів угору, потім у дальній правий кут (2).",
-          "X і C: коротко ліворуч, тримають захисників унизу (3).",
-          "QB: дочекайтеся, поки перехрестяться, тоді пас.",
-          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
-        ]
-      }
-    },
-    "createdAt": "2027-01-01T15:23:00.000Z"
   },
   {
     "id": "ig-De5D90asRTP",
@@ -3962,41 +3892,6 @@
     "createdAt": "2027-01-01T15:16:00.000Z"
   },
   {
-    "id": "ig-DdG64wmM0hN",
-    "category": "pass_play",
-    "complexity": "intermediate",
-    "imageUrl": "assets/images/plays/instagram/DdG64wmM0hN.webp",
-    "videoUrl": "https://www.instagram.com/reel/DdG64wmM0hN/",
-    "personnel": "5v5",
-    "formation": "Trips Right",
-    "relatedDrillIds": [],
-    "translations": {
-      "en": {
-        "name": "Trips Right, Flood Left",
-        "description": "Three line up on the right, but the play attacks the left side at three depths. Video and idea: @call_canvas.",
-        "keyPoints": [
-          "Z: 10 yards up, then across to the left (1).",
-          "Y: left at 5 yards (2).",
-          "C: up, a step to the right, then the back left corner (3).",
-          "X: short to the right, holds his defender there.",
-          "QB: wait for the receivers to arrive, do not throw early."
-        ]
-      },
-      "uk": {
-        "name": "Trips Right, Flood Left",
-        "description": "Троє стоять праворуч, але плей атакує лівий бік на трьох глибинах. Відео та ідея: @call_canvas.",
-        "keyPoints": [
-          "Z: 10 ярдів угору, потім через поле ліворуч (1).",
-          "Y: ліворуч на 5 ярдах (2).",
-          "C: угору, крок праворуч, потім дальній лівий кут (3).",
-          "X: коротко праворуч, тримає там свого захисника.",
-          "QB: дочекайтеся ресиверів, не кидайте зарано."
-        ]
-      }
-    },
-    "createdAt": "2027-01-01T15:15:00.000Z"
-  },
-  {
     "id": "ig-DdEjGarsjEb",
     "category": "pass_play",
     "complexity": "intermediate",
@@ -4100,40 +3995,5 @@
       }
     },
     "createdAt": "2027-01-01T15:12:00.000Z"
-  },
-  {
-    "id": "ig-DgtDQdusmNT",
-    "category": "pass_play",
-    "complexity": "intermediate",
-    "imageUrl": "assets/images/plays/instagram/DgtDQdusmNT.webp",
-    "videoUrl": "https://www.instagram.com/reel/DgtDQdusmNT/",
-    "personnel": "5v5",
-    "formation": "Twins Left",
-    "relatedDrillIds": [],
-    "translations": {
-      "en": {
-        "name": "Back-Line Dig",
-        "description": "An extra point from the 5: everyone defends the short routes, and X crosses along the back line. Video and idea: @call_canvas.",
-        "keyPoints": [
-          "X: up, then across the back of the end zone (1).",
-          "QB: a high throw where only X can reach it.",
-          "Z: in at the goal line (2). Y: out to the left (3).",
-          "C: drops back to the right, pulls the rusher (4).",
-          "X: keep the feet inside the back line."
-        ]
-      },
-      "uk": {
-        "name": "Back-Line Dig",
-        "description": "Екстрапоінт із 5 ярдів: усі захищають короткі маршрути, а X біжить уздовж задньої лінії. Відео та ідея: @call_canvas.",
-        "keyPoints": [
-          "X: угору, потім через усю глибину залікової (1).",
-          "QB: високий пас, куди дістане лише X.",
-          "Z: ін біля лінії залікової (2). Y: аут ліворуч (3).",
-          "C: відходить назад праворуч, відтягує рашера (4).",
-          "X: стежте, щоб ноги були в полі."
-        ]
-      }
-    },
-    "createdAt": "2027-01-01T15:11:00.000Z"
   }
 ]
