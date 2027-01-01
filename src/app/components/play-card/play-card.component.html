@@ -1,10 +1,10 @@
 <div (click)="navigateToDetail()"
-  class="group relative bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden transition-all duration-500 cursor-pointer h-full flex flex-col hover:shadow-2xl hover:shadow-blue-500/10 hover:-translate-y-1 active:scale-[0.98]">
+  class="group relative bg-white dark:bg-slate-900 rounded-2xl sm:rounded-3xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden transition-all duration-500 cursor-pointer h-full flex sm:flex-col hover:shadow-2xl hover:shadow-blue-500/10 hover:-translate-y-1 active:scale-[0.98]">
 
   <!-- Image / Diagram -->
-  <div class="relative aspect-video bg-slate-100 dark:bg-slate-800 overflow-hidden">
+  <div class="relative w-36 shrink-0 sm:w-full min-h-28 sm:aspect-video bg-slate-100 dark:bg-slate-800 overflow-hidden">
     <img [src]="getImageUrl" [alt]="(play | localizedPlay)?.name"
-      class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
+      class="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
       loading="lazy">
 
     <!-- Overlay Gradient -->
@@ -13,18 +13,18 @@
     </div>
 
     <!-- Category Badge (Top Left) -->
-    <div class="absolute top-4 left-4">
+    <div class="hidden sm:block absolute top-4 left-4">
       <span
-        [class]="'px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest backdrop-blur-md border border-white/20 shadow-lg ' + uiService.getCategoryStyle(play.category)">
+        [class]="'px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider backdrop-blur-md border border-white/20 shadow-lg ' + uiService.getCategoryStyle(play.category)">
         {{ 'COMBINATIONS.CATEGORIES.' + play.category.toUpperCase() | translate }}
       </span>
     </div>
 
     <!-- Complexity Dot (Top Right) -->
-    <div class="absolute top-4 right-4">
+    <div class="hidden sm:block absolute top-4 right-4">
       <div class="flex items-center gap-2 px-2.5 py-1 rounded-full backdrop-blur-md bg-black/40 border border-white/10">
         <span [class]="'w-2 h-2 rounded-full ' + uiService.getComplexityStyle(play.complexity).split(' ')[0]"></span>
-        <span class="text-[10px] font-bold text-white uppercase tracking-wider">
+        <span class="text-xs font-bold text-white uppercase tracking-wider">
           {{ 'COMBINATIONS.COMPLEXITY.' + play.complexity.toUpperCase() | translate }}
         </span>
       </div>
@@ -32,26 +32,31 @@
   </div>
 
   <!-- Content -->
-  <div class="p-6 flex flex-col flex-1">
+  <div class="p-3 sm:p-6 min-w-0 flex flex-col flex-1">
     <div
-      class="flex items-center gap-2 mb-3 text-slate-400 dark:text-slate-500 text-[11px] font-bold uppercase tracking-wider">
+      class="hidden sm:flex items-center gap-2 mb-3 text-slate-500 dark:text-slate-400 text-xs font-bold uppercase tracking-wider">
       <span>{{ play.personnel }}</span>
       <span class="w-1 h-1 rounded-full bg-slate-300 dark:bg-slate-700"></span>
       <span>{{ play.formation }}</span>
     </div>
 
     <h3
-      class="text-xl font-bold text-slate-900 dark:text-white mb-2 leading-tight group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+      class="sm:text-xl font-bold text-slate-900 dark:text-white mb-2 leading-tight group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
       {{ (play | localizedPlay)?.name }}
     </h3>
 
-    <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed line-clamp-2 mb-6">
+    <p class="text-slate-500 dark:text-slate-400 text-sm sm:leading-relaxed line-clamp-2 sm:mb-6">
       {{ (play | localizedPlay)?.description }}
+    </p>
+
+    <p class="sm:hidden mt-auto pt-2 text-xs font-medium text-slate-500 dark:text-slate-400">
+      {{ 'COMBINATIONS.CATEGORIES.' + play.category.toUpperCase() | translate }} ·
+      {{ 'COMBINATIONS.COMPLEXITY.' + play.complexity.toUpperCase() | translate }}
     </p>
 
     <!-- Footer -->
     <div
-      class="mt-auto pt-5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between group/footer">
+      class="hidden sm:flex mt-auto pt-5 border-t border-slate-100 dark:border-slate-800 items-center justify-between group/footer">
       <span class="text-blue-600 dark:text-blue-400 text-sm font-bold">{{ 'COMMON.VIEW_DETAILS' | translate }}</span>
       <div
         class="w-8 h-8 rounded-full bg-blue-50 dark:bg-blue-900/30 flex items-center justify-center text-blue-600 dark:text-blue-400 group-hover/footer:bg-blue-600 group-hover/footer:text-white transition-all duration-300">

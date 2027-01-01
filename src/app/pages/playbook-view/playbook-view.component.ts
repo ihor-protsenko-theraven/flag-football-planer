@@ -6,6 +6,7 @@ import { BehaviorSubject, catchError, combineLatest, of, switchMap } from 'rxjs'
 
 import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import { APP_ROUTES } from '../../core/constants/routes';
+import { PageTitleStrategy } from '../../core/page-title.strategy';
 import { resolveImageUrl } from '../../core/utils/image-url';
 import { isBasePlan } from '../../models/plan.model';
 import { Playbook, toSections } from '../../models/playbook.model';
@@ -30,6 +31,7 @@ export class PlaybookViewComponent implements OnInit {
   private readonly translate = inject(TranslateService);
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
+  private readonly pageTitle = inject(PageTitleStrategy);
   private readonly destroyRef = inject(DestroyRef);
   private readonly reload$ = new BehaviorSubject<void>(undefined);
 
@@ -56,7 +58,10 @@ export class PlaybookViewComponent implements OnInit {
       }),
       takeUntilDestroyed(this.destroyRef)
     ).subscribe(playbook => {
-      if (playbook) this.playbook.set(playbook);
+      if (playbook) {
+        this.playbook.set(playbook);
+        this.pageTitle.setName(() => playbook.name);
+      }
       else if (this.hasError()) return;
       // A guest may have followed a link to their own playbook
       else if (!this.service.viewer()?.uid) {

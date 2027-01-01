@@ -3,9 +3,8 @@
   @if (hasError()) {
     <app-load-error (retry)="retry()" />
   } @else if (drill(); as drillData) {
-  <!-- Desktop Back Button -->
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-    <div class="flex flex-col lg:flex-row md:items-center justify-between gap-6 mb-10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 md:py-8">
+    <div class="flex flex-col lg:flex-row md:items-center justify-between gap-6 md:mb-10">
       <div class="space-y-4">
         <button (click)="goBack()"
           class="group flex items-center gap-3 text-slate-500 dark:text-slate-400 hover:text-green-600 dark:hover:text-green-400 font-black text-xs uppercase tracking-widest transition-all">
@@ -18,7 +17,7 @@
           {{ 'COMMON.BACK_TO_CATALOG' | translate }}
         </button>
         <h1
-          class="text-4xl md:text-5xl lg:text-6xl font-display font-black text-slate-900 dark:text-white tracking-tight leading-none">
+          class="text-3xl md:text-5xl font-display font-black text-slate-900 dark:text-white tracking-tight">
           {{ (drillData | localizedDrill)?.name }}
         </h1>
       </div>
@@ -36,14 +35,6 @@
           class="relative aspect-square md:aspect-video lg:aspect-auto lg:h-[600px] md:p-4 lg:p-6 bg-slate-50/50 dark:bg-slate-900/50">
           <div
             class="w-full h-full relative overflow-hidden md:rounded-[2.5rem] shadow-2xl shadow-slate-200/50 dark:shadow-slate-950/50">
-            <!-- Mobile Back Button -->
-            <button (click)="goBack()"
-              class="md:hidden absolute top-6 left-6 z-30 p-3 bg-white/20 hover:bg-white/40 backdrop-blur-xl border border-white/30 rounded-2xl text-white transition-all active:scale-95">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
-              </svg>
-            </button>
-
             <img [src]="getImageUrl" [alt]="(drillData | localizedDrill)?.name || 'Drill image'"
               class="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700" />
 
@@ -71,28 +62,12 @@
         </div>
 
         <!-- Right: Info Section -->
-        <div class="p-8 md:p-12 lg:p-16 flex flex-col">
+        <div class="p-5 md:p-12 lg:p-16 flex flex-col">
           <div class="flex-1">
-            <div class="flex items-center gap-3 mb-6">
-              <span
-                class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 text-[10px] font-black rounded-full uppercase tracking-widest">
-                ID: #{{ drillData.id.substring(0, 8) }}
-              </span>
-              <span class="h-1 w-1 bg-slate-200 dark:bg-slate-700 rounded-full"></span>
-              <span class="text-sm font-bold text-slate-500 dark:text-slate-400">{{
-                translationHelper.getCategoryLabel(drillData.category)
-                }}</span>
-            </div>
-
-            <h1
-              class="text-4xl md:text-5xl font-display font-black text-slate-900 dark:text-white mb-8 leading-tight tracking-tight">
-              {{ (drillData | localizedDrill)?.name }}
-            </h1>
-
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
               <div
                 class="bg-green-50 dark:bg-green-950 rounded-3xl p-6 border border-green-100 dark:border-green-900 flex flex-col justify-center">
-                <div class="text-[10px] text-green-600 dark:text-green-400 font-black uppercase tracking-[0.2em] mb-2">
+                <div class="text-xs text-green-600 dark:text-green-400 font-black uppercase tracking-wider mb-2">
                   {{ 'COMMON.DURATION' | translate }}
                 </div>
                 <div class="text-2xl font-black text-green-900 dark:text-green-200 flex items-center">
@@ -113,7 +88,7 @@
                   class="absolute right-0 top-0 -mr-4 -mt-4 w-24 h-24 bg-white/5 rounded-full blur-2xl group-hover:bg-white/10 transition-bg">
                 </div>
                 <div
-                  class="text-[10px] text-slate-400 dark:text-slate-500 font-black uppercase tracking-[0.2em] mb-2 z-10">
+                  class="text-xs text-slate-500 dark:text-slate-400 font-black uppercase tracking-wider mb-2 z-10">
                   {{ 'DRILL_DETAIL.WATCH_VIDEO' | translate }}
                 </div>
                 <div class="flex items-center gap-3 md:gap-4 z-10 w-full">

@@ -2,7 +2,7 @@ import { Component, inject, OnDestroy, OnInit, signal } from '@angular/core';
 import { FormBuilder, FormGroup } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { TranslateService } from '@ngx-translate/core';
-import { Subject, takeUntil } from 'rxjs';
+import { Observable, of, Subject, takeUntil } from 'rxjs';
 import { ToastService } from '../../services/toast.service';
 import { ConfirmationService } from '../../services/confirmation.service';
 import { APP_ROUTES, RoutePath } from '../constants/routes';
@@ -22,7 +22,7 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
   protected abstract get service(): CrudService<T>;
 
   protected abstract get translationKeyPrefix(): string; // e.g., 'PLAY_EDITOR' or 'ADMIN_EDITOR'
-  protected abstract get listRoute(): string; // e.g., '/admin/plays' or '/admin/drill'
+  protected abstract get listRoute(): string; // e.g., '/admin/plays' or '/admin/drills'
 
   protected readonly destroy$ = new Subject<void>();
 
@@ -31,6 +31,8 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
   public isCreating = signal(true);
   public isSaving = signal(false);
   public isLoading = signal(false);
+  /** Phones show either the list or the form. */
+  public mobileListVisible = signal(false);
 
   /** Copy of the unsaved form while its preview is open. */
   public previewItem = signal<T | null>(null);
@@ -55,6 +57,7 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
       .subscribe(params => {
         const id = params.get('id');
         this.handleRouteId(id);
+        this.mobileListVisible.set(!id);
       });
 
     // Load list for sidebar
@@ -64,7 +67,7 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
         next: (data) => this.allItems.set(data),
         error: (err) => {
           console.error(err);
-          this.toast.error('Could not load items');
+          this.toast.error(this.translate.instant('EDITOR.COMMON.MESSAGES.FETCH_ERROR'));
         }
       });
   }
@@ -81,6 +84,31 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
     if (this.editorForm?.pristine) {
       this.activeFormTab.set(safeLang);
     }
+  }
+
+  /** Opens another item, or an empty form, from the list. */
+  public openItem(id: string | null): void {
+    if (id && id === this.selectedItemId()) {
+      this.mobileListVisible.set(false);
+      return;
+    }
+    this.confirmDiscard().subscribe(confirmed => {
+      if (!confirmed) return;
+      this.handleRouteId(id);
+      this.mobileListVisible.set(false);
+    });
+  }
+
+  /** Asks only when there is something to lose. */
+  public confirmDiscard(): Observable<boolean> {
+    if (!this.editorForm.dirty) return of(true);
+    return this.confirmationService.confirm({
+      title: this.translate.instant('CONFIRMATION.TITLE'),
+      message: this.translate.instant('COMMON.DISCARD_CHANGES'),
+      confirmText: this.translate.instant('COMMON.CONFIRM_DISCARD'),
+      cancelText: this.translate.instant('COMMON.KEEP_EDITING'),
+      isDestructive: true
+    });
   }
 
   protected handleRouteId(id: string | null): void {
@@ -118,6 +146,10 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
     this.editorForm.markAllAsTouched();
 
     if (this.editorForm.invalid) {
+      const translations = this.editorForm.get('translations');
+      const other = this.activeFormTab() === 'uk' ? 'en' : 'uk';
+      // The field to fix may be in the hidden language
+      if (translations?.get(this.activeFormTab())?.valid && translations.get(other)?.invalid) this.switchTab(other);
       this.toast.error(this.translate.instant('EDITOR.COMMON.MESSAGES.VALIDATION_ERROR'));
       return;
     }
@@ -130,6 +162,7 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
       if (this.isCreating()) {
         const newId = await this.service.add(formData);
         this.toast.success(this.translate.instant('EDITOR.COMMON.MESSAGES.CREATE_SUCCESS'));
+        this.editorForm.markAsPristine();
         this.router.navigate([this.listRoute, RoutePath.EDIT, newId], { replaceUrl: true });
       } else if (id) {
         await this.service.update(id, formData);
@@ -157,31 +190,22 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
           await this.service.delete(id);
           this.toast.success(this.translate.instant('EDITOR.COMMON.MESSAGES.DELETE_SUCCESS'));
           if (this.selectedItemId() === id) {
+            // The address may already be "new": choosing an item does not change it
+            this.handleRouteId(null);
             this.router.navigate([this.listRoute, RoutePath.NEW]);
           }
         } catch (error) {
           console.error(error);
-          this.toast.error('Could not delete item');
+          this.toast.error(this.translate.instant('EDITOR.COMMON.MESSAGES.DELETE_ERROR'));
         }
       }
     });
   }
 
   public cancel(): void {
-    if (this.editorForm.dirty) {
-      this.confirmationService.confirm({
-        title: this.translate.instant('COMMON.CONFIRM_DISCARD'),
-        message: this.translate.instant('COMMON.DISCARD_CHANGES'),
-        confirmText: this.translate.instant('COMMON.CONFIRM_DISCARD'),
-        isDestructive: true
-      }).subscribe(confirmed => {
-        if (confirmed) {
-          this.executeCancel();
-        }
-      });
-    } else {
-      this.executeCancel();
-    }
+    this.confirmDiscard().subscribe(confirmed => {
+      if (confirmed) this.executeCancel();
+    });
   }
 
   private executeCancel(): void {
@@ -194,6 +218,7 @@ export abstract class BaseEditorComponent<T extends { id: string; translations?:
       }
     }
     this.editorForm.markAsPristine();
+    this.mobileListVisible.set(true);
   }
 
   public switchTab(lang: 'en' | 'uk'): void {

@@ -1,17 +1,17 @@
 @if (catalogState().status === 'error') {
   <app-load-error (retry)="retryCatalog()" />
 }
-<div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-6 md:py-10 pb-32 md:pb-40">
+<div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-6 md:py-10 pb-44 md:pb-40">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         <!-- Header Section -->
-        <div class="mb-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+        <div class="mb-5 md:mb-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div>
-                <h1 class="text-4xl font-display font-black text-slate-900 dark:text-white mb-2 tracking-tight">
+                <h1 class="text-3xl md:text-4xl font-display font-black text-slate-900 dark:text-white mb-2 tracking-tight">
                     {{ titleKey | translate }}
                 </h1>
                 @if (mode === 'new') {
-                <p class="text-slate-500 dark:text-slate-400 font-medium text-lg leading-relaxed">
+                <p class="text-slate-500 dark:text-slate-400 font-medium md:text-lg leading-relaxed">
                     {{ 'TRAINING_BUILDER.SUBTITLE' | translate }}
                 </p>
                 }
@@ -36,12 +36,12 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start" [inert]="isSaving()">
 
             <!-- Left Sidebar: Available Drills -->
-            <div class="lg:col-span-4 xl:col-span-3">
+            <div class="lg:col-span-4 xl:col-span-3 lg:block" [class.hidden]="phonePane() !== 'drills'">
                 <div
-                    class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-700 sticky top-24 max-h-[calc(100vh-8rem)] flex flex-col overflow-hidden">
+                    class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-700 max-h-[70vh] lg:sticky lg:top-24 lg:max-h-[calc(100vh-8rem)] flex flex-col overflow-hidden">
 
                     <div
-                        class="p-6 border-b border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/50">
+                        class="p-4 md:p-6 border-b border-slate-100 dark:border-slate-800 bg-slate-50/50 dark:bg-slate-800/50">
                         <div class="flex items-center justify-between mb-4">
                             <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-2">
                                 <span class="text-2xl">⚡</span> {{ 'TRAINING_BUILDER.AVAILABLE_DRILLS' | translate }}
@@ -52,7 +52,7 @@
                             <div class="relative">
                                 <input type="text" [ngModel]="searchQuery()" (ngModelChange)="searchQuery.set($event)"
                                     [placeholder]="'COMMON.SEARCH_PLACEHOLDER' | translate"
-                                    class="w-full pl-10 pr-10 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-green-500/20 transition-all text-sm outline-none text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500" />
+                                    class="w-full pl-10 pr-10 py-2.5 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl focus:ring-2 focus:ring-green-500/20 transition-all text-base lg:text-sm outline-none text-slate-900 dark:text-white placeholder:text-slate-400 dark:placeholder:text-slate-500" />
                                 <svg class="w-5 h-5 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2" fill="none"
                                     stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -69,15 +69,15 @@
                                 }
                             </div>
 
-                            <div class="grid grid-cols-1 gap-3">
+                            <div class="grid grid-cols-2 lg:grid-cols-1 gap-3">
                                 <div class="flex-1">
                                     <label
-                                        class="block text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1 ml-1">
+                                        class="block text-xs font-bold text-slate-500 dark:text-slate-400 mb-1 ml-1">
                                         {{ 'COMMON.CATEGORY' | translate }}
                                     </label>
                                     <select [ngModel]="selectedCategory()"
                                         (ngModelChange)="selectedCategory.set($event)"
-                                        class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs outline-none cursor-pointer focus:border-green-300 text-slate-900 dark:text-white">
+                                        class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-base lg:text-sm outline-none cursor-pointer focus:border-green-300 text-slate-900 dark:text-white">
                                         <option [ngValue]="undefined" class="dark:bg-slate-900">{{
                                             'COMMON.ALL_CATEGORIES' | translate }}</option>
 
@@ -89,11 +89,11 @@
                                 </div>
                                 <div class="flex-1">
                                     <label
-                                        class="block text-[10px] font-bold text-slate-400 uppercase tracking-widest mb-1 ml-1">
+                                        class="block text-xs font-bold text-slate-500 dark:text-slate-400 mb-1 ml-1">
                                         {{ 'COMMON.LEVEL' | translate }}
                                     </label>
                                     <select [ngModel]="selectedLevel()" (ngModelChange)="selectedLevel.set($event)"
-                                        class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-xs outline-none cursor-pointer focus:border-green-300 text-slate-900 dark:text-white">
+                                        class="w-full px-3 py-2 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-base lg:text-sm outline-none cursor-pointer focus:border-green-300 text-slate-900 dark:text-white">
                                         <option [ngValue]="undefined" class="dark:bg-slate-900">{{ 'COMMON.ALL_LEVELS' |
                                             translate }}</option>
 
@@ -108,7 +108,7 @@
                             @if (areFiltersActive()) {
                             <div class="flex justify-end pt-2">
                                 <button (click)="clearFilters()"
-                                    class="text-[10px] font-black uppercase tracking-widest text-green-600 dark:text-green-500 hover:text-green-700 transition-colors">
+                                    class="text-xs font-black uppercase tracking-wider text-green-600 dark:text-green-500 hover:text-green-700 transition-colors">
                                     {{ 'COMMON.CLEAR_ALL' | translate }}
                                 </button>
                             </div>
@@ -125,27 +125,27 @@
 
                             <div class="flex-1 min-w-0 px-1">
                                 <h4
-                                    class="font-bold text-slate-900 dark:text-white mb-1 text-[13px] leading-tight group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors truncate">
+                                    class="font-bold text-slate-900 dark:text-white mb-1 text-sm leading-tight group-hover:text-green-600 dark:group-hover:text-green-400 transition-colors line-clamp-2">
                                     {{ drill.name }}
                                 </h4>
                                 <div class="flex items-center gap-2">
                                     <span
-                                        class="text-[9px] font-bold text-slate-400 dark:text-slate-500 flex items-center gap-1">
+                                        class="text-xs font-bold text-slate-500 dark:text-slate-400 flex items-center gap-1">
                                         <svg class="w-2.5 h-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                 d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                                         </svg>
-                                        {{ drill.duration }}m
+                                        {{ drill.duration }} {{ 'COMMON.MIN' | translate }}
                                     </span>
                                     <span
-                                        [class]="getCategoryStyle(drill.category) + ' text-[8px] uppercase font-black tracking-tighter px-1.5 py-0.5 rounded-md border border-current opacity-70'">
+                                        [class]="getCategoryStyle(drill.category) + ' text-xs font-bold px-1.5 py-0.5 rounded-md border border-current'">
                                         {{ ('DRILL.CATEGORIES.' + drill.category.toUpperCase()) | translate }}
                                     </span>
                                 </div>
                             </div>
 
-                            <button (click)="addDrillToTraining(drill); $event.stopPropagation()"
-                                class="p-2 bg-green-500/10 hover:bg-green-500 text-green-600 hover:text-white rounded-xl transition-all duration-300 opacity-0 group-hover:opacity-100 scale-90 group-hover:scale-100 shadow-sm flex-shrink-0">
+                            <button (click)="addDrillToTraining(drill); $event.stopPropagation()" [attr.aria-label]="('TRAINING_BUILDER.ADD' | translate) + ': ' + drill.name"
+                                class="p-3 bg-green-500/10 hover:bg-green-500 text-green-600 hover:text-white rounded-xl transition-colors duration-200 flex-shrink-0">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M12 4v16m8-8H4" />
@@ -166,13 +166,13 @@
             </div>
 
             <!-- Right Column: Builder -->
-            <div class="lg:col-span-8 xl:col-span-9 space-y-8">
+            <div class="lg:col-span-8 xl:col-span-9 space-y-5 md:space-y-8 lg:block" [class.hidden]="phonePane() !== 'plan'">
 
                 <!-- Info Card -->
                 <div
                     class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden">
-                    <div class="p-6 md:p-8 space-y-8">
-                        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+                    <div class="p-4 md:p-8 space-y-5 md:space-y-8">
+                        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 items-end">
                             <div class="md:col-span-8 space-y-6">
                                 <div>
                                     <label
@@ -192,7 +192,7 @@
                                 </label>
                                 <div class="relative">
                                     <select [ngModel]="trainingLevel()" (ngModelChange)="trainingLevel.set($event)"
-                                        class="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 border-none rounded-2xl focus:ring-4 focus:ring-green-500/10 transition-all text-sm font-bold text-slate-900 dark:text-white outline-none cursor-pointer appearance-none">
+                                        class="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 border-none rounded-2xl focus:ring-4 focus:ring-green-500/10 transition-all text-base md:text-sm font-bold text-slate-900 dark:text-white outline-none cursor-pointer appearance-none">
                                         @for (level of levels; track level.value) {
                                         <option [value]="level.value" class="dark:bg-slate-900">{{ level.translationKey
                                             | translate }}</option>
@@ -215,7 +215,7 @@
                             <textarea [ngModel]="trainingDescription()"
                                 (ngModelChange)="trainingDescription.set($event)"
                                 [placeholder]="'TRAINING_BUILDER.DESCRIPTION_PLACEHOLDER' | translate" rows="3"
-                                class="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 border-none rounded-2xl focus:ring-2 focus:ring-green-500/20 transition-all text-sm text-slate-600 dark:text-white outline-none placeholder:text-slate-300 dark:placeholder:text-slate-500 resize-y min-h-[100px]"></textarea>
+                                class="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 border-none rounded-2xl focus:ring-2 focus:ring-green-500/20 transition-all text-base md:text-sm text-slate-600 dark:text-white outline-none placeholder:text-slate-400 dark:placeholder:text-slate-500 resize-y min-h-[100px]"></textarea>
                         </div>
 
                         <!-- Schedule Section -->
@@ -232,7 +232,7 @@
                                 </label>
                                 <input type="date" [ngModel]="scheduledDate()"
                                     (ngModelChange)="scheduledDate.set($event)"
-                                    class="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 border-none rounded-2xl focus:ring-2 focus:ring-green-500/20 transition-all text-sm font-medium text-slate-900 dark:text-white outline-none" />
+                                    class="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 border-none rounded-2xl focus:ring-2 focus:ring-green-500/20 transition-all text-base md:text-sm font-medium text-slate-900 dark:text-white outline-none" />
                             </div>
                             <div class="space-y-2">
                                 <label
@@ -246,12 +246,12 @@
                                 </label>
                                 <input type="time" [ngModel]="scheduledTime()"
                                     (ngModelChange)="scheduledTime.set($event)"
-                                    class="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 border-none rounded-2xl focus:ring-2 focus:ring-green-500/20 transition-all text-sm font-medium text-slate-900 dark:text-white outline-none" />
+                                    class="w-full px-5 py-4 bg-slate-50 dark:bg-slate-800 border-none rounded-2xl focus:ring-2 focus:ring-green-500/20 transition-all text-base md:text-sm font-medium text-slate-900 dark:text-white outline-none" />
                             </div>
                         </div>
 
                         <!-- Stats Bar -->
-                        <div class="flex flex-wrap gap-4 pt-4 border-t border-slate-50 dark:border-slate-800">
+                        <div class="hidden lg:flex flex-wrap gap-4 pt-4 border-t border-slate-50 dark:border-slate-800">
                             <div
                                 class="flex items-center gap-4 px-6 py-4 bg-green-50 dark:bg-green-900/20 rounded-2xl border border-green-100 dark:border-green-900 flex-1 min-w-[140px]">
                                 <div
@@ -279,7 +279,7 @@
                                 </div>
                                 <div>
                                     <p
-                                        class="text-[10px] font-bold text-blue-600 dark:text-blue-400 uppercase tracking-widest">
+                                        class="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider">
                                         {{
                                         'TRAINING_BUILDER.DRILLS' | translate }}</p>
                                     <p class="text-2xl font-black text-blue-800 dark:text-blue-300">{{
@@ -292,7 +292,7 @@
 
                 <!-- Session Plan Section -->
                 <div
-                    class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden min-h-[500px] flex flex-col">
+                    class="bg-white dark:bg-slate-900 rounded-3xl shadow-sm border border-slate-200 dark:border-slate-700 overflow-hidden md:min-h-[500px] flex flex-col">
                     <div
                         class="p-6 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between bg-slate-50/30 dark:bg-slate-800/30">
                         <h2 class="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
@@ -309,44 +309,59 @@
                     <!-- Drills Drop List -->
                     <div id="plan-list" cdkDropList [cdkDropListData]="trainingDrills()"
                         [cdkDropListAutoScrollStep]="15" (cdkDropListDropped)="onDrop($event)"
-                        class="flex-1 p-6 space-y-4 bg-slate-50/10 dark:bg-slate-800/10 min-h-[400px]">
+                        class="flex-1 p-3 md:p-6 space-y-4 bg-slate-50/10 dark:bg-slate-800/10 md:min-h-[400px]">
                         @for (item of planItems(); let i = $index; track item.instanceId) {
                         <div cdkDrag [cdkDragData]="item" (cdkDragStarted)="onDragStarted()"
-                            class="group bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-3xl p-5 hover:border-green-400 hover:shadow-xl transition-all relative flex gap-6">
+                            class="group bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-3xl p-3 md:p-5 hover:border-green-400 hover:shadow-xl transition-all relative flex gap-2 md:gap-4">
                             <div *cdkDragPlaceholder class="custom-placeholder"></div>
 
-                            <!-- Drag Handle -->
-                            <div cdkDragHandle
-                                class="flex flex-col items-center justify-center text-slate-300 hover:text-green-500 cursor-grab active:cursor-grabbing transition-colors">
-                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                                    <path
-                                        d="M8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm0 7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm7-7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm0 7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z" />
-                                </svg>
+                            <div class="flex flex-col items-center shrink-0 -ml-1">
+                                <button type="button" (click)="moveDrill(i, -1)" [disabled]="i === 0"
+                                    [attr.aria-label]="'TRAINING_BUILDER.MOVE_UP' | translate"
+                                    class="w-11 h-11 flex items-center justify-center rounded-xl text-slate-500 dark:text-slate-400 enabled:hover:text-green-600 disabled:opacity-30 focus:outline-none focus:ring-4 focus:ring-green-500/20">
+                                    <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+                                    </svg>
+                                </button>
+                                <div cdkDragHandle
+                                    class="flex-1 flex items-center touch-none text-slate-300 hover:text-green-500 cursor-grab active:cursor-grabbing transition-colors">
+                                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                        <path
+                                            d="M8.5 10a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm0 7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm7-7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm0 7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z" />
+                                    </svg>
+                                </div>
+                                <button type="button" (click)="moveDrill(i, 1)" [disabled]="i === trainingDrills().length - 1"
+                                    [attr.aria-label]="'TRAINING_BUILDER.MOVE_DOWN' | translate"
+                                    class="w-11 h-11 flex items-center justify-center rounded-xl text-slate-500 dark:text-slate-400 enabled:hover:text-green-600 disabled:opacity-30 focus:outline-none focus:ring-4 focus:ring-green-500/20">
+                                    <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
                             </div>
 
                             <div class="flex-1 min-w-0">
-                                <div class="flex items-start justify-between gap-4 mb-6">
+                                <div class="flex items-start justify-between gap-2 md:gap-4 mb-3 md:mb-6">
                                     <div class="flex-1">
                                         <div class="flex items-center gap-3 mb-2">
                                             <span
-                                                class="w-7 h-7 rounded-full bg-slate-900 text-white text-[10px] font-black flex items-center justify-center shadow-lg shadow-slate-900/10">
+                                                class="w-7 h-7 rounded-full bg-slate-900 text-white text-xs font-black flex items-center justify-center shadow-lg shadow-slate-900/10">
                                                 {{ i + 1 }}
                                             </span>
                                             <h3
-                                                class="font-black text-slate-900 dark:text-white text-xl tracking-tight leading-none">
+                                                class="font-black text-slate-900 dark:text-white md:text-xl tracking-tight leading-tight">
                                                 {{ item.drill?.name ?? ((isCatalogLoaded() ?
                                                 'TRAINING_BUILDER.DRILL_UNAVAILABLE' : 'COMMON.LOADING') | translate)
                                                 }}</h3>
                                         </div>
                                         @if (item.drill) {
-                                        <div class="flex flex-wrap gap-2 pt-1 pl-10 mb-2">
-                                            <div class="flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-bold border"
+                                        <div class="flex flex-wrap gap-2 pt-1 md:pl-10 mb-2">
+                                            <div class="flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold border"
                                                 [class]="getCategoryStyle(item.drill.category)">
                                                 <span class="w-3.5 h-3.5 flex items-center"
                                                     [innerHTML]="getCategoryIcon(item.drill.category)"></span>
                                                 {{ ('DRILL.CATEGORIES.' + item.drill.category.toUpperCase()) | translate }}
                                             </div>
-                                            <div class="flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-bold border"
+                                            <div class="flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold border"
                                                 [class]="getLevelStyle(item.drill.level)">
                                                 <span class="w-3.5 h-3.5 flex items-center"
                                                     [innerHTML]="getLevelIcon(item.drill.level)"></span>
@@ -356,7 +371,7 @@
                                         </div>
                                         }
                                     </div>
-                                    <button (click)="removeDrill(i)"
+                                    <button (click)="removeDrill(i)" [attr.aria-label]="'TRAINING_BUILDER.REMOVE' | translate"
                                         class="text-slate-300 hover:text-rose-500 p-2 rounded-xl hover:bg-rose-50 dark:hover:bg-rose-900/20 transition-all">
                                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -365,10 +380,10 @@
                                     </button>
                                 </div>
 
-                                <div class="grid grid-cols-1 md:grid-cols-12 gap-6 pl-10">
+                                <div class="grid grid-cols-[6rem_1fr] md:grid-cols-12 gap-3 md:gap-6 md:pl-10">
                                     <div class="md:col-span-3">
                                         <label
-                                            class="block text-[10px] font-black text-slate-400 uppercase tracking-widest mb-1.5 ml-1">
+                                            class="block text-xs font-bold text-slate-500 dark:text-slate-400 mb-1.5 ml-1">
                                             {{ 'COMMON.DURATION' | translate }} ({{ 'COMMON.MIN'
                                             |
                                             translate }})
@@ -376,17 +391,17 @@
                                         <input type="number" [ngModel]="item.duration"
                                             (ngModelChange)="onDurationChange(i, $event)"
                                             (blur)="restoreDuration($event, item.duration)" min="1"
-                                            class="w-full px-4 py-2 bg-slate-50 dark:bg-slate-900 border-none rounded-xl text-sm font-black text-slate-800 dark:text-white outline-none focus:ring-2 focus:ring-green-500/20" />
+                                            class="w-full px-4 py-2 bg-slate-50 dark:bg-slate-900 border-none rounded-xl text-base md:text-sm font-black text-slate-800 dark:text-white outline-none focus:ring-2 focus:ring-green-500/20" />
                                     </div>
                                     <div class="md:col-span-9">
                                         <label
-                                            class="block text-[10px] font-black text-slate-400 uppercase tracking-widest mb-1.5 ml-1">
+                                            class="block text-xs font-bold text-slate-500 dark:text-slate-400 mb-1.5 ml-1">
                                             {{ 'COMMON.NOTES' | translate }}
                                         </label>
                                         <input type="text" [ngModel]="item.notes"
                                             (ngModelChange)="onNotesChange(i, $event)"
                                             [placeholder]="'TRAINING_BUILDER.NOTES_PLACEHOLDER' | translate"
-                                            class="w-full px-4 py-2 bg-slate-50 dark:bg-slate-900 border-none rounded-xl text-sm font-medium text-slate-600 dark:text-white outline-none focus:ring-2 focus:ring-green-500/20 placeholder:text-slate-400 dark:placeholder:text-slate-500" />
+                                            class="w-full px-4 py-2 bg-slate-50 dark:bg-slate-900 border-none rounded-xl text-base md:text-sm font-medium text-slate-600 dark:text-white outline-none focus:ring-2 focus:ring-green-500/20 placeholder:text-slate-400 dark:placeholder:text-slate-500" />
                                     </div>
                                 </div>
                             </div>
@@ -438,11 +453,24 @@
     @if (loadState() === 'ready') {
     <!-- Sticky Bottom Action Bar -->
     <div
-        class="fixed bottom-0 left-0 right-0 z-50 p-4 md:p-6 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 shadow-2xl animate-slide-up">
+        class="fixed bottom-0 left-0 right-0 z-40 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] md:p-6 bg-white/90 dark:bg-slate-950/90 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 shadow-2xl animate-slide-up">
+        <div class="lg:hidden max-w-7xl mx-auto mb-3 grid grid-cols-2 gap-1 p-1 rounded-2xl bg-slate-200/60 dark:bg-slate-800">
+            @for (pane of phonePanes; track pane) {
+            <button type="button" (click)="phonePane.set(pane)" [attr.aria-pressed]="phonePane() === pane"
+                class="px-3 py-3 rounded-xl text-sm font-bold transition-colors"
+                [class]="phonePane() === pane ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-600 dark:text-slate-300'">
+                @if (pane === 'drills') {
+                {{ 'TRAINING_BUILDER.DRILLS' | translate }}
+                } @else {
+                {{ 'TRAINING_BUILDER.PLAN' | translate }}: {{ trainingDrills().length }}, {{ totalDuration() }} {{ 'COMMON.MIN' | translate }}
+                }
+            </button>
+            }
+        </div>
         <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
-            <div class="hidden md:flex items-center gap-6">
+            <div class="hidden lg:flex items-center gap-6">
                 <div class="flex flex-col">
-                    <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">{{ 'COMMON.DURATION' |
+                    <span class="text-xs font-black text-slate-500 dark:text-slate-400 uppercase tracking-wider">{{ 'COMMON.DURATION' |
                         translate }}</span>
 
                     <span class="text-xl font-black text-slate-900 dark:text-white">{{ totalDuration() }}<span
@@ -451,18 +479,18 @@
                 </div>
                 <div class="h-8 w-px bg-slate-200 dark:bg-slate-700"></div>
                 <div class="flex flex-col">
-                    <span class="text-[10px] font-black text-slate-400 uppercase tracking-widest">{{
+                    <span class="text-xs font-black text-slate-500 dark:text-slate-400 uppercase tracking-wider">{{
                         'TRAINING_BUILDER.DRILLS' | translate }}</span>
                     <span class="text-xl font-black text-slate-900 dark:text-white">{{ trainingDrills().length }}</span>
                 </div>
             </div>
 
-            <div class="flex items-center gap-4 w-full md:w-auto">
+            <div class="flex items-center gap-4 w-full lg:w-auto">
                 <button (click)="resetBuilder()" [disabled]="isSaving()"
                     class="flex-1 md:flex-none px-8 py-3.5 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 font-bold hover:bg-slate-200 dark:hover:bg-slate-700 transition-all active:scale-95">
                     {{ 'COMMON.CANCEL' | translate }}
                 </button>
-                <button (click)="saveTraining()" [disabled]="!canSave()"
+                <button (click)="saveTraining()" [disabled]="isSaving()"
                     class="flex-[2] md:flex-none px-12 py-3.5 rounded-2xl bg-green-600 text-white font-bold shadow-xl shadow-green-500/30 hover:bg-green-700 disabled:opacity-50 disabled:cursor-not-allowed transition-all active:scale-95 flex items-center justify-center gap-2">
                     @if (isSaving()) {
                     <svg class="w-5 h-5 animate-spin" fill="none" viewBox="0 0 24 24">

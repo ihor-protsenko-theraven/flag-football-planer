@@ -1,11 +1,11 @@
-<div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-8 md:py-12">
+<div class="min-h-screen bg-slate-50 dark:bg-slate-950 py-6 md:py-12">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+    <div class="mb-5 md:mb-10 flex flex-col md:flex-row md:items-end justify-between gap-4 md:gap-6">
       <div class="space-y-2">
         <h1 class="text-3xl md:text-5xl font-display font-black text-slate-900 dark:text-white tracking-tight">
-          {{ (tab() === 'base' ? 'PLAYBOOKS.BASE_TITLE' : 'PLAYBOOKS.TITLE') | translate }}
+          {{ 'PLAYBOOKS.TITLE' | translate }}
         </h1>
-        <p class="text-slate-500 dark:text-slate-400 font-medium text-lg max-w-2xl">
+        <p class="text-slate-500 dark:text-slate-400 font-medium md:text-lg max-w-2xl">
           {{ (tab() === 'base' ? 'PLAYBOOKS.BASE_SUBTITLE' : 'PLAYBOOKS.SUBTITLE') | translate }}
         </p>
       </div>
@@ -21,11 +21,11 @@
         [queryParams]="isGuest() ? { returnUrl: APP_ROUTES.PLAYBOOKS } : {}"
         class="px-4 sm:px-5 py-3 rounded-xl text-sm font-bold transition-colors"
         [class]="tab() === 'mine' ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
-        [attr.aria-current]="tab() === 'mine' ? 'page' : null">{{ 'PLAYBOOKS.TITLE' | translate }}</a>
+        [attr.aria-current]="tab() === 'mine' ? 'page' : null">{{ 'COMMON.MINE' | translate }}</a>
       <a [routerLink]="APP_ROUTES.PLAYBOOKS" [queryParams]="{ tab: 'base' }"
         class="px-4 sm:px-5 py-3 rounded-xl text-sm font-bold transition-colors"
         [class]="tab() === 'base' ? 'bg-white dark:bg-slate-900 text-green-700 dark:text-green-400 shadow-sm' : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'"
-        [attr.aria-current]="tab() === 'base' ? 'page' : null">{{ 'PLAYBOOKS.BASE_TITLE' | translate }}</a>
+        [attr.aria-current]="tab() === 'base' ? 'page' : null">{{ 'COMMON.BASE' | translate }}</a>
     </nav>
 
     @if (state().status === 'error') {

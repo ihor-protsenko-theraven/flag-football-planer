@@ -16,6 +16,7 @@ import { ToastService } from '../../services/toast.service';
 import { LocalizedPlayPipe } from '../../core/pipes/localized-play.pipe';
 import { resolveImageUrl } from '../../core/utils/image-url';
 import { APP_ROUTES } from '../../core/constants/routes';
+import { localizedName, PageTitleStrategy } from '../../core/page-title.strategy';
 
 @Component({
   selector: 'app-combination-detail',
@@ -33,6 +34,8 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
   private readonly playbookBuilder = inject(PlaybookBuilderService);
   private readonly toast = inject(ToastService);
   private readonly translate = inject(TranslateService);
+
+  private readonly pageTitle = inject(PageTitleStrategy);
 
   private destroy$ = new Subject<void>();
   /** Unsaved play from the admin editor; when set, nothing is loaded. */
@@ -85,6 +88,7 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
     ).subscribe(play => {
       this.play.set(play || null);
       this.loader.set(false);
+      if (play) this.pageTitle.setName(lang => localizedName(play.translations, lang));
       if (!play && !this.hasError()) this.goBack();
     });
   }
@@ -97,7 +101,7 @@ export class PlayDetailComponent implements OnInit, OnDestroy {
   }
 
   openDrill(id: string): void {
-    if (!this.previewPlay()) this.router.navigate([APP_ROUTES.CATALOG_DETAIL(id)]);
+    if (!this.previewPlay()) this.router.navigate([APP_ROUTES.DRILL_DETAIL(id)]);
   }
 
   /** Adds the play to the draft of a new playbook, which waits in the builder. */
