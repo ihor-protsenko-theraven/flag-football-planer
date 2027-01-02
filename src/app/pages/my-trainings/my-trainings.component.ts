@@ -2,7 +2,7 @@ import { takeUntilDestroyed, toObservable, toSignal } from '@angular/core/rxjs-i
 import { LoadErrorComponent } from '../../components/load-error/load-error.component';
 import {ChangeDetectionStrategy, Component, computed, DestroyRef, inject, OnInit, signal} from '@angular/core';
 import {FormsModule} from '@angular/forms';
-import {ActivatedRoute, Params, RouterModule} from '@angular/router';
+import {ActivatedRoute, Params, Router, RouterModule} from '@angular/router';
 import {BehaviorSubject, catchError, combineLatest, filter, map, of, switchMap} from 'rxjs';
 import {TranslateModule, TranslateService} from '@ngx-translate/core';
 import {SafeHtml} from '@angular/platform-browser';
@@ -11,7 +11,8 @@ import {TrainingService} from '../../services/training/training.service';
 import {ConfirmationService} from '../../services/confirmation.service';
 import {DrillUiService} from '../../services/drill/drill-ui.service';
 import {SkeletonCardComponent} from '../../components/skeleton-card/skeleton-card.component';
-import {BASE_SETS, baseSetIndex, BaseSet, isBaseTraining, Training} from '../../models/training.model';
+import {TrainingCalendarComponent} from '../../components/training-calendar/training-calendar.component';
+import {BASE_SETS, baseSetIndex, BaseSet, isBaseTraining, isDay, todayKey, Training} from '../../models/training.model';
 import {DRILL_LEVELS, DrillLevel} from '../../models/drill.model';
 import {ToastService} from '../../services/toast.service';
 import {APP_ROUTES} from '../../core/constants/routes';
@@ -19,7 +20,7 @@ import {APP_ROUTES} from '../../core/constants/routes';
 @Component({
   selector: 'app-my-trainings',
   standalone: true,
-  imports: [RouterModule, TranslateModule, FormsModule, SkeletonCardComponent, LoadErrorComponent],
+  imports: [RouterModule, TranslateModule, FormsModule, SkeletonCardComponent, LoadErrorComponent, TrainingCalendarComponent],
   templateUrl: './my-trainings.component.html',
   styles: [`
     .line-clamp-2 {
@@ -42,6 +43,7 @@ export class MyTrainingsComponent implements OnInit {
   private readonly drillUi = inject(DrillUiService);
   private readonly toastService = inject(ToastService);
 
+  private readonly router = inject(Router);
   private readonly queryParams = toSignal(inject(ActivatedRoute).queryParamMap);
   private readonly requestedTab = computed(() => this.queryParams()?.get('tab'));
   readonly baseSets = BASE_SETS;
@@ -53,6 +55,12 @@ export class MyTrainingsComponent implements OnInit {
   readonly tab = computed<'mine' | 'base' | undefined>(() => {
     if (!this.trainingService.viewer()) return undefined;
     return this.isGuest() || this.requestedTab() === 'base' ? 'base' : 'mine';
+  });
+  readonly isCalendar = computed(() => this.tab() === 'mine' && this.queryParams()?.get('view') === 'calendar');
+  readonly today = todayKey();
+  readonly calendarDay = computed(() => {
+    const day = this.queryParams()?.get('day');
+    return isDay(day) ? day : this.today;
   });
   private readonly tab$ = toObservable(this.tab).pipe(filter(tab => tab !== undefined));
 
@@ -114,6 +122,10 @@ export class MyTrainingsComponent implements OnInit {
     });
   }
 
+  showDay(day: string): void {
+    this.router.navigate([APP_ROUTES.TRAININGS], { queryParams: { view: 'calendar', day }, replaceUrl: true });
+  }
+
   setLink(set?: BaseSet): Params { return set ? { tab: 'base', set } : { tab: 'base' }; }
 
   /** Which base set the card belongs to, for its caption. */
@@ -162,7 +174,8 @@ export class MyTrainingsComponent implements OnInit {
       const dateStr = new Intl.DateTimeFormat(lang, {
         weekday: 'short',
         month: 'short',
-        day: 'numeric'
+        day: 'numeric',
+        timeZone: 'UTC'  // The form date is saved as UTC midnight
       }).format(dateObj);
 
       return training.scheduledTime

@@ -1,6 +1,6 @@
 import { computed, Injectable, signal } from '@angular/core';
 import { Drill, DrillLevel } from '../../models/drill.model';
-import { BuilderDrill, Training, TrainingDrill } from '../../models/training.model';
+import { BuilderDrill, scheduledDay, Training, TrainingDrill } from '../../models/training.model';
 import { DraftStore } from '../plans/draft-store';
 
 export type { DraftSlot, DraftStatus } from '../plans/draft-store';
@@ -25,13 +25,11 @@ const EMPTY_DRAFT: DraftContent = {
 
 /** Converts a saved training to what the builder form edits. */
 export function toDraftContent(training: Training): DraftContent {
-  const date = training.scheduledDate ? new Date(training.scheduledDate) : null;
   return {
     name: training.name,
     description: training.description ?? '',
     level: training.level ?? 'beginner',
-    // The form date is saved as UTC midnight, so it has to be read back in UTC
-    scheduledDate: date && !isNaN(date.getTime()) ? date.toISOString().slice(0, 10) : '',
+    scheduledDate: scheduledDay(training),
     scheduledTime: training.scheduledTime ?? '',
     drills: [...training.drills].sort((a, b) => a.order - b.order)
   };

@@ -49,13 +49,13 @@ describe('TrainingBuilderComponent', () => {
     confirm.mockReturnValue(of(true));
   });
 
-  function setup(mode?: 'edit' | 'copy'): void {
+  function setup(mode?: 'edit' | 'copy', query: Record<string, string> = {}): void {
     TestBed.configureTestingModule({
       providers: [
         provideRouter([]),
         provideTranslateService({ lang: 'en' }),
         { provide: ActivatedRoute, useValue: {
-          snapshot: { data: mode ? { mode } : {}, paramMap: convertToParamMap(mode ? { id: 'a' } : {}) }
+          snapshot: { data: mode ? { mode } : {}, paramMap: convertToParamMap(mode ? { id: 'a' } : {}), queryParamMap: convertToParamMap(query) }
         } },
         { provide: TrainingService, useValue: {
           createTraining: create, updateTraining: update, loadTraining: load, checkCanManage: canManage, newIdentity: () => ({ ...identity })
@@ -272,5 +272,18 @@ describe('TrainingBuilderComponent', () => {
     expect(component.trainingDrills().map(item => item.drillId)).toEqual(['other', 'known']);
     component.moveDrill(0, -1);
     expect(component.trainingDrills().map(item => item.drillId)).toEqual(['other', 'known']);
+  });
+
+  it('plans a new training for the day chosen in the calendar', () => {
+    setup(undefined, { date: '2027-01-15' });
+    TestBed.tick();
+    expect(component.scheduledDate()).toBe('2027-01-15');
+    expect(navigate).toHaveBeenCalledWith([], expect.objectContaining({ queryParams: {}, replaceUrl: true }));
+  });
+
+  it('ignores a day that does not exist', () => {
+    setup(undefined, { date: '2027-02-30' });
+    TestBed.tick();
+    expect(component.scheduledDate()).toBe('');
   });
 });

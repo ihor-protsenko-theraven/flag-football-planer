@@ -21,6 +21,27 @@ export type TrainingInput = Omit<Training, 'id' | 'createdAt'>;
 
 export type TrainingIdentity = PlanIdentity;
 
+/** `yyyy-mm-dd` of a date kept as UTC midnight, which is how the form date is saved. */
+export const dayKey = (date: Date): string => date.toISOString().slice(0, 10);
+
+export const addDays = (day: string, count: number): string => {
+  const date = new Date(day);
+  date.setUTCDate(date.getUTCDate() + count);
+  return dayKey(date);
+};
+
+/** Checks a day that came from a link. */
+export const isDay = (value: string | null | undefined): value is string =>
+  !!value && /^\d{4}-\d{2}-\d{2}$/.test(value) && !isNaN(Date.parse(value)) && dayKey(new Date(value)) === value;
+
+/** The coach's own calendar day. */
+export const todayKey = (now = new Date()): string =>
+  dayKey(new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate())));
+
+/** The day a training is planned for; empty when there is none or the stored date is broken. */
+export const scheduledDay = ({ scheduledDate }: Pick<Training, 'scheduledDate'>): string =>
+  scheduledDate && !isNaN(scheduledDate.getTime()) ? dayKey(scheduledDate) : '';
+
 export interface TrainingDrill {
   instanceId?: string;  // Unique ID for this drill instance (UI only, not saved to DB)
   drillId: string;  // Reference to the catalog drill
