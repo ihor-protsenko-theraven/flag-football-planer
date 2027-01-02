@@ -3208,5 +3208,697 @@
       }
     },
     "createdAt": "2027-01-02T13:00:00.000Z"
+  },
+  {
+    "id": "add-01",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/add-01.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Two Crosses, Three Hitches",
+        "description": "Receivers cross in pairs on both sides. Three of them stop at 6 yards, and Z keeps going down the sideline.",
+        "keyPoints": [
+          "Z: crosses under X to the outside, then straight up the left sideline.",
+          "X: in over Z, hitch at 6 yards.",
+          "C: to the right, hitch at 5 yards.",
+          "Y: in to the middle, hitch at 6 yards.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Two Crosses, Three Hitches",
+        "description": "Ресивери перехрещуються парами з обох боків. Троє зупиняються на 6 ярдах, а Z біжить далі вздовж бічної.",
+        "keyPoints": [
+          "Z: виходить назовні під X, далі прямо вгору вздовж лівої бічної.",
+          "X: усередину над Z, хітч на 6 ярдах.",
+          "C: праворуч, хітч на 5 ярдах.",
+          "Y: усередину до центру, хітч на 6 ярдах.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:19.000Z"
+  },
+  {
+    "id": "add-02",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/add-02.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "X Go, Three Short Stops",
+        "description": "Three receivers stop at 5 to 6 yards and hold the defense low, and X is alone with a corner on the left.",
+        "keyPoints": [
+          "X: runs deep to the left.",
+          "C: hook to the left at 6 yards.",
+          "Z: starts to the right, hooks back inside at 5 yards.",
+          "Y: comes inside and stops at 6 yards, right above Z.",
+          "Y stops and turns to the QB: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "X Go, Three Short Stops",
+        "description": "Троє ресиверів зупиняються на 5–6 ярдах і тримають захист унизу, а X лишається ліворуч сам на сам із корнером.",
+        "keyPoints": [
+          "X: прямо вглиб ліворуч.",
+          "C: хук ліворуч на 6 ярдах.",
+          "Z: починає праворуч, хук назад усередину на 5 ярдах.",
+          "Y: іде всередину і зупиняється на 6 ярдах, просто над Z.",
+          "Y зупиняється обличчям до квотербека: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:18.000Z"
+  },
+  {
+    "id": "add-03",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-03.webp",
+    "personnel": "5v5",
+    "formation": "Tight",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Tight Arrows, Post-Corner",
+        "description": "Everyone starts next to the center. Three short routes pull the defense down, and Y fakes the post and runs to the right corner.",
+        "keyPoints": [
+          "Y: one step to the post, then corner at 6 yards.",
+          "X: crosses to the right at 4 yards.",
+          "Z: short to the left at 4 yards.",
+          "C: slant to the left at 5 yards.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Tight Arrows, Post-Corner",
+        "description": "Усі стартують поруч із центром. Три короткі маршрути стягують захист униз, а Y показує пост і тікає в правий кут.",
+        "keyPoints": [
+          "Y: крок на пост, далі корнер із 6 ярдів.",
+          "X: через поле праворуч на 4 ярдах.",
+          "Z: коротко ліворуч на 4 ярдах.",
+          "C: слент ліворуч на 5 ярдах.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:17.000Z"
+  },
+  {
+    "id": "add-04",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-04.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Three Comebacks, Z Option",
+        "description": "Three receivers come back at 9 yards, and Z reads the safety at the goal line: left or right.",
+        "keyPoints": [
+          "Z: straight for 10 yards, then to the side the safety has left open.",
+          "X: comeback to the sideline at 9 yards.",
+          "C: hook at 9 yards.",
+          "Y: comeback to the sideline at 9 yards.",
+          "QB: waits for the break of Z before the throw."
+        ]
+      },
+      "uk": {
+        "name": "Three Comebacks, Z Option",
+        "description": "Троє ресиверів повертаються на 9 ярдах, а Z біля залікової читає сейфті й тікає ліворуч або праворуч.",
+        "keyPoints": [
+          "Z: 10 ярдів прямо, далі в той бік, який сейфті лишив вільним.",
+          "X: камбек до бічної на 9 ярдах.",
+          "C: хук на 9 ярдах.",
+          "Y: камбек до бічної на 9 ярдах.",
+          "QB: кидає лише після того, як Z обрав бік."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:16.000Z"
+  },
+  {
+    "id": "add-05",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-05.webp",
+    "personnel": "5v5",
+    "formation": "Tight",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Tight Flood Right",
+        "description": "A tight line, and three receivers end up on the right at three depths.",
+        "keyPoints": [
+          "Y: corner to the right at 6 yards.",
+          "Z: hook at 6 yards.",
+          "X: crosses to the right at 4 yards.",
+          "C: flat to the left at 3 yards.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Tight Flood Right",
+        "description": "Тісна лінія, а праворуч виходять троє ресиверів на трьох глибинах.",
+        "keyPoints": [
+          "Y: корнер праворуч на 6 ярдах.",
+          "Z: хук на 6 ярдах.",
+          "X: через поле праворуч на 4 ярдах.",
+          "C: флет ліворуч на 3 ярдах.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:15.000Z"
+  },
+  {
+    "id": "add-06",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-06.webp",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Trips Left: Long Cross",
+        "description": "Three receivers on the left, but the ball goes to the right: Z runs across the whole field behind the linebackers.",
+        "keyPoints": [
+          "Z: 5 yards straight, then deep across to the right corner.",
+          "X: runs deep to the left.",
+          "Y: hook at 6 yards.",
+          "C: flat slant to the right at 4 yards, pulls the corner down."
+        ]
+      },
+      "uk": {
+        "name": "Trips Left: Long Cross",
+        "description": "Троє ресиверів ліворуч, але м’яч летить праворуч: Z перетинає все поле за спинами лайнбекерів.",
+        "keyPoints": [
+          "Z: 5 ярдів прямо, далі глибоко через поле в правий кут.",
+          "X: прямо вглиб ліворуч.",
+          "Y: хук на 6 ярдах.",
+          "C: пологий слент праворуч на 4 ярдах, тягне корнера вниз."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:14.000Z"
+  },
+  {
+    "id": "add-07",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-07.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "End Zone Out behind the Cross",
+        "description": "Y crosses to the left and takes his defender away, and Z breaks out into the space behind him.",
+        "keyPoints": [
+          "Z: 11 yards straight, out to the right in the end zone.",
+          "Y: crosses the field to the left at 7 yards.",
+          "C: hook at 8 yards.",
+          "X: runs deep to the left.",
+          "The pass leaves the hand before Z turns: he catches it near the sideline."
+        ]
+      },
+      "uk": {
+        "name": "End Zone Out behind the Cross",
+        "description": "Y біжить через поле ліворуч і забирає свого захисника, а Z робить аут у звільнене місце.",
+        "keyPoints": [
+          "Z: 11 ярдів прямо, аут праворуч у заліковій.",
+          "Y: через поле ліворуч на 7 ярдах.",
+          "C: хук на 8 ярдах.",
+          "X: прямо вглиб ліворуч.",
+          "Пас вилітає ще до повороту Z: він ловить його біля бічної."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:13.000Z"
+  },
+  {
+    "id": "add-08",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/add-08.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Deep Cross over the Whip",
+        "description": "X and Y cross deep, Z wheels up the left sideline, and the center whips underneath.",
+        "keyPoints": [
+          "X: deep cross to the right, 12 yards at the end.",
+          "Y: post to the left at 5 yards.",
+          "Z: wheel to the left.",
+          "C: shows the right, whips to the left at 5 yards.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Deep Cross over the Whip",
+        "description": "X та Y перехрещуються на глибині, Z іде вілом уздовж лівої бічної, а центр робить віп унизу.",
+        "keyPoints": [
+          "X: глибоко через поле праворуч, у кінці 12 ярдів.",
+          "Y: пост ліворуч на 5 ярдах.",
+          "Z: віл ліворуч.",
+          "C: показує праворуч, віп ліворуч на 5 ярдах.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:12.000Z"
+  },
+  {
+    "id": "add-09",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-09.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Three Levels on the Right Sideline",
+        "description": "Y runs deep, Z breaks out at the goal line, and the center breaks out at 5 yards: one cornerback cannot cover all three.",
+        "keyPoints": [
+          "Z: out to the right at 10 yards.",
+          "Y: runs deep to the right.",
+          "C: out to the right at 5 yards.",
+          "X: short post at 9 yards, holds the safety."
+        ]
+      },
+      "uk": {
+        "name": "Three Levels on the Right Sideline",
+        "description": "Y біжить углиб, Z робить аут на лінії залікової, центр — на 5 ярдах: один корнер трьох не закриє.",
+        "keyPoints": [
+          "Z: аут праворуч на 10 ярдах.",
+          "Y: прямо вглиб праворуч.",
+          "C: аут праворуч на 5 ярдах.",
+          "X: короткий пост на 9 ярдах, тримає сейфті."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:11.000Z"
+  },
+  {
+    "id": "add-12",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-12.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Orbit Flat under Three Deep",
+        "description": "Three receivers run into the end zone and clear the short zone, and X loops behind the center to the right flat.",
+        "keyPoints": [
+          "X: starts after the snap, runs behind the center, flat to the right.",
+          "C: deep to the left corner.",
+          "Z: deep to the post on the left.",
+          "Y: runs deep to the right.",
+          "If a defender chases X across the field, throw deep to Z."
+        ]
+      },
+      "uk": {
+        "name": "Orbit Flat under Three Deep",
+        "description": "Троє ресиверів біжать у залікову і звільняють коротку зону, а X оббігає центра ззаду і виходить у правий флет.",
+        "keyPoints": [
+          "X: рушає після снепу, біжить за спиною центра, флет праворуч.",
+          "C: глибоко в лівий кут.",
+          "Z: глибоко на пост ліворуч.",
+          "Y: прямо вглиб праворуч.",
+          "Якщо захисник женеться за X через усе поле, кидайте вглиб на Z."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:10.000Z"
+  },
+  {
+    "id": "add-14",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/add-14.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Long Cross, Deep Split",
+        "description": "X crosses the whole field at 6 yards, and above him Z and Y break to opposite sides of the end zone.",
+        "keyPoints": [
+          "X: crosses the field to the right at 6 yards.",
+          "Z: in to the left at 13 yards.",
+          "Y: 5 yards straight, step inside, then out at 13 yards.",
+          "C: slant to the left at 6 yards.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Long Cross, Deep Split",
+        "description": "X перетинає все поле на 6 ярдах, а над ним Z та Y розбігаються в різні боки залікової.",
+        "keyPoints": [
+          "X: через поле праворуч на 6 ярдах.",
+          "Z: ін ліворуч на 13 ярдах.",
+          "Y: 5 ярдів прямо, крок усередину, далі аут на 13 ярдах.",
+          "C: слент ліворуч на 6 ярдах.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:09.000Z"
+  },
+  {
+    "id": "add-15",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/add-15.webp",
+    "personnel": "5v5",
+    "formation": "Tight",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Roll Left, Everyone Right",
+        "description": "Three receivers run to the right, the QB rolls to the left, and Z turns back to his side.",
+        "keyPoints": [
+          "QB: rolls out to the left.",
+          "Z: 6 yards to the right, then deep to the left corner.",
+          "C: deep to the right corner.",
+          "Y: short to the right at 5 yards.",
+          "X: behind the center, swing to the right."
+        ]
+      },
+      "uk": {
+        "name": "Roll Left, Everyone Right",
+        "description": "Троє ресиверів біжать праворуч, квотербек викочується ліворуч, а Z розвертається в його бік.",
+        "keyPoints": [
+          "QB: викочується ліворуч.",
+          "Z: 6 ярдів праворуч, далі глибоко в лівий кут.",
+          "C: глибоко в правий кут.",
+          "Y: коротко праворуч на 5 ярдах.",
+          "X: за спиною центра, свінг праворуч."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:08.000Z"
+  },
+  {
+    "id": "add-16",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-16.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Motion Flat behind Crossers",
+        "description": "Y goes in motion behind the line, and the center and X cross in front of his defender.",
+        "keyPoints": [
+          "Y: motion to the left, flat to the left sideline.",
+          "C: post to the left at 5 yards.",
+          "X: in over the center, hook at 9 yards.",
+          "Z: corner to the right at 6 yards.",
+          "Only one player moves at the snap, and not forward.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Motion Flat behind Crossers",
+        "description": "Y іде моушном за лінією, а центр та X перехрещуються перед його захисником.",
+        "keyPoints": [
+          "Y: моушн ліворуч, флет до лівої бічної.",
+          "C: пост ліворуч на 5 ярдах.",
+          "X: усередину над центром, хук на 9 ярдах.",
+          "Z: корнер праворуч на 6 ярдах.",
+          "У момент снепу рухається лише один гравець, і не вперед.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:07.000Z"
+  },
+  {
+    "id": "add-17",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/add-17.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Z Motion, X Drag",
+        "description": "Z runs in motion to the left, the defense moves with him, and X drags across to the right at 5 yards.",
+        "keyPoints": [
+          "X: crosses the field to the right at 5 yards.",
+          "Z: motion to the left, short wheel.",
+          "Y: post-corner to the right, 12 yards.",
+          "C: post to the left at 5 yards.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "Z Motion, X Drag",
+        "description": "Z біжить моушном ліворуч, захист зсувається за ним, а X виходить через поле праворуч на 5 ярдах.",
+        "keyPoints": [
+          "X: через поле праворуч на 5 ярдах.",
+          "Z: моушн ліворуч, короткий віл.",
+          "Y: пост-корнер праворуч, 12 ярдів.",
+          "C: пост ліворуч на 5 ярдах.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:06.000Z"
+  },
+  {
+    "id": "add-18",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/add-18.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Y Motion, Slot Corner",
+        "description": "Y motions to the left side, where three receivers now stand, and Z cuts from there deep to the right corner.",
+        "keyPoints": [
+          "Z: 6 yards straight, then deep to the right.",
+          "X: crosses to the right under Z at 7 yards.",
+          "C: post to the left at 5 yards.",
+          "Y: motion to the left, wheel up the sideline.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "Y Motion, Slot Corner",
+        "description": "Y переходить моушном ліворуч, де тепер троє ресиверів, а Z іде звідти глибоко в правий кут.",
+        "keyPoints": [
+          "Z: 6 ярдів прямо, далі глибоко праворуч.",
+          "X: через поле праворуч під Z на 7 ярдах.",
+          "C: пост ліворуч на 5 ярдах.",
+          "Y: моушн ліворуч, віл угору вздовж бічної.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:05.000Z"
+  },
+  {
+    "id": "add-19",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/add-19.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Snap to Z, Toss Back, Wheel Left",
+        "description": "The snap goes sideways to Z, he tosses the ball back to the QB and wheels up the left sideline.",
+        "keyPoints": [
+          "Z: takes the snap (1), tosses back to the QB (2), wheel to the left.",
+          "QB: stands deeper than Z, otherwise the toss is a forward pass.",
+          "X: crosses the field to the right at 6 yards.",
+          "Y: post to the left at 8 yards.",
+          "C: hook at 6 yards.",
+          "Only one forward pass per play: everything before it goes sideways or back.",
+          "The player who takes the snap may not run past the line himself."
+        ]
+      },
+      "uk": {
+        "name": "Snap to Z, Toss Back, Wheel Left",
+        "description": "Снеп іде вбік на Z, він повертає м’яч квотербеку і тікає вілом уздовж лівої бічної.",
+        "keyPoints": [
+          "Z: приймає снеп (1), пас назад на квотербека (2), віл ліворуч.",
+          "QB: стоїть глибше за Z, інакше це вже пас уперед.",
+          "X: через поле праворуч на 6 ярдах.",
+          "Y: пост ліворуч на 8 ярдах.",
+          "C: хук на 6 ярдах.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад.",
+          "Хто отримав снеп, сам за лінію бігти не може."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:04.000Z"
+  },
+  {
+    "id": "add-20",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/add-20.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Toss Back, Wheel the Other Way",
+        "description": "Z takes the snap, returns the ball to the QB and loops behind everyone to the right sideline, while Y and the center cross deep.",
+        "keyPoints": [
+          "Z: takes the snap (1), tosses back to the QB (2), wheel to the right.",
+          "C: corner to the right at 5 yards.",
+          "Y: post to the left at 5 yards.",
+          "X: drops back, a safe pass if nobody is open.",
+          "Only one forward pass per play: everything before it goes sideways or back.",
+          "The player who takes the snap may not run past the line himself."
+        ]
+      },
+      "uk": {
+        "name": "Toss Back, Wheel the Other Way",
+        "description": "Z приймає снеп, повертає м’яч квотербеку й оббігає всіх ззаду до правої бічної, а Y і центр перехрещуються на глибині.",
+        "keyPoints": [
+          "Z: приймає снеп (1), пас назад на квотербека (2), віл праворуч.",
+          "C: корнер праворуч на 5 ярдах.",
+          "Y: пост ліворуч на 5 ярдах.",
+          "X: відходить назад, безпечний пас, якщо всі закриті.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад.",
+          "Хто отримав снеп, сам за лінію бігти не може."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:03.000Z"
+  },
+  {
+    "id": "add-21",
+    "category": "trick_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-21.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Toss Back, Center Swing",
+        "description": "The ball goes to Z and back to the QB, and meanwhile the center loops behind them to the empty right side.",
+        "keyPoints": [
+          "C: snaps to Z (1), loops behind him to the right and waits for the pass.",
+          "Z: tosses back to the QB (2), then in to the left at 5 yards.",
+          "X: runs deep to the left.",
+          "Y: runs deep and takes the cornerback away.",
+          "Only one forward pass per play: everything before it goes sideways or back.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Toss Back, Center Swing",
+        "description": "М’яч іде на Z і назад квотербеку, а центр тим часом оббігає їх ззаду на порожній правий бік.",
+        "keyPoints": [
+          "C: снеп на Z (1), оббігає його ззаду праворуч і чекає на пас.",
+          "Z: пас назад на квотербека (2), далі ін ліворуч на 5 ярдах.",
+          "X: прямо вглиб ліворуч.",
+          "Y: біжить углиб і забирає корнера.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:02.000Z"
+  },
+  {
+    "id": "add-22",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/add-22.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Triple Toss, Y Option",
+        "description": "Three sideways or backward passes: Z, the QB, then Y, who comes around from the right and decides to run or throw.",
+        "keyPoints": [
+          "Z: takes the snap (1), tosses to the QB (2), then hook at 7 yards.",
+          "QB: tosses sideways or back to Y (3), runs to the right.",
+          "Y: takes the ball on the move, runs left or throws to X or Z.",
+          "X: runs deep to the left.",
+          "C: corner to the right at 5 yards.",
+          "Only one forward pass per play: everything before it goes sideways or back.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Triple Toss, Y Option",
+        "description": "Три паси вбік або назад: Z, квотербек і Y, який оббігає справа і сам вирішує, бігти чи кидати.",
+        "keyPoints": [
+          "Z: приймає снеп (1), пас на квотербека (2), далі хук на 7 ярдах.",
+          "QB: пас убік або назад на Y (3), біжить праворуч.",
+          "Y: бере м’яч на ходу, біжить ліворуч або кидає на X чи Z.",
+          "X: прямо вглиб ліворуч.",
+          "C: корнер праворуч на 5 ярдах.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:01.000Z"
+  },
+  {
+    "id": "add-23",
+    "category": "trick_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/add-23.webp",
+    "personnel": "5v5",
+    "formation": "Under Center",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Throw Back to X, QB Slips Out",
+        "description": "The QB stands right behind the center, throws back to X and becomes a receiver on the left.",
+        "keyPoints": [
+          "X: two steps back, takes the pass and throws.",
+          "QB: throws back to X, then short to the left at 5 yards.",
+          "Z: post to the left at 6 yards.",
+          "C: runs deep.",
+          "Y: runs deep to the right.",
+          "Only one forward pass per play: everything before it goes sideways or back."
+        ]
+      },
+      "uk": {
+        "name": "Throw Back to X, QB Slips Out",
+        "description": "Квотербек стоїть просто за центром, віддає пас назад на X і сам стає ресивером ліворуч.",
+        "keyPoints": [
+          "X: два кроки назад, приймає пас і кидає.",
+          "QB: пас назад на X, далі коротко ліворуч на 5 ярдах.",
+          "Z: пост ліворуч на 6 ярдах.",
+          "C: прямо вглиб.",
+          "Y: прямо вглиб праворуч.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T14:00:00.000Z"
   }
 ]

@@ -51,6 +51,14 @@ export const PLAYS_COMPLEXITIES: { value: PlayComplexity; label: string; transla
   { value: 'pro', label: 'Pro', translationKey: 'COMBINATIONS.COMPLEXITY.PRO' },
 ];
 
+/** Formats played in Ukraine: the choices of the catalogue filter. */
+export type PlayFormat = '5v5' | '4v4';
+
+export const PLAYS_FORMATS: { value: PlayFormat; translationKey: string }[] = [
+  { value: '5v5', translationKey: 'COMBINATIONS.FORMATS.FIVE' },
+  { value: '4v4', translationKey: 'COMBINATIONS.FORMATS.FOUR' }
+];
+
 export const PLAYS_PERSONNEL: { value: string; label: string }[] = [
   { value: '5v5', label: '5 vs 5' },
   { value: '4v4', label: '4 vs 4' },

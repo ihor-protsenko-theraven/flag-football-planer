@@ -38,4 +38,20 @@ describe('PlaysService loading', () => {
     expect(service.state().status).toBe('ready');
     expect(service.plays().map(play => play.name)).toEqual(['Slant']);
   });
+
+  it('filters plays by format together with the other filters', () => {
+    const service = TestBed.inject(PlaysService);
+    const play = (id: string, personnel: string, category: string) => ({
+      id, data: () => ({ personnel, category, translations: { en: { name: id } } })
+    });
+    sdk.success({ docs: [
+      play('five-pass', '5v5', 'pass_play'), play('four-pass', '4v4', 'pass_play'), play('four-run', '4v4', 'run_play')
+    ] });
+    const ids = (...args: Parameters<PlaysService['filterAndSearchPlays']>) =>
+      service.filterAndSearchPlays(...args).map(found => found.id);
+
+    expect(ids('', 'all', 'all', '4v4')).toEqual(['four-pass', 'four-run']);
+    expect(ids('', 'pass_play', 'all', '4v4')).toEqual(['four-pass']);
+    expect(ids('', 'all', 'all', 'all')).toHaveLength(3);
+  });
 });

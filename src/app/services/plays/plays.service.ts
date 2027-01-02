@@ -17,7 +17,7 @@ import {
   QuerySnapshot,
   updateDoc
 } from 'firebase/firestore';
-import { FirestorePlays, Play, PlayCategory, PlayComplexity } from '../../models/plays.model';
+import { FirestorePlays, Play, PlayCategory, PlayComplexity, PlayFormat } from '../../models/plays.model';
 import { CrudService } from '../../core/interfaces/crud-service.interface';
 
 @Injectable({
@@ -164,7 +164,8 @@ export class PlaysService implements CrudService<FirestorePlays> {
   filterAndSearchPlays(
     searchQuery?: string,
     category?: PlayCategory | 'all',
-    complexity?: PlayComplexity | 'all'
+    complexity?: PlayComplexity | 'all',
+    format?: PlayFormat | 'all'
   ): Play[] {
     const items = this.plays();
     let filtered = [...items];
@@ -183,6 +184,10 @@ export class PlaysService implements CrudService<FirestorePlays> {
 
     if (complexity && complexity !== 'all') {
       filtered = filtered.filter(play => play.complexity === complexity);
+    }
+
+    if (format && format !== 'all') {
+      filtered = filtered.filter(play => play.personnel === format);
     }
 
     return filtered;
