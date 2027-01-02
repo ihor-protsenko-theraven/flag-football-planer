@@ -32,6 +32,8 @@ export abstract class DraftStore<TContent> {
   private readonly auth = inject(AuthService);
   private base = '';
 
+  /** False until the session is known: the stored draft is loaded only then and replaces the form. */
+  readonly isReady = computed(() => this.owner() !== undefined);
   readonly slot = this._slot.asReadonly();
   readonly draftStatus = this._status.asReadonly();
 

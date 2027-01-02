@@ -1,7 +1,7 @@
 import { Component, computed, DestroyRef, inject, OnInit, signal, ViewEncapsulation, ChangeDetectionStrategy } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
+import { takeUntilDestroyed, toObservable } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterModule } from '@angular/router';
 import { CdkDragDrop, DragDropModule } from '@angular/cdk/drag-drop';
 import { filter, finalize, map, of, switchMap, take, TimeoutError } from 'rxjs';
@@ -17,7 +17,7 @@ import { DraftSlot, toDraftContent, TrainingBuilderService } from '../../service
 import { ToastService } from '../../services/toast.service';
 import { APP_ROUTES } from '../../core/constants/routes';
 
-import { BuilderDrill, Training, TrainingInput } from '../../models/training.model';
+import { BuilderDrill, isDay, Training, TrainingInput } from '../../models/training.model';
 import { Drill, DRILL_CATEGORIES, DRILL_LEVELS, DrillCategory, DrillLevel } from '../../models/drill.model';
 
 @Component({
@@ -97,6 +97,8 @@ export class TrainingBuilderComponent implements OnInit {
     edit: 'TRAINING_BUILDER.EDIT_TITLE',
     copy: 'TRAINING_BUILDER.COPY_TITLE'
   }[this.mode];
+
+  private readonly isDraftReady$ = toObservable(this.trainingBuilder.isReady);
 
   readonly isSaving = signal(false);
   readonly loadState = signal<'loading' | 'ready' | 'missing' | 'error'>(this.mode === 'new' ? 'ready' : 'loading');
@@ -293,6 +295,7 @@ export class TrainingBuilderComponent implements OnInit {
   loadSource(): void {
     if (this.mode === 'new') {
       this.trainingBuilder.open('new');
+      this.applyRequestedDay();
       return;
     }
     this.loadState.set('loading');
@@ -323,6 +326,17 @@ export class TrainingBuilderComponent implements OnInit {
         // Access rules answer the same for a deleted training and for someone else's; retrying cannot help
         this.loadState.set(error?.code === 'permission-denied' ? 'missing' : 'error');
       }
+    });
+  }
+
+  /** The calendar opens this page for a chosen day. */
+  private applyRequestedDay(): void {
+    const day = this.route.snapshot.queryParamMap.get('date');
+    if (!isDay(day)) return;
+    this.isDraftReady$.pipe(filter(Boolean), take(1), takeUntilDestroyed(this.destroyRef)).subscribe(() => {
+      this.scheduledDate.set(day);
+      // Otherwise a refresh would undo a date that the coach has changed since
+      this.router.navigate([], { relativeTo: this.route, queryParams: {}, replaceUrl: true });
     });
   }
 
