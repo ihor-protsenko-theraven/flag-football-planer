@@ -1,15 +1,15 @@
 // Applies one reviewed set of catalogue corrections: corrects fields, swaps drills in the
 // base trainings and deletes records, as listed in scripts/data/<set>-fixes.json and
-// scripts/data/<set>-cleanup.json. Sets: "ifaf" (IFAF 5v5 rules, the default) and
-// "duplicates" (repeated plays and drills).
+// scripts/data/<set>-cleanup.json. Sets: "ifaf" (IFAF 5v5 rules, the default),
+// "duplicates" (repeated plays and drills) and "images" (bundled diagrams instead of links).
 // A text that no longer matches its "before" value was edited by someone and is left alone.
 // A drill that any other training still uses is not deleted.
-//   node scripts/apply-ifaf-fixes.js [duplicates]          (dry run, changes nothing)
-//   node scripts/apply-ifaf-fixes.js [duplicates] --write
+//   node scripts/apply-ifaf-fixes.js [duplicates|images]          (dry run, changes nothing)
+//   node scripts/apply-ifaf-fixes.js [duplicates|images] --write
 const { isDeepStrictEqual } = require('util');
 const admin = require('./admin-app');
 
-const SETS = ['ifaf', 'duplicates'];
+const SETS = ['ifaf', 'duplicates', 'images'];
 
 async function main() {
   const args = process.argv.slice(2);

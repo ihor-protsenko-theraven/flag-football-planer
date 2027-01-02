@@ -1,0 +1,37 @@
+[
+  {
+    "collection": "plays",
+    "id": "bunch-1",
+    "field": "imageUrl",
+    "before": "https://nflstatic.s3.amazonaws.com/attachments/cm89ofmsk2ff20ppgkq4k79r9-nfl-flag-playbook-bunchformation-play1.max.jpg",
+    "after": "assets/images/plays/classic/bunch-1.webp"
+  },
+  {
+    "collection": "plays",
+    "id": "single-back-1",
+    "field": "imageUrl",
+    "before": "https://nflstatic.s3.amazonaws.com/attachments/cm89o9ope2f7c0ppgs4cfbu5p-nfl-flag-playbook-singlebackformation-play1.max.jpg",
+    "after": "assets/images/plays/classic/single-back-1.webp"
+  },
+  {
+    "collection": "plays",
+    "id": "spread-1",
+    "field": "imageUrl",
+    "before": "https://nflstatic.s3.amazonaws.com/attachments/cm89od0ch2fbb0ppgvrvk9tw2-nfl-flag-playbook-spreadformation-play1.max.jpg",
+    "after": "assets/images/plays/classic/spread-1.webp"
+  },
+  {
+    "collection": "plays",
+    "id": "trips-1",
+    "field": "imageUrl",
+    "before": "https://nflstatic.s3.amazonaws.com/attachments/cm89ok3322fl60ppgzi55npun-nfl-flag-playbook-tripsformation-play2.max.jpg",
+    "after": "assets/images/plays/classic/trips-1.webp"
+  },
+  {
+    "collection": "plays",
+    "id": "twins-1",
+    "field": "imageUrl",
+    "before": "https://nflstatic.s3.amazonaws.com/attachments/cm89om8wr2fp00ppgm7g5od2n-nfl-flag-playbook-twinsformation-play1.max.jpg",
+    "after": "assets/images/plays/classic/twins-1.webp"
+  }
+]
