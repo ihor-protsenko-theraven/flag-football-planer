@@ -1,11 +1,11 @@
-// Adds the plays and drills taken from Instagram to Firestore.
+// Adds the plays and drills taken from Instagram, and the plays from our own playbooks, to Firestore.
 // Documents that already exist are skipped, so edits made in the admin panel are kept.
 //   node scripts/import-instagram-plays.js          (dry run, changes nothing)
 //   node scripts/import-instagram-plays.js --write
 const admin = require('./admin-app');
 
 const collections = {
-  plays: require('./data/instagram-plays.json'),
+  plays: [...require('./data/instagram-plays.json'), ...require('./data/playbook-plays.json')],
   drills: require('./data/instagram-drills.json'),
 };
 
