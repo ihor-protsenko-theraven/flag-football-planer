@@ -1,0 +1,3212 @@
+[
+  {
+    "id": "pb-01",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-01.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Rollout Three Levels",
+        "description": "The QB rolls right, and three receivers come into the same side at three depths.",
+        "keyPoints": [
+          "QB: rolls out to the right.",
+          "C: corner to the right at 10 yards (1).",
+          "Y: crosses the field to the right at 8 yards (2).",
+          "F: flat to the right at 2 yards (3).",
+          "X: leaks to the left side as a decoy."
+        ]
+      },
+      "uk": {
+        "name": "Rollout Three Levels",
+        "description": "Квотербек викочується праворуч, і троє ресиверів заходять у той самий бік на трьох глибинах.",
+        "keyPoints": [
+          "QB: викочується праворуч.",
+          "C: корнер праворуч на 10 ярдах (1).",
+          "Y: через поле праворуч на 8 ярдах (2).",
+          "F: флет праворуч на 2 ярдах (3).",
+          "X: витікає в лівий бік і відволікає."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:35.000Z"
+  },
+  {
+    "id": "pb-03",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-03.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Bunch Wheel and Flat",
+        "description": "Three receivers leave a tight group on the right: one deep, one short, one stops between them.",
+        "keyPoints": [
+          "X: first out, wheel up the right sideline.",
+          "F: hook at 10 yards.",
+          "Y: flat to the right at 3 yards.",
+          "C: post to the left, holds the deep defender.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Bunch Wheel and Flat",
+        "description": "Троє ресиверів виходять із тісної групи праворуч: один углиб, другий коротко, третій зупиняється між ними.",
+        "keyPoints": [
+          "X: виходить першим, віл угору вздовж правої бічної.",
+          "F: хук на 10 ярдах.",
+          "Y: флет праворуч на 3 ярдах.",
+          "C: пост ліворуч, тримає глибокого захисника.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:34.000Z"
+  },
+  {
+    "id": "pb-04",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-04.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Center Corner over Mesh",
+        "description": "F and X cross under the center, and the center breaks to the corner of the end zone.",
+        "keyPoints": [
+          "C: corner to the right at 10 yards (1).",
+          "Y: in to the left at 10 yards (2).",
+          "F: in to the right at 6 yards.",
+          "X: in to the left at 4 yards.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Center Corner over Mesh",
+        "description": "F та X перехрещуються під центром, а сам центр тікає в кут залікової.",
+        "keyPoints": [
+          "C: корнер праворуч на 10 ярдах (1).",
+          "Y: ін ліворуч на 10 ярдах (2).",
+          "F: ін праворуч на 6 ярдах.",
+          "X: ін ліворуч на 4 ярдах.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:33.000Z"
+  },
+  {
+    "id": "pb-05",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-05.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Side Snap: X Throws",
+        "description": "The snap goes sideways to X, who stands off the line and throws like a second quarterback.",
+        "keyPoints": [
+          "C: snaps to X, then out to the left at 5 yards.",
+          "Y: in to the left at 10 yards.",
+          "F: whip to the left at 4 yards.",
+          "X: finds the open receiver and throws at once.",
+          "The player who takes the snap may not run past the line himself."
+        ]
+      },
+      "uk": {
+        "name": "Side Snap: X Throws",
+        "description": "Снеп іде вбік на X, який стоїть за лінією і кидає як другий квотербек.",
+        "keyPoints": [
+          "C: снеп на X, потім аут ліворуч на 5 ярдах.",
+          "Y: ін ліворуч на 10 ярдах.",
+          "F: віп ліворуч на 4 ярдах.",
+          "X: шукає вільного і одразу кидає.",
+          "Хто отримав снеп, сам за лінію бігти не може."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:32.000Z"
+  },
+  {
+    "id": "pb-06",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/pb-06.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Four Hooks at 7",
+        "description": "Four identical hooks: the whole team learns one route, and the QB looks for the widest gap.",
+        "keyPoints": [
+          "Y: hook at 7 yards.",
+          "C: hook at 7 yards, a little to the left.",
+          "F: hook at 7 yards.",
+          "X: hook at 7 yards.",
+          "QB: when the defense starts to jump the hooks, send F or X deep."
+        ]
+      },
+      "uk": {
+        "name": "Four Hooks at 7",
+        "description": "Чотири однакові хуки: вся команда вчить один маршрут, а квотербек шукає найбільший проміжок.",
+        "keyPoints": [
+          "Y: хук на 7 ярдах.",
+          "C: хук на 7 ярдах, трохи ліворуч.",
+          "F: хук на 7 ярдах.",
+          "X: хук на 7 ярдах.",
+          "QB: коли захист почне стрибати на хуки, пустіть F або X углиб."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:31.000Z"
+  },
+  {
+    "id": "pb-10",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-10.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Center Around X",
+        "description": "The ball goes sideways to X, the center loops behind him, takes it back and runs right.",
+        "keyPoints": [
+          "C: snaps to X and runs around behind him (1).",
+          "X: hands the ball back to C, sideways or backward (2).",
+          "C must pass behind X: the center may not take a forward handoff.",
+          "F: corner to the right at 3 yards.",
+          "Y: slant to the middle, pulls a defender inside.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Center Around X",
+        "description": "М’яч іде вбік на X, центр оббігає його ззаду, забирає м’яч і біжить праворуч.",
+        "keyPoints": [
+          "C: снеп на X і біжить навколо за його спиною (1).",
+          "X: віддає м’яч C убік або назад (2).",
+          "C пробігає саме за спиною X: передачу вперед центру брати не можна.",
+          "F: корнер праворуч на 3 ярдах.",
+          "Y: слент до центру, затягує захисника всередину.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:30.000Z"
+  },
+  {
+    "id": "pb-11",
+    "category": "run_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-11.webp",
+    "personnel": "5v5",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Two-Way Handoff",
+        "description": "Two runners cross next to the QB, and he gives the ball to one of them.",
+        "keyPoints": [
+          "Y: runs right in front of the QB, takes or fakes the handoff (1).",
+          "X: runs left behind the QB, takes or fakes the handoff (2).",
+          "F: in to the left at 7 yards.",
+          "C: post to the left at 10 yards.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Two-Way Handoff",
+        "description": "Двоє бігунів перехрещуються біля квотербека, і він віддає м’яч одному з них.",
+        "keyPoints": [
+          "Y: біжить праворуч перед квотербеком, бере м’яч або показує фейк (1).",
+          "X: біжить ліворуч за квотербеком, бере м’яч або показує фейк (2).",
+          "F: ін ліворуч на 7 ярдах.",
+          "C: пост ліворуч на 10 ярдах.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:29.000Z"
+  },
+  {
+    "id": "pb-12",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-12.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Four-Level Cross",
+        "description": "Four crossing routes at 4, 8, 12 and 17 yards: every defender has someone above and below him.",
+        "keyPoints": [
+          "C: out to the right at 12 yards (1).",
+          "F: crosses the field to the left at 17 yards (2).",
+          "Y: crosses the field to the left at 8 yards.",
+          "X: crosses to the right at 4 yards and stops.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Four-Level Cross",
+        "description": "Чотири поперечні маршрути на 4, 8, 12 і 17 ярдах: над кожним захисником і під ним є ресивер.",
+        "keyPoints": [
+          "C: аут праворуч на 12 ярдах (1).",
+          "F: через поле ліворуч на 17 ярдах (2).",
+          "Y: через поле ліворуч на 8 ярдах.",
+          "X: через поле праворуч на 4 ярдах і зупинка.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:28.000Z"
+  },
+  {
+    "id": "pb-13",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-13.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Slot Wheel behind the Drag",
+        "description": "F drags across the field, and Y wheels up the sideline he has just left.",
+        "keyPoints": [
+          "F: leaves first, crosses to the left at 7 yards.",
+          "Y: wheel to the right.",
+          "C: flat to the right at 5 yards.",
+          "X: hook at 10 yards.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Slot Wheel behind the Drag",
+        "description": "F біжить через поле, а Y вистрілює вілом угору вздовж бічної, яку той щойно звільнив.",
+        "keyPoints": [
+          "F: виходить першим, через поле ліворуч на 7 ярдах.",
+          "Y: віл праворуч.",
+          "C: флет праворуч на 5 ярдах.",
+          "X: хук на 10 ярдах.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:27.000Z"
+  },
+  {
+    "id": "pb-14",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-14.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Twin Slants, Center Post",
+        "description": "Two outside slants close the middle, and the center runs over the top of them.",
+        "keyPoints": [
+          "F: motion to the left behind the line before the snap.",
+          "X: slant to the right at 3 yards.",
+          "Y: slant to the left at 4 yards.",
+          "C: post to the left at 6 yards.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "Twin Slants, Center Post",
+        "description": "Два слента з країв стягують захист у центр, а центр біжить у них над головами.",
+        "keyPoints": [
+          "F: моушн ліворуч за лінією до снепу.",
+          "X: слент праворуч на 3 ярдах.",
+          "Y: слент ліворуч на 4 ярдах.",
+          "C: пост ліворуч на 6 ярдах.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:26.000Z"
+  },
+  {
+    "id": "pb-15",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-15.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Long Motion Wheel",
+        "description": "X runs in motion across the whole formation and comes out as a wheel on the right.",
+        "keyPoints": [
+          "X: motion behind the line to the right, then up.",
+          "Y: slant to the left at 4 yards (1).",
+          "F: short swing behind the line to the right.",
+          "C: post to the left at 7 yards.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "Long Motion Wheel",
+        "description": "X проходить моушном усю формацію і виривається вілом праворуч.",
+        "keyPoints": [
+          "X: моушн за лінією праворуч, потім угору.",
+          "Y: слент ліворуч на 4 ярдах (1).",
+          "F: короткий відхід за лінію праворуч.",
+          "C: пост ліворуч на 7 ярдах.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:25.000Z"
+  },
+  {
+    "id": "pb-16",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-16.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Trips Scissors with Seams",
+        "description": "X breaks left under two deep runners, and F goes the other way to the corner.",
+        "keyPoints": [
+          "Y: first out, runs deep along the right side.",
+          "F: corner to the right at 7 yards.",
+          "X: post to the left at 5 yards.",
+          "C: runs deep.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Trips Scissors with Seams",
+        "description": "X тікає ліворуч під двома глибокими маршрутами, а F іде в інший бік, на корнер.",
+        "keyPoints": [
+          "Y: виходить першим, прямо вглиб правим боком.",
+          "F: корнер праворуч на 7 ярдах.",
+          "X: пост ліворуч на 5 ярдах.",
+          "C: прямо вглиб.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:24.000Z"
+  },
+  {
+    "id": "pb-18",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-18.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Trips Post behind the Corner",
+        "description": "F takes his defender to the corner, and Y breaks inside into the space behind him.",
+        "keyPoints": [
+          "F: corner to the right at 10 yards.",
+          "Y: post to the left at 6 yards (1).",
+          "X: hook at 11 yards.",
+          "C: post to the left at 10 yards.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Trips Post behind the Corner",
+        "description": "F відводить захисника в кут, а Y повертає всередину у звільнений простір.",
+        "keyPoints": [
+          "F: корнер праворуч на 10 ярдах.",
+          "Y: пост ліворуч на 6 ярдах (1).",
+          "X: хук на 11 ярдах.",
+          "C: пост ліворуч на 10 ярдах.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:23.000Z"
+  },
+  {
+    "id": "pb-19",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-19.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Center Against the Flow",
+        "description": "Three receivers run left, and the center crosses under them to the right.",
+        "keyPoints": [
+          "C: crosses to the right, catches at 10 yards (1).",
+          "X: diagonal to the left, hook at 11 yards (2).",
+          "F: diagonal to the left, short.",
+          "Y: diagonal to the left, deep.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Center Against the Flow",
+        "description": "Троє ресиверів біжать ліворуч, а центр іде їм назустріч праворуч.",
+        "keyPoints": [
+          "C: через поле праворуч, ловля на 10 ярдах (1).",
+          "X: діагональ ліворуч, хук на 11 ярдах (2).",
+          "F: діагональ ліворуч, коротко.",
+          "Y: діагональ ліворуч, глибоко.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:22.000Z"
+  },
+  {
+    "id": "pb-20",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/pb-20.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Clear Out for the Center",
+        "description": "F clears the left side, and the center slants into the open space.",
+        "keyPoints": [
+          "F: runs deep.",
+          "C: slant to the left at 7 yards.",
+          "X: 5 yards up, then a hook to the inside at 10 yards.",
+          "Y: stays as a short outlet."
+        ]
+      },
+      "uk": {
+        "name": "Clear Out for the Center",
+        "description": "F звільняє лівий бік, і центр забігає слентом у вільне місце.",
+        "keyPoints": [
+          "F: прямо вглиб.",
+          "C: слент ліворуч на 7 ярдах.",
+          "X: 5 ярдів угору, потім хук усередину на 10 ярдах.",
+          "Y: лишається на місці як запасний короткий пас."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:21.000Z"
+  },
+  {
+    "id": "pb-21",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-21.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Delayed Y behind the Cross",
+        "description": "Three routes cross first, and Y starts a second later into the hole they leave.",
+        "keyPoints": [
+          "X: diagonal to the left, leaves first.",
+          "F: under the center, then deep to the right.",
+          "C: crosses the field to the right at 6 yards (1).",
+          "Y: waits a second, runs inside to 8 yards, then straight up (2).",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Delayed Y behind the Cross",
+        "description": "Спершу перехрещуються троє, а Y стартує на секунду пізніше в дірку, яку вони лишають.",
+        "keyPoints": [
+          "X: діагональ ліворуч, виходить першим.",
+          "F: під центром, потім углиб праворуч.",
+          "C: через поле праворуч на 6 ярдах (1).",
+          "Y: чекає секунду, біжить усередину до 8 ярдів, потім прямо вгору (2).",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:20.000Z"
+  },
+  {
+    "id": "pb-22",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-22.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Motion Overload Left",
+        "description": "F leaves the right side in motion, and the throw goes left, where three routes meet.",
+        "keyPoints": [
+          "F: motion behind the QB to the left.",
+          "C: slant to the left at 6 yards (1).",
+          "X: hook to the left at 6 yards.",
+          "Y: wheel to the inside, deep.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "Motion Overload Left",
+        "description": "F моушном переходить із правого боку ліворуч, і пас теж іде ліворуч, де сходяться три маршрути.",
+        "keyPoints": [
+          "F: моушн за квотербеком ліворуч.",
+          "C: слент ліворуч на 6 ярдах (1).",
+          "X: хук ліворуч на 6 ярдах.",
+          "Y: віл усередину, вглиб.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:19.000Z"
+  },
+  {
+    "id": "pb-23",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-23.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Seam between Two Breaks",
+        "description": "The center goes to the corner, F stops outside, and X runs straight through the gap.",
+        "keyPoints": [
+          "X: deep through the middle, slightly left (1).",
+          "C: corner to the right at 10 yards (2).",
+          "Y: crosses the field to the right at 7 yards.",
+          "F: hook to the left at 10 yards.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Seam between Two Breaks",
+        "description": "Центр іде на корнер, F зупиняється збоку, а X біжить просто в проміжок між ними.",
+        "keyPoints": [
+          "X: углиб через центр, трохи ліворуч (1).",
+          "C: корнер праворуч на 10 ярдах (2).",
+          "Y: через поле праворуч на 7 ярдах.",
+          "F: хук ліворуч на 10 ярдах.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:18.000Z"
+  },
+  {
+    "id": "pb-24",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-24.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Bunch Exit with F Crosser",
+        "description": "A tight group opens in all directions, and F cuts across the field from the other side.",
+        "keyPoints": [
+          "C: 5 yards up, a step to the left, then post-corner to the right.",
+          "Y: out to the left at 10 yards.",
+          "X: crosses the field to the left at 6 yards.",
+          "F: leaves last, diagonal behind them, deep to the left.",
+          "The play also works mirrored, with F on the left."
+        ]
+      },
+      "uk": {
+        "name": "Bunch Exit with F Crosser",
+        "description": "Тісна група розлітається врізнобіч, а F перетинає поле з іншого боку.",
+        "keyPoints": [
+          "C: 5 ярдів угору, крок ліворуч, потім пост-корнер праворуч.",
+          "Y: аут ліворуч на 10 ярдах.",
+          "X: через поле ліворуч на 6 ярдах.",
+          "F: виходить останнім, діагональ за ними, вглиб ліворуч.",
+          "Розіграш працює і дзеркально, коли F стоїть ліворуч."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:17.000Z"
+  },
+  {
+    "id": "pb-26",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-26.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Tight Line, Three Right",
+        "description": "Four players in a tight row, and three of them come out to the right at three depths.",
+        "keyPoints": [
+          "C: corner to the right at 7 yards.",
+          "F: up outside, then hook back inside at 10 yards.",
+          "Y: out to the right at 5 yards.",
+          "X: stays as a short outlet.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Tight Line, Three Right",
+        "description": "Четверо стоять тісним рядом, і троє з них виходять праворуч на трьох глибинах.",
+        "keyPoints": [
+          "C: корнер праворуч на 7 ярдах.",
+          "F: угору назовні, потім хук усередину на 10 ярдах.",
+          "Y: аут праворуч на 5 ярдах.",
+          "X: лишається на місці як запасний короткий пас.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:16.000Z"
+  },
+  {
+    "id": "pb-27",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-27.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Y Whip inside X",
+        "description": "Y shows an out, X takes the deep defender, and Y comes back inside.",
+        "keyPoints": [
+          "Y: outside at 5 yards, then slant inside (1).",
+          "C: flat to the right at 6 yards (2).",
+          "X: corner to the left at 7 yards.",
+          "F: runs deep."
+        ]
+      },
+      "uk": {
+        "name": "Y Whip inside X",
+        "description": "Y показує аут, X забирає глибокого захисника, а Y повертається всередину.",
+        "keyPoints": [
+          "Y: назовні на 5 ярдах, потім слент усередину (1).",
+          "C: флет праворуч на 6 ярдах (2).",
+          "X: корнер ліворуч на 7 ярдах.",
+          "F: прямо вглиб."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:15.000Z"
+  },
+  {
+    "id": "pb-28",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-28.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Y and X Switch",
+        "description": "Y and X trade places right after the snap, and the center goes under them to the left.",
+        "keyPoints": [
+          "X: first out, outside and then deep to the right.",
+          "Y: inside first, then to the left corner (1).",
+          "C: crosses the field to the left at 6 yards (2).",
+          "F: runs deep.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Y and X Switch",
+        "description": "Y та X міняються місцями одразу після снепу, а центр іде під ними ліворуч.",
+        "keyPoints": [
+          "X: виходить першим, назовні, потім углиб праворуч.",
+          "Y: спершу всередину, потім у лівий кут (1).",
+          "C: через поле ліворуч на 6 ярдах (2).",
+          "F: прямо вглиб.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:14.000Z"
+  },
+  {
+    "id": "pb-29",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-29.webp",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Bunch Left, Center Late",
+        "description": "Three receivers run deep, and the center waits, reads the defense and steps into the empty short zone.",
+        "keyPoints": [
+          "Y: corner to the right at 7 yards.",
+          "F: deep through the middle of the three.",
+          "X: wheel around the group up the left sideline.",
+          "C: counts one second, then goes where nobody stands.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Bunch Left, Center Late",
+        "description": "Троє біжать углиб, а центр чекає, читає захист і заходить у порожню коротку зону.",
+        "keyPoints": [
+          "Y: корнер праворуч на 7 ярдах.",
+          "F: углиб, посередині трійки.",
+          "X: віл навколо групи вздовж лівої бічної.",
+          "C: рахує секунду і йде туди, де нікого немає.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:13.000Z"
+  },
+  {
+    "id": "pb-30",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-30.webp",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Bunch Wheel with Corner",
+        "description": "X wheels around the bunch to the left sideline, and F breaks to the other corner.",
+        "keyPoints": [
+          "X: wheel to the left (1).",
+          "F: corner to the right at 8 yards (2).",
+          "Y: hook at 8 yards.",
+          "C: out to the right at 4 yards, then up.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Bunch Wheel with Corner",
+        "description": "X оббігає банч до лівої бічної, а F тікає в протилежний кут.",
+        "keyPoints": [
+          "X: віл ліворуч (1).",
+          "F: корнер праворуч на 8 ярдах (2).",
+          "Y: хук на 8 ярдах.",
+          "C: аут праворуч на 4 ярдах, потім угору.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:12.000Z"
+  },
+  {
+    "id": "pb-32",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/pb-32.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Center Out, X Flat",
+        "description": "F runs deep on the right, and the center and X take two levels behind him.",
+        "keyPoints": [
+          "F: runs deep.",
+          "C: out to the right at 10 yards (1).",
+          "X: flat to the right at 5 yards (2).",
+          "Y: stays as a short outlet.",
+          "QB: the corner goes up with C: throw short to X."
+        ]
+      },
+      "uk": {
+        "name": "Center Out, X Flat",
+        "description": "F біжить углиб праворуч, а центр і X займають два рівні за ним.",
+        "keyPoints": [
+          "F: прямо вглиб.",
+          "C: аут праворуч на 10 ярдах (1).",
+          "X: флет праворуч на 5 ярдах (2).",
+          "Y: лишається на місці як запасний короткий пас.",
+          "QB: корнер пішов угору за C: коротко на X."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:11.000Z"
+  },
+  {
+    "id": "pb-34",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-34.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Switch and Out at 12",
+        "description": "X and F switch sides, and F turns outside behind X at 12 yards.",
+        "keyPoints": [
+          "F: inside at 5 yards, up, then out at 12 yards.",
+          "X: outside and deep up the right sideline.",
+          "C: flat to the right at 4 yards.",
+          "Y: stays as a short outlet.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Switch and Out at 12",
+        "description": "X та F міняються боками, і F повертає назовні за спиною X на 12 ярдах.",
+        "keyPoints": [
+          "F: усередину на 5 ярдах, угору, потім аут на 12 ярдах.",
+          "X: назовні й углиб уздовж правої бічної.",
+          "C: флет праворуч на 4 ярдах.",
+          "Y: лишається на місці як запасний короткий пас.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:10.000Z"
+  },
+  {
+    "id": "pb-35",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-35.webp",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Bunch Hooks, Center Deep Out",
+        "description": "The bunch on the left holds four defenders, and the center is alone on the right.",
+        "keyPoints": [
+          "C: out to the right at 10 yards.",
+          "F: hook at 10 yards.",
+          "Y: hook at 7 yards.",
+          "X: wheel to the left.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Bunch Hooks, Center Deep Out",
+        "description": "Банч ліворуч тримає захист, а центр лишається праворуч сам.",
+        "keyPoints": [
+          "C: аут праворуч на 10 ярдах.",
+          "F: хук на 10 ярдах.",
+          "Y: хук на 7 ярдах.",
+          "X: віл ліворуч.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:09.000Z"
+  },
+  {
+    "id": "pb-36",
+    "category": "run_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-36.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "QB Run off the Pitch",
+        "description": "X takes the snap and pitches back to the QB, so now the QB may run.",
+        "keyPoints": [
+          "X: takes the snap and pitches to the QB at once (1).",
+          "QB: runs around the left side.",
+          "Y: runs deep.",
+          "F: deep to the left at 10 yards, C: flat to the right.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "QB Run off the Pitch",
+        "description": "X приймає снеп і віддає пітч назад квотербеку, тож тепер квотербек може бігти.",
+        "keyPoints": [
+          "X: приймає снеп і одразу віддає пітч квотербеку (1).",
+          "QB: біжить навколо лівого краю.",
+          "Y: прямо вглиб.",
+          "F: углиб ліворуч на 10 ярдах, C: флет праворуч.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:08.000Z"
+  },
+  {
+    "id": "pb-37",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-37.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Diamond: Center Loop",
+        "description": "Four players start from a tight diamond, and the center loops over the middle behind them.",
+        "keyPoints": [
+          "Y: corner to the right at 5 yards.",
+          "C: loops to the left, then in to the right at 9 yards (1).",
+          "F: up the middle.",
+          "X: loops to the right, then in to the left at 5 yards.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Diamond: Center Loop",
+        "description": "Четверо стартують із тісного ромба, а центр робить петлю в центр поля в них за спинами.",
+        "keyPoints": [
+          "Y: корнер праворуч на 5 ярдах.",
+          "C: петля ліворуч, потім ін праворуч на 9 ярдах (1).",
+          "F: угору центром.",
+          "X: петля праворуч, потім ін ліворуч на 5 ярдах.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:07.000Z"
+  },
+  {
+    "id": "pb-39",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-39.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Diamond: X Screen or Dig",
+        "description": "A quick screen to X on the right, and a dig behind it when the defense chases him.",
+        "keyPoints": [
+          "F: in to the left at 10 yards (1).",
+          "X: swings out to the right behind the line.",
+          "Y: post-corner to the right at 10 yards.",
+          "C: wheel to the left.",
+          "QB: look at X first: nobody follows him, throw right away."
+        ]
+      },
+      "uk": {
+        "name": "Diamond: X Screen or Dig",
+        "description": "Швидкий скрін на X праворуч, а коли захист кинеться на нього, є ін у нього за спиною.",
+        "keyPoints": [
+          "F: ін ліворуч на 10 ярдах (1).",
+          "X: відходить праворуч за лінію під короткий пас.",
+          "Y: пост-корнер праворуч на 10 ярдах.",
+          "C: віл ліворуч.",
+          "QB: спершу погляд на X: ніхто не йде за ним, кидай одразу."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:06.000Z"
+  },
+  {
+    "id": "pb-40",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/pb-40.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Diamond: Open Up",
+        "description": "Y and F open the field like two wings, and the center runs deep between them.",
+        "keyPoints": [
+          "C: runs deep (1).",
+          "X: hook to the right at 10 yards (2).",
+          "Y: wheel to the left.",
+          "F: wheel to the right."
+        ]
+      },
+      "uk": {
+        "name": "Diamond: Open Up",
+        "description": "Y та F розкривають поле, як два крила, а центр біжить углиб між ними.",
+        "keyPoints": [
+          "C: прямо вглиб (1).",
+          "X: хук праворуч на 10 ярдах (2).",
+          "Y: віл ліворуч.",
+          "F: віл праворуч."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:05.000Z"
+  },
+  {
+    "id": "pb-42",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-42.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Post-Corner with Shallow Hooks",
+        "description": "F sells a post and breaks to the corner, and the short hooks hold the defenders underneath.",
+        "keyPoints": [
+          "F: post-corner to the right at 8 yards.",
+          "Y: slant to the inside, hook at 7 yards.",
+          "C: crosses the field to the left at 9 yards.",
+          "X: hook at 9 yards."
+        ]
+      },
+      "uk": {
+        "name": "Post-Corner with Shallow Hooks",
+        "description": "F показує пост і тікає в кут, а короткі хуки тримають захисників унизу.",
+        "keyPoints": [
+          "F: пост-корнер праворуч на 8 ярдах.",
+          "Y: слент усередину, хук на 7 ярдах.",
+          "C: через поле ліворуч на 9 ярдах.",
+          "X: хук на 9 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:04.000Z"
+  },
+  {
+    "id": "pb-44",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-44.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Dig behind the Corner",
+        "description": "F clears the middle with a corner route, and X crosses the whole field behind him.",
+        "keyPoints": [
+          "X: crosses the field to the left at 10 yards (1).",
+          "F: corner to the right at 8 yards.",
+          "Y: hook at 7 yards.",
+          "C: waits, then flat to the right at 7 yards."
+        ]
+      },
+      "uk": {
+        "name": "Dig behind the Corner",
+        "description": "F корнером звільняє центр, а X перетинає все поле в нього за спиною.",
+        "keyPoints": [
+          "X: через поле ліворуч на 10 ярдах (1).",
+          "F: корнер праворуч на 8 ярдах.",
+          "Y: хук на 7 ярдах.",
+          "C: чекає, потім флет праворуч на 7 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:03.000Z"
+  },
+  {
+    "id": "pb-45",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-45.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Opposite Crossers, Center Loop",
+        "description": "X and Y cross the field toward each other, and the center turns around under them.",
+        "keyPoints": [
+          "X: crosses the field to the left at 10 yards (1).",
+          "Y: crosses the field to the right at 8 yards.",
+          "C: right, then a turn back to the left at 5 yards.",
+          "F: corner to the right at 8 yards.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Opposite Crossers, Center Loop",
+        "description": "X та Y біжать через поле назустріч одне одному, а центр розвертається під ними.",
+        "keyPoints": [
+          "X: через поле ліворуч на 10 ярдах (1).",
+          "Y: через поле праворуч на 8 ярдах.",
+          "C: праворуч, потім розворот ліворуч на 5 ярдах.",
+          "F: корнер праворуч на 8 ярдах.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:02.000Z"
+  },
+  {
+    "id": "pb-46",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-46.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Trips Spread",
+        "description": "From the 10: three receivers run into the end zone to three places, and the center goes to the right pylon.",
+        "keyPoints": [
+          "C: crosses to the right pylon (1).",
+          "X: deep, then left along the back line (2).",
+          "Y: a step inside, then corner to the right (3).",
+          "F: into the end zone, turn back to the right.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Trips Spread",
+        "description": "Із 10 ярдів: троє ресиверів розбігаються заліковою, а центр іде до правого пілона.",
+        "keyPoints": [
+          "C: через поле до правого пілона (1).",
+          "X: углиб, потім ліворуч уздовж задньої лінії (2).",
+          "Y: крок усередину, потім корнер праворуч (3).",
+          "F: у залікову, розворот праворуч.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:01.000Z"
+  },
+  {
+    "id": "pb-47",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-47.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Cross and Post-Corner",
+        "description": "From the 10: the center runs to the right pylon, and X breaks to the corner above him.",
+        "keyPoints": [
+          "C: crosses to the right pylon (1).",
+          "X: post-corner to the right (2).",
+          "Y: in along the goal line to the right (3).",
+          "F: to the back line, then turns to the ball.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Cross and Post-Corner",
+        "description": "Із 10 ярдів: центр біжить до правого пілона, а X тікає в кут над ним.",
+        "keyPoints": [
+          "C: через поле до правого пілона (1).",
+          "X: пост-корнер праворуч (2).",
+          "Y: ін уздовж лінії залікової праворуч (3).",
+          "F: до задньої лінії, потім розворот до м’яча.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:01:00.000Z"
+  },
+  {
+    "id": "pb-48",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-48.webp",
+    "personnel": "5v5",
+    "formation": "I-Form",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Stack Left, Back Flat",
+        "description": "Y and F stand in a stack on the left, and the back runs to the same side.",
+        "keyPoints": [
+          "Y: slant to the right (1).",
+          "F: up the left sideline into the end zone.",
+          "X: from behind the QB to the left flat.",
+          "C: in to the left at the goal line."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Stack Left, Back Flat",
+        "description": "Y та F стоять стеком ліворуч, і гравець із бекфілду біжить у той самий бік.",
+        "keyPoints": [
+          "Y: слент праворуч (1).",
+          "F: угору вздовж лівої бічної в залікову.",
+          "X: з-за спини квотербека у флет ліворуч.",
+          "C: ін ліворуч на лінії залікової."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:59.000Z"
+  },
+  {
+    "id": "pb-49",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-49.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: X under F",
+        "description": "F runs deep and loops inside, and X slips out short under him.",
+        "keyPoints": [
+          "X: short to the right under F (1).",
+          "C: corner to the right at 7 yards (2).",
+          "F: into the end zone, loop back to the middle.",
+          "Y: in to the right at 4 yards.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: X under F",
+        "description": "F біжить углиб і повертає всередину, а X вислизає коротко під ним.",
+        "keyPoints": [
+          "X: коротко праворуч під F (1).",
+          "C: корнер праворуч на 7 ярдах (2).",
+          "F: у залікову, петля назад до центру.",
+          "Y: ін праворуч на 4 ярдах.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:58.000Z"
+  },
+  {
+    "id": "pb-50",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-50.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: F Hidden behind the Center",
+        "description": "F starts hidden next to the QB, runs behind Y and turns around in the end zone.",
+        "keyPoints": [
+          "Y: out to the left at the goal line.",
+          "X: out to the right at the goal line.",
+          "F: up behind Y, turns to the ball in the end zone (1).",
+          "C: to the back of the end zone, turns right (2).",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: F Hidden behind the Center",
+        "description": "F ховається біля квотербека, пробігає за Y і розвертається вже в заліковій.",
+        "keyPoints": [
+          "Y: аут ліворуч на лінії залікової.",
+          "X: аут праворуч на лінії залікової.",
+          "F: угору за Y, у заліковій розвертається до м’яча (1).",
+          "C: углиб залікової, повертає праворуч (2).",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:57.000Z"
+  },
+  {
+    "id": "pb-51",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-51.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Tight Line Unfold",
+        "description": "Four players stand in a row and unfold: F, C, X and Y leave one after another.",
+        "keyPoints": [
+          "X: behind Y, then corner to the right (1).",
+          "C: out to the right at 5 yards (2).",
+          "F: outside, up, then left along the back of the end zone (3).",
+          "Y: swing behind the line to the right, a safe short throw.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Tight Line Unfold",
+        "description": "Четверо стоять у ряд і розкриваються по черзі: F, C, X, потім Y.",
+        "keyPoints": [
+          "X: за Y, потім корнер праворуч (1).",
+          "C: аут праворуч на 5 ярдах (2).",
+          "F: назовні, угору, потім ліворуч у глибині залікової (3).",
+          "Y: відходить за лінію праворуч, безпечний короткий пас.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:56.000Z"
+  },
+  {
+    "id": "pb-52",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-52.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Corner and Turn",
+        "description": "The center breaks to the corner, and F turns around at the goal line under him.",
+        "keyPoints": [
+          "C: corner to the right at 7 yards (1).",
+          "F: inside to the goal line, turns back to the right (2).",
+          "Y: corner to the right at 7 yards (3).",
+          "X: out to the left at the goal line."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Corner and Turn",
+        "description": "Центр тікає в кут, а F розвертається на лінії залікової під ним.",
+        "keyPoints": [
+          "C: корнер праворуч на 7 ярдах (1).",
+          "F: усередину до лінії залікової, розворот праворуч (2).",
+          "Y: корнер праворуч на 7 ярдах (3).",
+          "X: аут ліворуч на лінії залікової."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:55.000Z"
+  },
+  {
+    "id": "pb-53",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-53.webp",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Y Reads the Defender",
+        "description": "Y runs into the end zone and chooses: stop or break left, away from the defender.",
+        "keyPoints": [
+          "F: crosses to the left pylon (1).",
+          "X: deep, then right along the back line (2).",
+          "C: corner, stops in the end zone (3).",
+          "Y: the defender is inside: go left. He is outside or deep: stop and face the QB."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Y Reads the Defender",
+        "description": "Y забігає в залікову й обирає: зупинитися чи тікати ліворуч від захисника.",
+        "keyPoints": [
+          "F: через поле до лівого пілона (1).",
+          "X: углиб, потім праворуч уздовж задньої лінії (2).",
+          "C: корнер, зупинка в заліковій (3).",
+          "Y: захисник усередині: ліворуч. Зовні або глибоко: стоп обличчям до квотербека."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:54.000Z"
+  },
+  {
+    "id": "pb-54",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-54.webp",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Center to the Left Pylon",
+        "description": "Three receivers hold the defense in the end zone, and the center crosses in front of them.",
+        "keyPoints": [
+          "C: crosses to the left, short of the goal line (1).",
+          "F: hook in the end zone, slightly right (2).",
+          "X: hook in the end zone.",
+          "Y: runs deep."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Center to the Left Pylon",
+        "description": "Троє ресиверів тримають захист у заліковій, а центр пробігає перед ними.",
+        "keyPoints": [
+          "C: через поле ліворуч перед лінією залікової (1).",
+          "F: хук у заліковій, трохи праворуч (2).",
+          "X: хук у заліковій.",
+          "Y: прямо вглиб."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:53.000Z"
+  },
+  {
+    "id": "pb-55",
+    "category": "run_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-55.webp",
+    "personnel": "5v5",
+    "formation": "Trips Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Side Snap, F Run",
+        "description": "The same picture as the center cross, but X takes the snap and gives the ball to F.",
+        "keyPoints": [
+          "C: snaps sideways to X, then crosses to the left.",
+          "X: hands the ball to F, then hook in the end zone.",
+          "F: runs behind the line to the right (1).",
+          "QB: runs left as a decoy. Y: runs deep.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Side Snap, F Run",
+        "description": "Та сама картина, що й із центром до лівого пілона, але снеп бере X і віддає м’яч F.",
+        "keyPoints": [
+          "C: снеп убік на X, потім через поле ліворуч.",
+          "X: віддає м’яч F, потім хук у заліковій.",
+          "F: біжить за лінією праворуч (1).",
+          "QB: біжить ліворуч і відволікає. Y: прямо вглиб.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:52.000Z"
+  },
+  {
+    "id": "pb-56",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-56.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: F Whip",
+        "description": "X clears the left side, and F shows an in and comes back to the sideline.",
+        "keyPoints": [
+          "X: up the left sideline into the end zone.",
+          "F: inside at 6 yards, then back to the left (1).",
+          "C: corner to the right at 7 yards.",
+          "Y: slant to the left at 5 yards."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: F Whip",
+        "description": "X звільняє лівий бік, а F показує ін і повертається до бічної.",
+        "keyPoints": [
+          "X: угору вздовж лівої бічної в залікову.",
+          "F: усередину на 6 ярдах, потім назад ліворуч (1).",
+          "C: корнер праворуч на 7 ярдах.",
+          "Y: слент ліворуч на 5 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:51.000Z"
+  },
+  {
+    "id": "pb-57",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-57.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: F Cross under Hooks",
+        "description": "F runs left under two hooks and a corner route.",
+        "keyPoints": [
+          "F: low crosser to the left, just short of the goal line.",
+          "Y: corner to the left at 7 yards.",
+          "X: hook in the end zone, over the center.",
+          "C: hook in the end zone on the right.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: F Cross under Hooks",
+        "description": "F біжить ліворуч під двома хуками й корнером.",
+        "keyPoints": [
+          "F: низом ліворуч, перед самою лінією залікової.",
+          "Y: корнер ліворуч на 7 ярдах.",
+          "X: хук у заліковій, навпроти центра.",
+          "C: хук у заліковій праворуч.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:50.000Z"
+  },
+  {
+    "id": "pb-58",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-58.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: X In under Y",
+        "description": "Y takes the inside defender away, and X turns in along the goal line.",
+        "keyPoints": [
+          "Y: first out, hook in the end zone.",
+          "X: slant, then in along the goal line (1).",
+          "F: across the end zone to the left.",
+          "C: hook in the end zone on the right.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: X In under Y",
+        "description": "Y відводить внутрішнього захисника, а X повертає всередину вздовж лінії залікової.",
+        "keyPoints": [
+          "Y: виходить першим, хук у заліковій.",
+          "X: слент, потім ін уздовж лінії залікової (1).",
+          "F: через залікову ліворуч.",
+          "C: хук у заліковій праворуч.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:49.000Z"
+  },
+  {
+    "id": "pb-59",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-59.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: F Post-Corner, Y Wheel",
+        "description": "F goes inside and breaks to the corner, and Y wheels into the space under him.",
+        "keyPoints": [
+          "F: post-corner to the right at 10 yards (1).",
+          "X: crosses the field to the right at 10 yards (2).",
+          "Y: wheel to the right (3).",
+          "C: slips behind the line to the left, the last answer."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: F Post-Corner, Y Wheel",
+        "description": "F іде всередину й тікає в кут, а Y вілом забігає у простір під ним.",
+        "keyPoints": [
+          "F: пост-корнер праворуч на 10 ярдах (1).",
+          "X: через поле праворуч на 10 ярдах (2).",
+          "Y: віл праворуч (3).",
+          "C: відходить за лінію ліворуч, остання відповідь."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:48.000Z"
+  },
+  {
+    "id": "pb-60",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-60.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Short Ins and Out-Corner",
+        "description": "Two short breaks at the goal line, while F sells an out and goes to the corner.",
+        "keyPoints": [
+          "F: a step to the right at the goal line, then corner (1).",
+          "X: short in at the goal line (2).",
+          "C: short out at the goal line.",
+          "Y: deep, may break inside at the back of the end zone."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Short Ins and Out-Corner",
+        "description": "Два короткі злами на лінії залікової, а F показує аут і тікає в кут.",
+        "keyPoints": [
+          "F: крок праворуч на лінії залікової, потім корнер (1).",
+          "X: короткий ін на лінії залікової (2).",
+          "C: короткий аут на лінії залікової.",
+          "Y: углиб, у кінці залікової може повернути всередину."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:47.000Z"
+  },
+  {
+    "id": "pb-61",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-61.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Two Drop Back, X Turns Up",
+        "description": "Y and X drop behind the line as if for a backward pass, and X suddenly turns upfield.",
+        "keyPoints": [
+          "C: deep, then left at 15 yards.",
+          "F: corner to the right at 8 yards.",
+          "Y: drops behind the line.",
+          "X: three steps back, then a sprint up the right side.",
+          "Only one forward pass per play: everything before it goes sideways or back."
+        ]
+      },
+      "uk": {
+        "name": "Two Drop Back, X Turns Up",
+        "description": "Y та X відходять за лінію, наче під пас назад, і X раптом повертає вперед.",
+        "keyPoints": [
+          "C: углиб, потім ліворуч на 15 ярдах.",
+          "F: корнер праворуч на 8 ярдах.",
+          "Y: відходить за лінію.",
+          "X: три кроки назад, потім ривок угору правим боком.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:46.000Z"
+  },
+  {
+    "id": "pb-62",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-62.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Drop Back and Dig",
+        "description": "X backs off behind the line, waits for his defender to relax and runs in under the post.",
+        "keyPoints": [
+          "X: back, then up and in to the left at 5 yards.",
+          "F: post to the left at 7 yards.",
+          "C: slant to the right.",
+          "Y: drops behind the line.",
+          "QB: rolls out to the right."
+        ]
+      },
+      "uk": {
+        "name": "Drop Back and Dig",
+        "description": "X відходить за лінію, чекає, поки захисник розслабиться, і забігає всередину під постом.",
+        "keyPoints": [
+          "X: назад, потім угору й ін ліворуч на 5 ярдах.",
+          "F: пост ліворуч на 7 ярдах.",
+          "C: слент праворуч.",
+          "Y: відходить за лінію.",
+          "QB: викочується праворуч."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:45.000Z"
+  },
+  {
+    "id": "pb-63",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-63.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Center Post-Corner over the Dig",
+        "description": "The center breaks to the corner, X comes inside under him, and F wheels outside.",
+        "keyPoints": [
+          "C: post-corner to the right at 10 yards (1).",
+          "X: crosses the field to the left at 8 yards (2).",
+          "F: wheel to the right.",
+          "Y: hook at 7 yards."
+        ]
+      },
+      "uk": {
+        "name": "Center Post-Corner over the Dig",
+        "description": "Центр тікає в кут, X заходить усередину під ним, а F вілом виривається назовні.",
+        "keyPoints": [
+          "C: пост-корнер праворуч на 10 ярдах (1).",
+          "X: через поле ліворуч на 8 ярдах (2).",
+          "F: віл праворуч.",
+          "Y: хук на 7 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:44.000Z"
+  },
+  {
+    "id": "pb-64",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-64.webp",
+    "personnel": "5v5",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Under Center: Post and Wheel",
+        "description": "F and Y switch on the right, the center wheels left, and X digs through the middle.",
+        "keyPoints": [
+          "F: post to the left at 8 yards (1).",
+          "Y: wheel to the right (2).",
+          "X: in to the right at 8 yards (3).",
+          "C: wheel to the left.",
+          "QB: stands right behind the center, short drop."
+        ]
+      },
+      "uk": {
+        "name": "Under Center: Post and Wheel",
+        "description": "F та Y міняються праворуч, центр біжить віл ліворуч, а X заходить у центр.",
+        "keyPoints": [
+          "F: пост ліворуч на 8 ярдах (1).",
+          "Y: віл праворуч (2).",
+          "X: ін праворуч на 8 ярдах (3).",
+          "C: віл ліворуч.",
+          "QB: стоїть одразу за центром, короткий відхід."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:43.000Z"
+  },
+  {
+    "id": "pb-65",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-65.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Under Center: Three Crossers",
+        "description": "Three receivers cross in front of the QB at three depths, and the center goes the other way.",
+        "keyPoints": [
+          "C: corner to the right at 7 yards (1).",
+          "X: slant to the right at 5 yards (2).",
+          "F: crosses the field to the left at 8 yards.",
+          "Y: crosses the field to the left at 15 yards.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Under Center: Three Crossers",
+        "description": "Троє ресиверів перетинають поле перед квотербеком на трьох глибинах, а центр іде в інший бік.",
+        "keyPoints": [
+          "C: корнер праворуч на 7 ярдах (1).",
+          "X: слент праворуч на 5 ярдах (2).",
+          "F: через поле ліворуч на 8 ярдах.",
+          "Y: через поле ліворуч на 15 ярдах.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:42.000Z"
+  },
+  {
+    "id": "pb-66",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-66.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: X Throws to the QB",
+        "description": "The QB throws back to X, runs out as a receiver, and X throws to him.",
+        "keyPoints": [
+          "X: drops behind the line and catches the backward pass (1).",
+          "QB: after the pass runs right and up to the pylon (2).",
+          "C: left along the back line.",
+          "F: right along the back line.",
+          "Y: drops back on the left and pulls a defender.",
+          "Only one forward pass per play: everything before it goes sideways or back."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: X Throws to the QB",
+        "description": "Квотербек кидає назад на X, вибігає як ресивер, і X кидає йому.",
+        "keyPoints": [
+          "X: відходить за лінію і ловить пас назад (1).",
+          "QB: після пасу біжить праворуч і вгору до пілона (2).",
+          "C: ліворуч уздовж задньої лінії.",
+          "F: праворуч уздовж задньої лінії.",
+          "Y: відходить за лінію ліворуч і відтягує захисника.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:41.000Z"
+  },
+  {
+    "id": "pb-67",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-67.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Goal Line In under Hooks",
+        "description": "Three hooks push the defense to the back line, and Y comes in along the goal line.",
+        "keyPoints": [
+          "Y: in along the goal line to the right (1).",
+          "F: hook at the back line.",
+          "C: hook deep in the end zone.",
+          "X: hook in the right corner."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Goal Line In under Hooks",
+        "description": "Три хуки відтискають захист до задньої лінії, а Y біжить уздовж лінії залікової.",
+        "keyPoints": [
+          "Y: ін уздовж лінії залікової праворуч (1).",
+          "F: хук біля задньої лінії.",
+          "C: хук у глибині залікової.",
+          "X: хук у правому куті."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:40.000Z"
+  },
+  {
+    "id": "pb-68",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-68.webp",
+    "personnel": "5v5",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: F Sits in the End Zone",
+        "description": "From the 5: everyone runs away from F, and he turns around just past the goal line.",
+        "keyPoints": [
+          "F: 5 yards up, stops and faces the QB (1).",
+          "C: post to the left at 5 yards (2).",
+          "Y: flat to the left.",
+          "X: from the backfield up the right side."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: F Sits in the End Zone",
+        "description": "Із 5 ярдів: усі тікають від F, а він розвертається одразу за лінією залікової.",
+        "keyPoints": [
+          "F: 5 ярдів угору, стоп обличчям до квотербека (1).",
+          "C: пост ліворуч на 5 ярдах (2).",
+          "Y: флет ліворуч.",
+          "X: з бекфілду вгору правим боком."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:39.000Z"
+  },
+  {
+    "id": "pb-70",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-70.webp",
+    "personnel": "5v5",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Corner over the Slant",
+        "description": "From the 5: Y breaks to the corner, and X slants in right behind him.",
+        "keyPoints": [
+          "Y: corner to the right at 5 yards (1).",
+          "X: slant to the right (2).",
+          "C: flat to the right.",
+          "F: post-corner to the right.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Corner over the Slant",
+        "description": "Із 5 ярдів: Y тікає в кут, а X заходить слентом одразу за ним.",
+        "keyPoints": [
+          "Y: корнер праворуч на 5 ярдах (1).",
+          "X: слент праворуч (2).",
+          "C: флет праворуч.",
+          "F: пост-корнер праворуч.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:38.000Z"
+  },
+  {
+    "id": "pb-71",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-71.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "10 Yards Out: Double Back Pass",
+        "description": "Two backward passes move the defense from side to side, and then Y throws.",
+        "keyPoints": [
+          "X: drops back, catches the first backward pass and runs left (1).",
+          "X: throws back to Y, then runs up the left side (2).",
+          "Y: drops back, catches and throws forward.",
+          "QB: after the first pass runs to the right pylon.",
+          "C: left along the back line, F: right.",
+          "Only one forward pass per play: everything before it goes sideways or back."
+        ]
+      },
+      "uk": {
+        "name": "10 Yards Out: Double Back Pass",
+        "description": "Два паси назад ганяють захист від краю до краю, а потім кидає Y.",
+        "keyPoints": [
+          "X: відходить, ловить перший пас назад і біжить ліворуч (1).",
+          "X: кидає назад на Y, потім біжить угору лівим боком (2).",
+          "Y: відходить, ловить і кидає вперед.",
+          "QB: після першого пасу біжить до правого пілона.",
+          "C: ліворуч уздовж задньої лінії, F: праворуч.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:37.000Z"
+  },
+  {
+    "id": "pb-73",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-73.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: F to the Right Pylon",
+        "description": "X leaves the right side, and F runs into the space he has opened.",
+        "keyPoints": [
+          "X: in to the left at the goal line.",
+          "F: diagonal to the right pylon (1).",
+          "Y: deep, then right along the back line (2).",
+          "C: waits a second, then post to the left.",
+          "For a change, F can also swing left behind the line."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: F to the Right Pylon",
+        "description": "X звільняє правий бік, і F забігає на його місце.",
+        "keyPoints": [
+          "X: ін ліворуч на лінії залікової.",
+          "F: діагональ до правого пілона (1).",
+          "Y: углиб, потім праворуч уздовж задньої лінії (2).",
+          "C: чекає секунду, потім пост ліворуч.",
+          "Для різноманіття F може піти ліворуч за лінією."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:36.000Z"
+  },
+  {
+    "id": "pb-75",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-75.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Rollout Right, Two Pylons",
+        "description": "The QB rolls right, the center runs to the front pylon, and F to the back corner.",
+        "keyPoints": [
+          "QB: rolls out to the right.",
+          "C: to the front right pylon (1).",
+          "F: corner to the right (2).",
+          "X: slant to the right (3).",
+          "Y: up, then right at the back of the end zone."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Rollout Right, Two Pylons",
+        "description": "Квотербек викочується праворуч, центр біжить до переднього пілона, а F у дальній кут.",
+        "keyPoints": [
+          "QB: викочується праворуч.",
+          "C: до переднього правого пілона (1).",
+          "F: корнер праворуч (2).",
+          "X: слент праворуч (3).",
+          "Y: угору, потім праворуч у глибині залікової."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:35.000Z"
+  },
+  {
+    "id": "pb-76",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-76.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Split Corners, Center Post-Corner",
+        "description": "Two corner routes open the middle, the center breaks late, and X comes in below.",
+        "keyPoints": [
+          "C: post-corner to the right (1).",
+          "X: in to the right along the goal line (2).",
+          "Y: corner to the left.",
+          "F: corner to the right."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Split Corners, Center Post-Corner",
+        "description": "Два корнери розкривають центр, центр різко змінює напрямок, а X заходить низом.",
+        "keyPoints": [
+          "C: пост-корнер праворуч (1).",
+          "X: ін праворуч уздовж лінії залікової (2).",
+          "Y: корнер ліворуч.",
+          "F: корнер праворуч."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:34.000Z"
+  },
+  {
+    "id": "pb-77",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-77.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Corner, Flat, Hook",
+        "description": "Three choices on the right side: high, wide and inside.",
+        "keyPoints": [
+          "F: corner to the right (1).",
+          "C: flat to the right (2).",
+          "X: slant inside, stops in the end zone (3).",
+          "Y: post-corner to the right."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Corner, Flat, Hook",
+        "description": "Три варіанти праворуч: угорі, збоку і всередині.",
+        "keyPoints": [
+          "F: корнер праворуч (1).",
+          "C: флет праворуч (2).",
+          "X: слент усередину, зупинка в заліковій (3).",
+          "Y: пост-корнер праворуч."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:33.000Z"
+  },
+  {
+    "id": "pb-78",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-78.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Motion to the Right Pylon",
+        "description": "X runs in motion behind the line and comes out at the right pylon.",
+        "keyPoints": [
+          "X: motion to the right, then up to the pylon.",
+          "F: deep, takes the corner away.",
+          "C: slant to the right.",
+          "Y: in to the right.",
+          "QB: rolls out to the right.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Motion to the Right Pylon",
+        "description": "X біжить моушном за лінією і вискакує до правого пілона.",
+        "keyPoints": [
+          "X: моушн праворуч, потім угору до пілона.",
+          "F: углиб, забирає корнера.",
+          "C: слент праворуч.",
+          "Y: ін праворуч.",
+          "QB: викочується праворуч.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:32.000Z"
+  },
+  {
+    "id": "pb-79",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-79.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: F Against the Group",
+        "description": "Three receivers leave the group, and F runs left along the goal line under them.",
+        "keyPoints": [
+          "F: left along the goal line (1).",
+          "X: corner to the left.",
+          "Y: in to the right, deep.",
+          "C: corner to the right.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: F Against the Group",
+        "description": "Троє розбігаються з групи, а F біжить під ними ліворуч уздовж лінії залікової.",
+        "keyPoints": [
+          "F: ліворуч уздовж лінії залікової (1).",
+          "X: корнер ліворуч.",
+          "Y: ін праворуч, глибоко.",
+          "C: корнер праворуч.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:31.000Z"
+  },
+  {
+    "id": "pb-80",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-80.webp",
+    "personnel": "5v5",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: X Loop, QB Rollout",
+        "description": "F and the center attack the right side, and X loops around Y into the empty middle.",
+        "keyPoints": [
+          "F: corner to the right (1).",
+          "C: flat to the right (2).",
+          "X: behind the line around Y, then to the middle (3).",
+          "Y: deep, turns back inside.",
+          "QB: rolls out to the right."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: X Loop, QB Rollout",
+        "description": "F і центр атакують правий бік, а X оббігає Y і заходить у порожній центр.",
+        "keyPoints": [
+          "F: корнер праворуч (1).",
+          "C: флет праворуч (2).",
+          "X: за лінією навколо Y, потім до центру (3).",
+          "Y: углиб, розворот усередину.",
+          "QB: викочується праворуч."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:30.000Z"
+  },
+  {
+    "id": "pb-81",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-81.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Double In from the Stack",
+        "description": "F and Y start from one stack and cross to the left at two depths.",
+        "keyPoints": [
+          "F: left at the back of the end zone.",
+          "Y: left at the goal line.",
+          "C: out to the right.",
+          "X: slant to the middle, hook in the end zone."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Double In from the Stack",
+        "description": "F та Y стартують з одного стеку й біжать ліворуч на двох глибинах.",
+        "keyPoints": [
+          "F: ліворуч у глибині залікової.",
+          "Y: ліворуч на лінії залікової.",
+          "C: аут праворуч.",
+          "X: слент до центру, хук у заліковій."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:29.000Z"
+  },
+  {
+    "id": "pb-82",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-82.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Side Snap, Center Corner",
+        "description": "The snap goes sideways to F, and the center himself runs to the right corner.",
+        "keyPoints": [
+          "X: motion behind the line to the left.",
+          "C: snaps to F, then deep to the right corner.",
+          "Y: to the front right pylon.",
+          "F: catches the snap and throws.",
+          "The player who takes the snap may not run past the line himself."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Side Snap, Center Corner",
+        "description": "Снеп іде вбік на F, а центр сам біжить у правий кут.",
+        "keyPoints": [
+          "X: моушн за лінією ліворуч.",
+          "C: снеп на F, потім углиб у правий кут.",
+          "Y: до переднього правого пілона.",
+          "F: приймає снеп і кидає.",
+          "Хто отримав снеп, сам за лінію бігти не може."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:28.000Z"
+  },
+  {
+    "id": "pb-84",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/pb-84.webp",
+    "personnel": "5v5",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Side Snap Carousel",
+        "description": "Three short backward passes, and the last throw goes forward to the QB.",
+        "keyPoints": [
+          "C: snaps sideways to F (1), then drops back to the right.",
+          "F: throws back to the QB (2).",
+          "QB: throws back to C and runs to the right pylon (3).",
+          "C: throws forward to the QB (4).",
+          "X: in to the left. Y: corner to the left.",
+          "Only one forward pass per play: everything before it goes sideways or back."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Side Snap Carousel",
+        "description": "Три короткі передачі назад, а останній пас летить уперед на квотербека.",
+        "keyPoints": [
+          "C: снеп убік на F (1), потім відходить назад праворуч.",
+          "F: кидає назад на квотербека (2).",
+          "QB: кидає назад на C і біжить до правого пілона (3).",
+          "C: кидає вперед на квотербека (4).",
+          "X: ін ліворуч. Y: корнер ліворуч.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:27.000Z"
+  },
+  {
+    "id": "pb-85",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/pb-85.webp",
+    "personnel": "5v5",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "5 Yards Out: Y In, F Over the Top",
+        "description": "Y runs right along the goal line, and F goes left above him.",
+        "keyPoints": [
+          "Y: in to the right along the goal line.",
+          "F: deep, across to the left.",
+          "X: slant to the right.",
+          "C: slant to the right.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "5 Yards Out: Y In, F Over the Top",
+        "description": "Y біжить праворуч уздовж лінії залікової, а F ліворуч над ним.",
+        "keyPoints": [
+          "Y: ін праворуч уздовж лінії залікової.",
+          "F: углиб, через поле ліворуч.",
+          "X: слент праворуч.",
+          "C: слент праворуч.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:26.000Z"
+  },
+  {
+    "id": "wolves-01",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/wolves-01.webp",
+    "personnel": "4v4",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Corner, Hook, Whip",
+        "description": "X breaks across to the corner, Y wheels to the sideline and stops, and the center whips inside.",
+        "keyPoints": [
+          "X: corner to the right.",
+          "Y: wheel to the left sideline, hook at 9 yards.",
+          "C: a step to the right at 5 yards, then back to the left.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Corner, Hook, Whip",
+        "description": "X тікає в кут через центр, Y біжить віл до бічної і зупиняється, а центр робить віп.",
+        "keyPoints": [
+          "X: корнер праворуч.",
+          "Y: віл до лівої бічної, хук на 9 ярдах.",
+          "C: крок праворуч на 5 ярдах, потім назад ліворуч.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:25.000Z"
+  },
+  {
+    "id": "wolves-02",
+    "category": "trick_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/wolves-02.webp",
+    "personnel": "4v4",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Side Snap to Y",
+        "description": "The snap goes sideways to Y, and Y throws to the center or to X.",
+        "keyPoints": [
+          "C: snaps to Y, then slant to the right.",
+          "X: runs deep.",
+          "Y: throws quickly, before the defense turns to him.",
+          "The player who takes the snap may not run past the line himself."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Side Snap to Y",
+        "description": "Снеп іде вбік на Y, і Y кидає на центра або на X.",
+        "keyPoints": [
+          "C: снеп на Y, потім слент праворуч.",
+          "X: прямо вглиб.",
+          "Y: кидає швидко, поки захист не розвернувся до нього.",
+          "Хто отримав снеп, сам за лінію бігти не може."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:24.000Z"
+  },
+  {
+    "id": "wolves-03",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/wolves-03.webp",
+    "personnel": "4v4",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Tight Three Split",
+        "description": "Three players start shoulder to shoulder and go to three sides.",
+        "keyPoints": [
+          "Y: behind the center to the left.",
+          "C: diagonal to the right, then up.",
+          "X: slant to the right, then flat out at 5 yards.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Tight Three Split",
+        "description": "Троє стартують плечем до плеча й розбігаються в три боки.",
+        "keyPoints": [
+          "Y: за центром ліворуч.",
+          "C: діагональ праворуч, потім угору.",
+          "X: слент праворуч, потім аут на 5 ярдах.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:23.000Z"
+  },
+  {
+    "id": "wolves-04",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/wolves-04.webp",
+    "personnel": "4v4",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: In over the Center",
+        "description": "X comes inside over the short center, and Y holds the right side with a hook.",
+        "keyPoints": [
+          "X: in to the right at 7 yards.",
+          "C: in to the left at 4 yards.",
+          "Y: hook at 10 yards."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: In over the Center",
+        "description": "X заходить усередину над коротким маршрутом центра, а Y хуком тримає правий бік.",
+        "keyPoints": [
+          "X: ін праворуч на 7 ярдах.",
+          "C: ін ліворуч на 4 ярдах.",
+          "Y: хук на 10 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:22.000Z"
+  },
+  {
+    "id": "wolves-05",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/wolves-05.webp",
+    "personnel": "4v4",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Two Hooks, Y Corner",
+        "description": "Two hooks hold the defense in place, and Y runs to the corner.",
+        "keyPoints": [
+          "X: hook at 10 yards.",
+          "C: hook at 6 yards.",
+          "Y: corner to the right at 5 yards."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Two Hooks, Y Corner",
+        "description": "Два хуки тримають захист на місці, а Y біжить на корнер.",
+        "keyPoints": [
+          "X: хук на 10 ярдах.",
+          "C: хук на 6 ярдах.",
+          "Y: корнер праворуч на 5 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:21.000Z"
+  },
+  {
+    "id": "wolves-06",
+    "category": "run_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/wolves-06.webp",
+    "personnel": "4v4",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Pitch Left, QB Slips Out",
+        "description": "The QB pitches back to Y and slips out to the left as one more receiver.",
+        "keyPoints": [
+          "Y: runs left behind the QB, takes the pitch (1).",
+          "Y: runs, or throws forward from behind the line.",
+          "QB: slips out to the left and turns to the ball.",
+          "C: corner to the right at 7 yards.",
+          "X: slant to the right.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Pitch Left, QB Slips Out",
+        "description": "Квотербек віддає пітч назад на Y і сам витікає ліворуч як ще один ресивер.",
+        "keyPoints": [
+          "Y: біжить ліворуч за квотербеком, бере пітч (1).",
+          "Y: біжить сам або кидає вперед з-за лінії.",
+          "QB: витікає ліворуч і розвертається до м’яча.",
+          "C: корнер праворуч на 7 ярдах.",
+          "X: слент праворуч.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:20.000Z"
+  },
+  {
+    "id": "wolves-07",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/wolves-07.webp",
+    "personnel": "4v4",
+    "formation": "Twins Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Full Motion Corner",
+        "description": "X runs in motion across the formation and turns upfield on the empty left side.",
+        "keyPoints": [
+          "X: motion to the left, 5 yards up, then inside.",
+          "C: post to the left at 7 yards.",
+          "Y: in to the left at 5 yards.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Full Motion Corner",
+        "description": "X моушном перетинає формацію і повертає вперед на порожньому лівому боці.",
+        "keyPoints": [
+          "X: моушн ліворуч, 5 ярдів угору, потім усередину.",
+          "C: пост ліворуч на 7 ярдах.",
+          "Y: ін ліворуч на 5 ярдах.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:19.000Z"
+  },
+  {
+    "id": "wolves-08",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/wolves-08.webp",
+    "personnel": "4v4",
+    "formation": "Bunch",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Center Whip Cross",
+        "description": "The center shows left and crosses to the right behind Y, and X comes out short below him.",
+        "keyPoints": [
+          "C: a step to the left at 4 yards, then across to the right.",
+          "Y: runs deep.",
+          "X: behind Y to the right flat.",
+          "Leave the line one after another, with a step between, so nobody collides."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Center Whip Cross",
+        "description": "Центр показує ліворуч і перетинає поле праворуч за Y, а X виходить коротко під ним.",
+        "keyPoints": [
+          "C: крок ліворуч на 4 ярдах, потім через поле праворуч.",
+          "Y: прямо вглиб.",
+          "X: за Y у флет праворуч.",
+          "Виходьте по черзі, з різницею в крок, щоб не зіткнутися."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:18.000Z"
+  },
+  {
+    "id": "wolves-09",
+    "category": "pass_play",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/wolves-09.webp",
+    "personnel": "4v4",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Rollout Post-Corner",
+        "description": "The QB rolls right, X breaks to the corner, and the center comes in under him.",
+        "keyPoints": [
+          "QB: rolls out to the right.",
+          "X: post-corner to the right.",
+          "Y: post to the left at 7 yards.",
+          "C: crosses to the right at 5 yards."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Rollout Post-Corner",
+        "description": "Квотербек викочується праворуч, X тікає в кут, а центр заходить під ним.",
+        "keyPoints": [
+          "QB: викочується праворуч.",
+          "X: пост-корнер праворуч.",
+          "Y: пост ліворуч на 7 ярдах.",
+          "C: через поле праворуч на 5 ярдах."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:17.000Z"
+  },
+  {
+    "id": "wolves-10",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/wolves-10.webp",
+    "personnel": "4v4",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Quick Throw to Y",
+        "description": "The fastest answer from this formation: one step and a throw to Y.",
+        "keyPoints": [
+          "Y: 3 yards up, hands ready at once.",
+          "C: corner to the right, takes his defender away.",
+          "X: stands deep on the left, ready for a backward pass.",
+          "The Y sweep and its fake start from the same picture."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Quick Throw to Y",
+        "description": "Найшвидша відповідь із цієї формації: один крок і пас на Y.",
+        "keyPoints": [
+          "Y: 3 ярди вгору, руки готові одразу.",
+          "C: корнер праворуч, забирає захисника.",
+          "X: стоїть глибоко ліворуч, готовий до пасу назад.",
+          "Біг Y праворуч і його фейк починаються з тієї самої картини."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:16.000Z"
+  },
+  {
+    "id": "wolves-11",
+    "category": "run_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/wolves-11.webp",
+    "personnel": "4v4",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Y Sweep Right",
+        "description": "Y runs behind the QB, takes the ball and turns the right corner.",
+        "keyPoints": [
+          "Y: behind the QB, takes the handoff, runs right.",
+          "C: post to the left, takes his defender off the run side.",
+          "X: stays deep on the left and holds one defender.",
+          "Not for a snap on or inside the 5-yard line: there you need a forward pass past the line."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Y Sweep Right",
+        "description": "Y пробігає за квотербеком, забирає м’яч і виходить правим краєм.",
+        "keyPoints": [
+          "Y: за спину квотербека, бере м’яч, біжить праворуч.",
+          "C: пост ліворуч, відводить захисника від бігу.",
+          "X: лишається глибоко ліворуч і тримає одного захисника.",
+          "Не для снепу з 5 ярдів і ближче: там потрібен пас уперед за лінію."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:15.000Z"
+  },
+  {
+    "id": "wolves-12",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/wolves-12.webp",
+    "personnel": "4v4",
+    "formation": "Single Back",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Fake Sweep, X Throws",
+        "description": "The same sweep as a fake: the QB throws back to X and runs out as a receiver.",
+        "keyPoints": [
+          "Y: fakes the sweep to the right.",
+          "QB: throws back to X (1), then slips out to the left (2).",
+          "X: throws forward to the QB or the center.",
+          "C: corner to the right at 6 yards.",
+          "Only one forward pass per play: everything before it goes sideways or back."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Fake Sweep, X Throws",
+        "description": "Той самий біг, але фейк: квотербек кидає назад на X і сам вибігає як ресивер.",
+        "keyPoints": [
+          "Y: показує фейковий біг праворуч.",
+          "QB: кидає назад на X (1), потім витікає ліворуч (2).",
+          "X: кидає вперед на квотербека або центра.",
+          "C: корнер праворуч на 6 ярдах.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:14.000Z"
+  },
+  {
+    "id": "wolves-13",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/wolves-13.webp",
+    "personnel": "4v4",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Center Deep, Two Hooks",
+        "description": "The center runs deep, and two hooks give an easy throw on each side.",
+        "keyPoints": [
+          "C: runs deep.",
+          "X: hook at 7 yards, turns inside.",
+          "Y: hook at 7 yards, turns inside.",
+          "Both hooks can also turn to the sideline."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Center Deep, Two Hooks",
+        "description": "Центр біжить углиб, а два хуки дають простий пас на кожному боці.",
+        "keyPoints": [
+          "C: прямо вглиб.",
+          "X: хук на 7 ярдах, розворот усередину.",
+          "Y: хук на 7 ярдах, розворот усередину.",
+          "Обидва хуки можна розвертати й до бічних."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:13.000Z"
+  },
+  {
+    "id": "wolves-14",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/wolves-14.webp",
+    "personnel": "4v4",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Three Quarterbacks",
+        "description": "X and Y stand deep like two more quarterbacks, and any of the three can throw.",
+        "keyPoints": [
+          "C: post-corner to the right.",
+          "X: waits for a backward pass or runs up the left side.",
+          "Y: waits for a backward pass or runs up the right side.",
+          "QB: after a backward pass runs out to either side.",
+          "Only one forward pass per play: everything before it goes sideways or back."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Three Quarterbacks",
+        "description": "X та Y стоять глибоко, як ще два квотербеки, і кинути може будь-хто з трьох.",
+        "keyPoints": [
+          "C: пост-корнер праворуч.",
+          "X: чекає пасу назад або біжить угору лівим боком.",
+          "Y: чекає пасу назад або біжить угору правим боком.",
+          "QB: після пасу назад вибігає в будь-який бік.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:12.000Z"
+  },
+  {
+    "id": "wolves-15",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/wolves-15.webp",
+    "personnel": "4v4",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Short Cross, Rollout",
+        "description": "X and the center cross short, and the QB rolls right.",
+        "keyPoints": [
+          "QB: rolls out to the right.",
+          "C: flat to the right.",
+          "X: slant to the left, stops at 5 yards.",
+          "Y: runs deep.",
+          "Everyone runs their own route: stepping into a defender’s way is a foul."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Short Cross, Rollout",
+        "description": "X і центр коротко перехрещуються, а квотербек викочується праворуч.",
+        "keyPoints": [
+          "QB: викочується праворуч.",
+          "C: флет праворуч.",
+          "X: слент ліворуч, зупинка на 5 ярдах.",
+          "Y: прямо вглиб.",
+          "Кожен біжить свій маршрут: ставати на шляху захисника не можна, це фол."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:11.000Z"
+  },
+  {
+    "id": "wolves-16",
+    "category": "pass_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/wolves-16.webp",
+    "personnel": "4v4",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: X Motion Wheel, Y Behind",
+        "description": "X comes across in motion, Y runs back behind the QB, and the defense sees two fakes at once.",
+        "keyPoints": [
+          "X: motion to the right, then a wheel upfield.",
+          "Y: after the snap runs behind the QB to the left as a decoy.",
+          "C: post to the left at 8 yards.",
+          "QB: rolls out to the right.",
+          "Only one player moves at the snap, and not forward."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: X Motion Wheel, Y Behind",
+        "description": "X проходить моушном, Y забігає за квотербека, і захист бачить два фейки одразу.",
+        "keyPoints": [
+          "X: моушн праворуч, потім віл угору.",
+          "Y: після снепу біжить за квотербеком ліворуч і відволікає.",
+          "C: пост ліворуч на 8 ярдах.",
+          "QB: викочується праворуч.",
+          "У момент снепу рухається лише один гравець, і не вперед."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:10.000Z"
+  },
+  {
+    "id": "wolves-18",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/wolves-18.webp",
+    "personnel": "4v4",
+    "formation": "Spread",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Snap to X and Back",
+        "description": "X takes the snap in motion, gives the ball back to the QB and runs a wheel.",
+        "keyPoints": [
+          "X: motion, takes the snap (1).",
+          "X: passes back to the QB (2), then wheel to the right.",
+          "C: corner to the right at 6 yards.",
+          "Y: post to the left at 6 yards.",
+          "Only one forward pass per play: everything before it goes sideways or back."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Snap to X and Back",
+        "description": "X приймає снеп у моушні, повертає м’яч квотербеку і біжить віл.",
+        "keyPoints": [
+          "X: моушн, приймає снеп (1).",
+          "X: пас назад на квотербека (2), потім віл праворуч.",
+          "C: корнер праворуч на 6 ярдах.",
+          "Y: пост ліворуч на 6 ярдах.",
+          "За розіграш дозволено лише один пас уперед: усе до нього — убік або назад."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:09.000Z"
+  },
+  {
+    "id": "wolves-19",
+    "category": "pass_play",
+    "complexity": "basic",
+    "imageUrl": "assets/images/plays/playbook/wolves-19.webp",
+    "personnel": "4v4",
+    "formation": "Trips Right",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: Center Under Two Hooks",
+        "description": "X and Y take the defenders up, and the center runs out under them.",
+        "keyPoints": [
+          "C: out to the right at 5 yards.",
+          "X: hook at 9 yards, turns inside.",
+          "Y: hook at 9 yards, turns outside."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: Center Under Two Hooks",
+        "description": "X та Y відводять захисників угору, а центр біжить аут під ними.",
+        "keyPoints": [
+          "C: аут праворуч на 5 ярдах.",
+          "X: хук на 9 ярдах, розворот усередину.",
+          "Y: хук на 9 ярдах, розворот назовні."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:08.000Z"
+  },
+  {
+    "id": "wolves-20",
+    "category": "trick_play",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/wolves-20.webp",
+    "personnel": "4v4",
+    "formation": "Twins Left",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Wolves 4v4: X Throws to the QB Wheel",
+        "description": "X takes the snap in motion and throws, and the QB is a receiver on the right.",
+        "keyPoints": [
+          "X: motion to the middle, takes the snap (1) and throws.",
+          "QB: runs right and up the sideline.",
+          "Y: corner to the right at 6 yards.",
+          "C: short to the left.",
+          "The player who takes the snap may not run past the line himself."
+        ]
+      },
+      "uk": {
+        "name": "Wolves 4v4: X Throws to the QB Wheel",
+        "description": "X приймає снеп у моушні й кидає, а квотербек стає ресивером праворуч.",
+        "keyPoints": [
+          "X: моушн до центру, приймає снеп (1) і кидає.",
+          "QB: біжить праворуч і вгору вздовж бічної.",
+          "Y: корнер праворуч на 6 ярдах.",
+          "C: коротко ліворуч.",
+          "Хто отримав снеп, сам за лінію бігти не може."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:07.000Z"
+  },
+  {
+    "id": "def-switch-bunch",
+    "category": "defense_scheme",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/def-switch-bunch.webp",
+    "personnel": "5v5",
+    "formation": "4 on the line",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Man with Switches vs Bunch",
+        "description": "Man to man against a tight group, but nobody chases through traffic: each defender takes the receiver who comes to his side.",
+        "keyPoints": [
+          "Left CB: takes the first receiver who breaks left, no matter where he started.",
+          "FS: does the same on the right.",
+          "SS and the other CB: take those who stay in the middle or run deep.",
+          "Say the switch out loud and give up your receiver only when the next defender has him.",
+          "BL: starts from more than 7 yards away."
+        ]
+      },
+      "uk": {
+        "name": "Персональний з обміном проти банчу",
+        "description": "Персональний захист проти тісної групи, але ніхто не біжить крізь натовп: кожен бере ресивера, який вийшов у його бік.",
+        "keyPoints": [
+          "Лівий CB: бере першого, хто вийшов ліворуч, байдуже, звідки він стартував.",
+          "FS: робить те саме праворуч.",
+          "SS і другий CB: беруть тих, хто лишився в центрі або біжить углиб.",
+          "Кажіть про обмін уголос і віддавайте свого, лише коли його вже взяв сусід.",
+          "BL: стартує далі ніж за 7 ярдів від лінії."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:06.000Z"
+  },
+  {
+    "id": "def-show-1-play-2",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/def-show-1-play-2.webp",
+    "personnel": "5v5",
+    "formation": "1 deep, then 2",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Show Cover 1, Play Cover 2",
+        "description": "One safety deep before the snap, two deep zones after it.",
+        "keyPoints": [
+          "SS: from the middle to the deep left half.",
+          "Right CB: leaves his receiver and drops to the deep right half.",
+          "Left CB: short zone on the left. LB: short middle.",
+          "BL: starts from more than 7 yards away.",
+          "Weak spot: the short right side, so LB looks there first."
+        ]
+      },
+      "uk": {
+        "name": "Показати Cover 1, зіграти Cover 2",
+        "description": "До снепу глибоко стоїть один сейфті, після снепу закриті дві глибокі половини.",
+        "keyPoints": [
+          "SS: із центру в ліву глибоку половину.",
+          "Правий CB: лишає свого ресивера і відходить у праву глибоку половину.",
+          "Лівий CB: коротка зона ліворуч. LB: короткий центр.",
+          "BL: стартує далі ніж за 7 ярдів від лінії.",
+          "Слабке місце: коротка зона праворуч, тому LB перш за все дивиться туди."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:05.000Z"
+  },
+  {
+    "id": "def-show-1-play-3",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/def-show-1-play-3.webp",
+    "personnel": "5v5",
+    "formation": "1 deep, then 3",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Show Cover 1, Play Cover 3 (Diamond)",
+        "description": "Two corners stand low as in Cover 1 and drop deep at the snap. With the safety and the linebacker they make a diamond.",
+        "keyPoints": [
+          "Both CB: drop to the deep outside thirds at the snap.",
+          "SS: a few steps back, deep middle.",
+          "LB: alone in the short middle, stops everything in front of him.",
+          "BL: starts from more than 7 yards away.",
+          "Use it on long yardage. Weak spot: both short sidelines."
+        ]
+      },
+      "uk": {
+        "name": "Показати Cover 1, зіграти Cover 3 (Diamond)",
+        "description": "Два корнери стоять низько, як у Cover 1, і на снепі відходять углиб. Разом із сейфті й лайнбекером виходить ромб.",
+        "keyPoints": [
+          "Обидва CB: на снепі відходять у глибокі зовнішні третини.",
+          "SS: кілька кроків назад, глибокий центр.",
+          "LB: сам у короткому центрі, зупиняє все перед собою.",
+          "BL: стартує далі ніж за 7 ярдів від лінії.",
+          "Коли грати: лишилося багато ярдів. Слабке місце: обидві короткі бокові."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:04.000Z"
+  },
+  {
+    "id": "def-cover-1-short",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/def-cover-1-short.webp",
+    "personnel": "5v5",
+    "formation": "1 deep",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Cover 1: Short Yardage",
+        "description": "A few yards to go: corners stand close to the receivers, and the linebacker closes the middle.",
+        "keyPoints": [
+          "Both CB: start close, take away the quick throw, then run with the receiver.",
+          "LB: from the right into the short middle.",
+          "SS: from the left to the middle behind the short zones, not too deep.",
+          "BL: starts from more than 7 yards away.",
+          "Weak spot: a long throw over SS. Do not use it when they need many yards."
+        ]
+      },
+      "uk": {
+        "name": "Cover 1 на коротку дистанцію",
+        "description": "Лишилося кілька ярдів: корнери стоять близько до ресиверів, а лайнбекер закриває центр.",
+        "keyPoints": [
+          "Обидва CB: стоять близько, забирають швидкий пас, потім біжать за ресивером.",
+          "LB: справа в короткий центр.",
+          "SS: зліва в центр за спини коротких зон, не надто глибоко.",
+          "BL: стартує далі ніж за 7 ярдів від лінії.",
+          "Слабке місце: довгий пас за спину SS. Не грайте так, коли до нових спроб далеко."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:03.000Z"
+  },
+  {
+    "id": "def-cover-2-slide",
+    "category": "defense_scheme",
+    "complexity": "pro",
+    "imageUrl": "assets/images/plays/playbook/def-cover-2-slide.webp",
+    "personnel": "5v5",
+    "formation": "2 deep",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Cover 2: Slide",
+        "description": "Two deep and two short, but after the snap the safety and the corner on the right trade jobs.",
+        "keyPoints": [
+          "FS: comes down into the short middle, right where the quick throw goes.",
+          "Right CB: drops to the deep right half instead of FS.",
+          "SS: deep left half. Left CB: short zone on the left.",
+          "BL: starts from more than 7 yards away.",
+          "FS and CB start together: if one is late, a hole opens."
+        ]
+      },
+      "uk": {
+        "name": "Cover 2: зсув (Slide)",
+        "description": "Двоє глибоко і двоє коротко, але після снепу сейфті й корнер праворуч міняються ролями.",
+        "keyPoints": [
+          "FS: спускається в короткий центр, просто туди, куди летить швидкий пас.",
+          "Правий CB: відходить у праву глибоку половину замість FS.",
+          "SS: ліва глибока половина. Лівий CB: коротка зона ліворуч.",
+          "BL: стартує далі ніж за 7 ярдів від лінії.",
+          "FS і CB рушають одночасно: запізниться один, і відкриється дірка."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:02.000Z"
+  },
+  {
+    "id": "def-cover-2-trips",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/def-cover-2-trips.webp",
+    "personnel": "5v5",
+    "formation": "2 deep",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Cover 2 vs Trips",
+        "description": "Three receivers on the left, so the zones move to them, and one corner covers the whole short right side.",
+        "keyPoints": [
+          "Left CB: short zone under the trips.",
+          "SS: deep behind the trips, close to the left sideline.",
+          "FS: deep middle, watches the inside receiver.",
+          "Right CB: short right side, waits for the center or a crosser.",
+          "BL: starts from more than 7 yards away."
+        ]
+      },
+      "uk": {
+        "name": "Cover 2 проти трипсу",
+        "description": "Троє ресиверів ліворуч, тому зони зсуваються до них, а один корнер закриває всю коротку праву сторону.",
+        "keyPoints": [
+          "Лівий CB: коротка зона під трипсом.",
+          "SS: глибоко за трипсом, ближче до лівої бічної.",
+          "FS: глибокий центр, дивиться за внутрішнім ресивером.",
+          "Правий CB: коротка права сторона, чекає на центра або ресивера через поле.",
+          "BL: стартує далі ніж за 7 ярдів від лінії."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:01.000Z"
+  },
+  {
+    "id": "def-show-2-play-3",
+    "category": "defense_scheme",
+    "complexity": "intermediate",
+    "imageUrl": "assets/images/plays/playbook/def-show-2-play-3.webp",
+    "personnel": "5v5",
+    "formation": "2 deep, then 3",
+    "relatedDrillIds": [],
+    "translations": {
+      "en": {
+        "name": "Show Cover 2, Play Cover 3",
+        "description": "Two safeties deep before the snap. After it three defenders are deep and the left corner takes the middle.",
+        "keyPoints": [
+          "Left CB: from the outside into the short middle.",
+          "SS: deep left third. FS: deep middle.",
+          "Right CB: drops to the deep right third.",
+          "LB: rushes from more than 7 yards away.",
+          "Use it after a few honest Cover 2 plays. Weak spot: the short left side."
+        ]
+      },
+      "uk": {
+        "name": "Показати Cover 2, зіграти Cover 3",
+        "description": "До снепу глибоко стоять двоє сейфті. Після снепу глибоко вже троє, а лівий корнер забирає центр.",
+        "keyPoints": [
+          "Лівий CB: з краю в короткий центр.",
+          "SS: ліва глибока третина. FS: глибокий центр.",
+          "Правий CB: відходить у праву глибоку третину.",
+          "LB: рашить із відстані понад 7 ярдів.",
+          "Коли грати: після кількох чесних Cover 2. Слабке місце: коротка ліва сторона."
+        ]
+      }
+    },
+    "createdAt": "2027-01-02T13:00:00.000Z"
+  }
+]

@@ -11,10 +11,10 @@ describe('MyTrainings tabs', () => {
   const training = (id: string, createdBy: string) =>
     ({ id, name: id, createdBy, level: 'beginner', drills: [], totalDuration: 10, createdAt: new Date() });
 
-  function render(uid: string | null, tab: string | null, canManage = false, set?: string): HTMLElement {
+  function render(uid: string | null, tab: string | null, canManage = false, set?: string, view?: string): HTMLElement {
     TestBed.configureTestingModule({ providers: [
       provideRouter([]), provideTranslateService(),
-      { provide: ActivatedRoute, useValue: { queryParamMap: of(convertToParamMap({ ...(tab && { tab }), ...(set && { set }) })) } },
+      { provide: ActivatedRoute, useValue: { queryParamMap: of(convertToParamMap({ ...(tab && { tab }), ...(set && { set }), ...(view && { view }) })) } },
       { provide: DrillUiService, useValue: { getLevelStyle: () => '', getLevelIcon: () => '' } },
       { provide: TrainingService, useValue: {
         viewer: signal({ uid, isAdmin: canManage }),
@@ -45,6 +45,10 @@ describe('MyTrainings tabs', () => {
     expect(names(render(null, 'base', false, set))).toEqual(expected));
   it('shows every set when the link names an unknown one', () =>
     expect(names(render(null, 'base', false, 'nope'))).toHaveLength(4));
+  it('shows own trainings in a calendar on request', () =>
+    expect(render('ann', null, false, undefined, 'calendar').querySelector('app-training-calendar')).not.toBeNull());
+  it('keeps the starter set a list', () =>
+    expect(render('ann', 'base', false, undefined, 'calendar').querySelector('app-training-calendar')).toBeNull());
   it('lets an admin edit the starter set', () => {
     expect(render('root', 'base', true).querySelector('a[href="/trainings/base/edit"]')).not.toBeNull();
   });

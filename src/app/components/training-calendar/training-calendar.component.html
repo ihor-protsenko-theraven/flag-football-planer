@@ -1,0 +1,67 @@
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 items-start animate-fade-in">
+  <section class="lg:col-span-2 p-3 md:p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+    <div class="flex items-center gap-1 mb-4">
+      <h2 class="flex-1 pl-2 text-xl font-display font-bold leading-tight text-slate-900 dark:text-white first-letter:uppercase" aria-live="polite">{{ monthTitle() }}</h2>
+      <button type="button" (click)="dayChange.emit(today())"
+        class="px-4 py-3 rounded-xl text-sm font-bold text-green-700 dark:text-green-400 hover:bg-green-50 dark:hover:bg-green-900/20 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
+        {{ 'CALENDAR.TODAY' | translate }}
+      </button>
+      <button type="button" (click)="showMonth(-1)" [attr.aria-label]="'CALENDAR.PREVIOUS_MONTH' | translate"
+        class="p-3 rounded-xl text-slate-400 hover:text-green-600 hover:bg-green-50 dark:hover:bg-green-900/20 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
+        <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" /></svg>
+      </button>
+      <button type="button" (click)="showMonth(1)" [attr.aria-label]="'CALENDAR.NEXT_MONTH' | translate"
+        class="p-3 rounded-xl text-slate-400 hover:text-green-600 hover:bg-green-50 dark:hover:bg-green-900/20 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
+        <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+
+    <div class="grid grid-cols-7 gap-1 mb-1" aria-hidden="true">
+      @for (weekday of weekdays(); track $index) {
+      <span class="py-1 text-center text-xs font-bold text-slate-500 dark:text-slate-400">{{ weekday }}</span>
+      }
+    </div>
+
+    <div class="grid grid-cols-7 gap-1">
+      @for (item of days(); track item.key) {
+      <button type="button" (click)="dayChange.emit(item.key)"
+        class="min-w-0 min-h-[3rem] md:min-h-[5.5rem] p-1 md:p-2 flex flex-col items-center md:items-stretch gap-1 rounded-xl border text-left transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20"
+        [class]="item.key === day() ? 'border-green-600 bg-green-50 dark:bg-green-900/20' : 'border-transparent hover:bg-slate-50 dark:hover:bg-slate-800'"
+        [attr.aria-pressed]="item.key === day()" [attr.aria-current]="item.key === today() ? 'date' : null"
+        [attr.aria-label]="item.label + (item.trainings.length ? ', ' + ('CALENDAR.COUNT' | translate: { count: item.trainings.length }) : '')">
+        <span class="w-7 h-7 flex items-center justify-center rounded-full text-sm font-bold"
+          [class]="item.key === today() ? 'bg-green-600 text-white' : item.isInMonth ? 'text-slate-900 dark:text-white' : 'text-slate-500 dark:text-slate-400 font-normal'">{{ item.number }}</span>
+        @if (item.trainings.length) {
+        <span class="md:hidden text-xs font-bold leading-none text-green-700 dark:text-green-400">{{ item.trainings.length }}</span>
+        @for (training of item.trainings.slice(0, 2); track training.id) {
+        <span class="hidden md:block truncate px-1.5 py-0.5 rounded-lg text-xs font-medium bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400">{{ training.name }}</span>
+        }
+        @if (item.trainings.length > 2) {
+        <span class="hidden md:block px-1.5 text-xs font-bold text-slate-500 dark:text-slate-400">+{{ item.trainings.length - 2 }}</span>
+        }
+        }
+      </button>
+      }
+    </div>
+  </section>
+
+  <section class="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+    <h2 class="mb-4 text-xl font-display font-bold leading-tight text-slate-900 dark:text-white first-letter:uppercase" aria-live="polite">{{ dayTitle() }}</h2>
+    @for (training of dayTrainings(); track training.id) {
+    <a [routerLink]="APP_ROUTES.TRAINING_DETAIL(training.id)"
+      class="block mb-3 p-4 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:border-green-500 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
+      <span class="block font-bold text-slate-900 dark:text-white">{{ training.name }}</span>
+      <span class="block mt-1 text-sm text-slate-500 dark:text-slate-400">@if (training.scheduledTime) {{{ training.scheduledTime }}, }{{ training.totalDuration }} {{ 'COMMON.MIN' | translate }}</span>
+    </a>
+    } @empty {
+    <p class="mb-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">{{ 'CALENDAR.EMPTY_DAY' | translate }}</p>
+    }
+    <a [routerLink]="APP_ROUTES.TRAINING_NEW" [queryParams]="{ date: day() }"
+      class="flex items-center justify-center px-5 py-3 rounded-xl font-bold text-center text-slate-700 dark:text-slate-200 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20">
+      {{ 'CALENDAR.PLAN_DAY' | translate }}
+    </a>
+    @if (unscheduledCount()) {
+    <p class="mt-4 text-sm leading-relaxed text-slate-500 dark:text-slate-400">{{ 'CALENDAR.UNSCHEDULED' | translate: { count: unscheduledCount() } }}</p>
+    }
+  </section>
+</div>

@@ -131,6 +131,18 @@
     "DRILL_ALREADY_EXISTS": "Drill is already in training",
     "SUITS": "Who it suits"
   },
+  "CALENDAR": {
+    "TITLE": "Calendar",
+    "LIST": "List",
+    "VIEW": "View",
+    "TODAY": "Today",
+    "PREVIOUS_MONTH": "Previous month",
+    "NEXT_MONTH": "Next month",
+    "COUNT": "trainings: {{count}}",
+    "EMPTY_DAY": "No trainings on this day.",
+    "PLAN_DAY": "Create for this day",
+    "UNSCHEDULED": "Without a date: {{count}}. Set a date in the editor to see a training in the calendar."
+  },
   "MY_TRAININGS": {
     "BASE_SUBTITLE": "Ready-made plans for every coach. Use any of them as a base and adapt it to your team",
     "USE_AS_BASE": "Use as a base",

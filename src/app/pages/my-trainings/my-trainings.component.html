@@ -39,6 +39,25 @@
         </a>
     </nav>
 
+    @if (tab() === 'mine') {
+    <nav class="mb-4 md:mb-6 flex gap-2" [attr.aria-label]="'CALENDAR.VIEW' | translate">
+        <a [routerLink]="APP_ROUTES.TRAININGS" [queryParams]="{}"
+          class="flex items-center gap-2 px-4 py-3 rounded-xl text-sm font-bold border transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20"
+          [class]="!isCalendar() ? 'bg-green-600 border-green-600 text-white' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-green-500'"
+          [attr.aria-current]="!isCalendar() ? 'true' : null">
+          <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
+          {{ 'CALENDAR.LIST' | translate }}
+        </a>
+        <a [routerLink]="APP_ROUTES.TRAININGS" [queryParams]="{ view: 'calendar' }"
+          class="flex items-center gap-2 px-4 py-3 rounded-xl text-sm font-bold border transition-colors focus:outline-none focus:ring-4 focus:ring-green-500/20"
+          [class]="isCalendar() ? 'bg-green-600 border-green-600 text-white' : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-green-500'"
+          [attr.aria-current]="isCalendar() ? 'true' : null">
+          <svg class="w-5 h-5" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
+          {{ 'CALENDAR.TITLE' | translate }}
+        </a>
+    </nav>
+    }
+
     @if (tab() === 'base') {
     <nav class="mb-4 md:mb-6 -mx-4 px-4 flex md:flex-wrap gap-2 overflow-x-auto no-scrollbar" [attr.aria-label]="'MY_TRAININGS.SETS.LABEL' | translate">
       <a [routerLink]="APP_ROUTES.TRAININGS" [queryParams]="setLink()"
@@ -126,6 +145,8 @@
       <app-skeleton-card></app-skeleton-card>
       }
     </div>
+    } @else if (isCalendar()) {
+      <app-training-calendar [trainings]="filteredTrainings()" [day]="calendarDay()" [today]="today" (dayChange)="showDay($event)" />
     } @else {
     @if (filteredTrainings().length > 0) {
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 animate-fade-in">
