@@ -48,7 +48,7 @@ Plays and drills taken from Instagram live in `scripts/data/instagram-plays.json
 
 `node scripts/apply-coach-sets.js` lists the drills, defence plays and base trainings for PE teachers, new and experienced coaches (`scripts/data/coach-*.json`), the audience of the older drills (`drill-audience.json`) and the drills shown under plays (`play-drills.json`) and corrections from the audit of the base trainings (`audit-fixes.json`); `--write` applies them. New records are only created, in old ones only empty fields are filled, corrections skip records edited since the audit, and the old versions go to a git-ignored `*.backup.json` file. Release `firestore.rules` first (the lessons have their own built-in author, `coach_school`), then hosting, then run the script.
 
-`node scripts/add-base-playbooks.js` lists the base playbooks (`scripts/data/base-playbooks.json`); `--write` creates the missing ones and never overwrites existing ones. Release `firestore.rules` first, then hosting, then run the script.
+`node scripts/apply-base-playbooks.js` compares the base playbooks with `scripts/data/base-playbooks.json`; `--write` creates the missing ones and updates the rest, except those edited in the app. Old versions go to a local `*.backup.json` file. Release `firestore.rules` first, then hosting, then run the script.
 
 References: [Firebase setup](https://firebase.google.com/docs/web/setup), [custom claims](https://firebase.google.com/docs/auth/admin/custom-claims), [security rules](https://firebase.google.com/docs/firestore/security/get-started).
 
