@@ -68,7 +68,7 @@
   },
   "COMBINATIONS": {
     "TITLE": "Plays",
-    "SUBTITLE": "Offense and defense diagrams for 5v5 flag football",
+    "SUBTITLE": "Offense and defense diagrams for 5v5 and 4v4 flag football",
     "BACK_TO_PLAYBOOK": "Back to Plays",
     "KEY_POINTS": "Key Execution Points",
     "SHOWING_PLAYS": "Showing {{count}} of {{total}} plays",
@@ -79,6 +79,12 @@
     "EMPTY_TITLE": "No plays found",
     "EMPTY_DESC": "We couldn't find any plays matching your current filters. Try adjusting your search or clearing filters.",
     "RESET_FILTERS": "Reset All Filters",
+    "FORMATS": {
+      "LABEL": "Game format",
+      "ALL": "All formats",
+      "FIVE": "5v5",
+      "FOUR": "4v4"
+    },
     "CATEGORIES": {
       "PASS_PLAY": "Pass Play",
       "RUN_PLAY": "Run Play",

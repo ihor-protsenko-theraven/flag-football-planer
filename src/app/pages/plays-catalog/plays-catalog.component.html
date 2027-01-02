@@ -64,24 +64,48 @@
                     }
 
                     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                        <!-- Complexity Select -->
-                        <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0">
-                            <button (click)="setComplexity('all')"
-                                [class]="'px-5 py-2.5 rounded-2xl text-sm font-bold whitespace-nowrap transition-all ' +
-                (selectedComplexity() === 'all'
-                  ? 'bg-blue-600 text-white shadow-lg shadow-blue-500/30'
-                  : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-100 dark:border-slate-800 hover:bg-slate-50')">
-                                {{ 'COMMON.ALL_COMPLEXITIES' | translate }}
-                            </button>
-                            @for (lvl of complexities; track lvl.value) {
-                            <button (click)="setComplexity(lvl.value)"
-                                [class]="'px-5 py-2.5 rounded-2xl text-sm font-bold whitespace-nowrap transition-all ' +
-                  (selectedComplexity() === lvl.value
-                    ? playsUi.getComplexityStyle(lvl.value) + ' shadow-lg'
-                    : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-100 dark:border-slate-800 hover:bg-slate-50')">
-                                {{ lvl.translationKey | translate }}
-                            </button>
-                            }
+                        <div class="flex flex-col lg:flex-row lg:items-center gap-4 lg:gap-8 min-w-0">
+                            <!-- Format -->
+                            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar" role="group"
+                                [attr.aria-label]="'COMBINATIONS.FORMATS.LABEL' | translate">
+                                <button type="button" (click)="setFormat('all')" [attr.aria-pressed]="selectedFormat() === 'all'"
+                                    [class]="'px-5 py-2.5 min-h-11 rounded-2xl text-sm font-bold whitespace-nowrap transition-all ' +
+                        (selectedFormat() === 'all'
+                          ? 'bg-blue-600 text-white shadow-lg shadow-blue-500/30'
+                          : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-100 dark:border-slate-800 hover:bg-slate-50')">
+                                    {{ 'COMBINATIONS.FORMATS.ALL' | translate }}
+                                </button>
+                                @for (format of formats; track format.value) {
+                                <button type="button" (click)="setFormat(format.value)"
+                                    [attr.aria-pressed]="selectedFormat() === format.value"
+                                    [class]="'px-5 py-2.5 min-h-11 rounded-2xl text-sm font-bold whitespace-nowrap transition-all ' +
+                        (selectedFormat() === format.value
+                          ? 'bg-blue-600 text-white shadow-lg shadow-blue-500/30'
+                          : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-100 dark:border-slate-800 hover:bg-slate-50')">
+                                    {{ format.translationKey | translate }}
+                                </button>
+                                }
+                            </div>
+
+                            <!-- Complexity Select -->
+                            <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 md:pb-0">
+                                <button (click)="setComplexity('all')"
+                                    [class]="'px-5 py-2.5 rounded-2xl text-sm font-bold whitespace-nowrap transition-all ' +
+                    (selectedComplexity() === 'all'
+                      ? 'bg-blue-600 text-white shadow-lg shadow-blue-500/30'
+                      : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-100 dark:border-slate-800 hover:bg-slate-50')">
+                                    {{ 'COMMON.ALL_COMPLEXITIES' | translate }}
+                                </button>
+                                @for (lvl of complexities; track lvl.value) {
+                                <button (click)="setComplexity(lvl.value)"
+                                    [class]="'px-5 py-2.5 rounded-2xl text-sm font-bold whitespace-nowrap transition-all ' +
+                      (selectedComplexity() === lvl.value
+                        ? playsUi.getComplexityStyle(lvl.value) + ' shadow-lg'
+                        : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-100 dark:border-slate-800 hover:bg-slate-50')">
+                                    {{ lvl.translationKey | translate }}
+                                </button>
+                                }
+                            </div>
                         </div>
 
                         <!-- Clear All (Visible only when filters active) -->

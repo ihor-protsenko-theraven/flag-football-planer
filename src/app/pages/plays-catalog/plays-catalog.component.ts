@@ -4,7 +4,7 @@ import { FormsModule } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { TranslateModule, TranslateService } from '@ngx-translate/core';
 import { Subscription } from 'rxjs';
-import { PlayCategory, PlayComplexity, PLAYS_CATEGORIES, PLAYS_COMPLEXITIES } from '../../models/plays.model';
+import { PlayCategory, PlayComplexity, PlayFormat, PLAYS_CATEGORIES, PLAYS_COMPLEXITIES, PLAYS_FORMATS } from '../../models/plays.model';
 import { PlaysService } from '../../services/plays/plays.service';
 import { PlaysUiService } from '../../services/plays/plays-ui.service';
 import { LoadErrorComponent } from '../../components/load-error/load-error.component';
@@ -26,6 +26,7 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
 
   readonly categories = PLAYS_CATEGORIES;
   readonly complexities = PLAYS_COMPLEXITIES;
+  readonly formats = PLAYS_FORMATS;
 
   readonly isLoading = computed(() => this.playsService.state().status === 'loading');
   readonly hasError = computed(() => this.playsService.state().status === 'error');
@@ -35,6 +36,7 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
   searchQuery = signal('');
   selectedCategory = signal<PlayCategory | 'all'>('all');
   selectedComplexity = signal<PlayComplexity | 'all'>('all');
+  selectedFormat = signal<PlayFormat | 'all'>('all');
   isMobileFiltersOpen = signal(false);
 
   private routeSub?: Subscription;
@@ -45,6 +47,7 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
       if (params['search']) this.searchQuery.set(params['search']);
       if (params['category']) this.selectedCategory.set(params['category'] as PlayCategory);
       if (params['complexity']) this.selectedComplexity.set(params['complexity'] as PlayComplexity);
+      if (params['format']) this.selectedFormat.set(params['format'] as PlayFormat);
     });
   }
 
@@ -56,7 +59,8 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
   areFiltersActive = computed(() => {
     return this.searchQuery().trim() !== '' ||
       this.selectedCategory() !== 'all' ||
-      this.selectedComplexity() !== 'all';
+      this.selectedComplexity() !== 'all' ||
+      this.selectedFormat() !== 'all';
   });
 
   activeFiltersCount = computed(() => {
@@ -64,6 +68,7 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
     if (this.searchQuery().trim()) count++;
     if (this.selectedCategory() !== 'all') count++;
     if (this.selectedComplexity() !== 'all') count++;
+    if (this.selectedFormat() !== 'all') count++;
     return count;
   });
 
@@ -75,7 +80,7 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
     const cat = this.selectedCategory();
     const comp = this.selectedComplexity();
 
-    return this.playsService.filterAndSearchPlays(query, cat, comp);
+    return this.playsService.filterAndSearchPlays(query, cat, comp, this.selectedFormat());
   });
 
   // Actions
@@ -94,6 +99,11 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
     this.updateUrl();
   }
 
+  setFormat(format: PlayFormat | 'all') {
+    this.selectedFormat.set(format);
+    this.updateUrl();
+  }
+
   toggleMobileFilters() {
     this.isMobileFiltersOpen.update(v => !v);
   }
@@ -102,6 +112,7 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
     this.searchQuery.set('');
     this.selectedCategory.set('all');
     this.selectedComplexity.set('all');
+    this.selectedFormat.set('all');
     this.updateUrl();
   }
 
@@ -110,10 +121,12 @@ export class PlaysCatalogComponent implements OnInit, OnDestroy {
     const search = this.searchQuery();
     const cat = this.selectedCategory();
     const comp = this.selectedComplexity();
+    const format = this.selectedFormat();
 
     if (search) queryParams.search = search;
     if (cat !== 'all') queryParams.category = cat;
     if (comp !== 'all') queryParams.complexity = comp;
+    if (format !== 'all') queryParams.format = format;
 
     this.router.navigate([], {
       relativeTo: this.route,
